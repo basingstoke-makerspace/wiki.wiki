@@ -3,7 +3,7 @@
 * CNC Carving Machine
 * Vinyl Cutter
 
-##Wishlist
+## Wishlist
 
 * Dremel
 * Soldering
@@ -15,5 +15,5 @@
 * Wood Lathe
 * Milling machine
 * Textiles
-**  Industrial Sewing Machine
-**  Embroiding Machine
+    * Industrial Sewing Machine
+    * Embroiding Machine
