@@ -1,0 +1,1 @@
+Primary contact is our [[Google group|https://groups.google.com/forum/#!forum/bsk-makerspace]], free for anyone to join.
