@@ -1,0 +1,1 @@
+We are a not-for-profit community in Basingstoke who enjoy learning, making and collaborating together to build and create things in a friendly environment – whether that is a prototype of a product you’d like to design, a game or website design, or practising your artistic or crafting techniques.
