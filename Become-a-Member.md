@@ -7,7 +7,7 @@ Becoming a member is as simple as going to this link to set up a £25 monthly di
 ## What do you get?
 
 * 24/7 card access to the space (once we are up and running)
-* Use of tools (some tools may require and induction)
+* Use of tools (some tools may require an induction)
 * Storage space?
 * A Shiny Badge?
 * Voting Rights
