@@ -10,3 +10,12 @@ Becoming a member is as simple as going to this link to set up a £25 monthly di
 * Use of tools (some tools may require and induction)
 * Storage space?
 * Badge?
+* Voting Rights
+
+## I want to pay less...
+
+* Although we may make exceptions for special circumstances, we need to cover rent and one set fee for everyone helps to establish that everyone has equal rights and say. Our open nights cater for very light users. Most single tools would cost this much to hire per hour, so we think it already provides great value.
+
+## I want to pay more...
+
+* Donations in $$$, time and equipment to the space are greatly appreciated and will really help us get started, please talk to a Director.
