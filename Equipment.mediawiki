@@ -3,7 +3,8 @@
 * CNC Carving Machine
 * Vinyl Cutter
 
-Wishlist
+##Wishlist
+
 * Dremel
 * Soldering
 * Hand tools
