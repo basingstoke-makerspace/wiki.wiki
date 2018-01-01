@@ -50,7 +50,7 @@ There is a roll of "transfer film" which is "sticky but not too sticky" somewher
 * Enjoy!
 
 ## Tech details
-### Windows
+### Windows (USB Tested and working with Inkscape)
 
 * Forget about Inkcut plugin, Inkscape will cut directly.
 * Install drivers from http://www.microcontrols.org/arduino-uno-clone-ch340-ch341-chipset-usb-drivers/ (These work in Win10)
