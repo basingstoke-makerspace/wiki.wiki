@@ -5,4 +5,4 @@ All members are free to edit/add content, please contact us on the [[google grou
 
 [[Communication]]
 
-(This is really aimed at people who are already members so quick access to info rather than ads to join)
+(This is aimed at people who are already members so quick access to info rather than ads to join)
