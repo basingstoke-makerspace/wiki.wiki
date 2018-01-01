@@ -2,7 +2,7 @@ Primary contact is our [[Google group|https://groups.google.com/forum/#!forum/bs
 
 ## Meet us:
 ### Open Evening Tuesdays 7-9pm
-Basingstoke Makerspace, Maritime House, 65 New Rd, Basingstoke RG21 7PW)
+Basingstoke Makerspace, Maritime House, 65 New Rd, BASINGSTOKE RG21 7PW)
 
 Website: [[http://www.basingstokemakerspace.org.uk]]
 
