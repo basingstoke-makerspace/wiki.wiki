@@ -6,4 +6,4 @@
 * Get help with problems
 * Learn what the Makerspace is about
 
-* (Tools are only available for use by members)
+(Tools are only available for use by members)
