@@ -16,19 +16,18 @@ They are also designed to prevent lenses from being pushed into the eyes.
 Comparison of Lens Material Characteristics
 
 * Polycarbonate  Strongest material for impact resistance
-*  Lightweight
-*  Can be coated for scratch resistance
-*  Most have built-in UV radiation protection
-Plastic (CR39)  About one-half the weight of glass
-*  Resistant to solvents and pitting
-*  More choices for coatings and tinting
-Trivex  More impact resistant than CR39 Plastic
-*  Less impact resistant than polycarbonate
-*  UV radiation absorption properties
-Personal Protective Equipment Guide 17th October 2015 Page 3 of 10
-Glass  High-density material (heavy lenses)
- Loses impact resistance if scratched
- Does not meet impact criteria as set by CSA
+      * Lightweight
+      * Can be coated for scratch resistance
+      * Most have built-in UV radiation protection
+* Plastic (CR39)  About one-half the weight of glass
+      * Resistant to solvents and pitting
+      * More choices for coatings and tinting
+* Trivex  More impact resistant than CR39 Plastic
+      * Less impact resistant than polycarbonate
+      * UV radiation absorption properties
+* Glass  High-density material (heavy lenses)
+      * Loses impact resistance if scratched
+      * Does not meet impact criteria as set by CSA
 
 **1.3 What is the difference between plastic and polycarbonate?**
 
@@ -38,9 +37,9 @@ or just "plastic" lenses. CR-39® is actually a PPG Industries registered trade 
 Columbia Resin and CR-39 was the 39th batch or formula made by Columbia Laboratories in
 Ohio. This polymer is a polycarbonate but its starting materials are different from the resins
 used in safety glasses with "polycarbonate" lenses. The hard resin or CR-39 plastic is a
-thermoset plastic meaning it cannot be moulded or bent when heated.
-On the other hand, the polycarbonate polymers (e.g., Lexan®, a GE trade name) are
-thermoplastic which means that the lenses can be formed by melting polycarbonate pellets
+thermoset plastic meaning it cannot be moulded or bent when heated. On the other hand, 
+the polycarbonate polymers (e.g., Lexan®, a GE trade name) are thermoplastic which means
+that the lenses can be formed by melting polycarbonate pellets
 and injecting them into a mould.
 
 **1.4 What should I know about the fit and care of safety glasses?**
