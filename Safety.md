@@ -11,12 +11,3 @@
         * Asbestos (none known)
         * Hazardous material storage (if allowed at all)
         * COSH assessments
-
-
-
- 
-
-
-
- 
-* [[Safeguarding at Makerspace]] 
