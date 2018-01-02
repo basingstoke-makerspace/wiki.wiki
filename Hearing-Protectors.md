@@ -13,8 +13,8 @@ required to protect against exposure to noise.
 
 ## Select hearing protection that is:
  * Correct for the job.
-   * Provides adequate protection. Check the manufacturer's literature.
-   * Comfortable enough to be accepted and worn.
+ * Provides adequate protection. Check the manufacturer's literature.
+ * Comfortable enough to be accepted and worn.
 
 There are advantages and disadvantages associated with the use of either ear muffs or ear
 plugs.
@@ -80,8 +80,7 @@ hearing protector for 5 min in a 8-hour shift, the maximum protection will be 20
 
 ## Maximum protection provided by non-continuous use of Hearing Protection
 
-Percent time used        Maximum protection
-
+   Percent time used          Maximum protection
         50%                      3dB
         60%                      4dB
         70%                      5dB
