@@ -6,3 +6,4 @@
 * [[Communication]]
 * [[People]]
 * [[Safety]]
+* [[Makerspace policies]]
