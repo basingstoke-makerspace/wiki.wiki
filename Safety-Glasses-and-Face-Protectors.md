@@ -75,42 +75,39 @@ To select the proper protectors follow the recommendations in the table below.
 
 **Selection of Eye and Face Protection**
 
-* Flying objects  - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
-
+* ## Flying objects
+    * Use Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B) or Face Shield(6A)   
     * Chipping, drilling, scaling, grinding, polishing, buffing,riveting, punching, shearing, hammer mills, crushing,
 heavy sawing, planning, wire and strip handling, hammering, unpacking, nailing, punch press, lathe work,
 etc.
 
-* Flying particles, dust, wind, etc.  - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
-
+* ## Flying particles, dust, wind, etc.
+    * Use Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
     * Woodworking, sanding, light metal working and machining, exposure to dust and wind, resistance welding (no radiation exposure), sand, cement, agregate handling, painting, concrete work, plastering,material batching and mixing.
 
-* Heat, sparks and splash from molten materials - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
-
+* ## Heat, sparks and splash from molten materials 
+    * Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
     * Babbiting, casting, pouring molten metal, brazing, soldering, spot welding, stud welding, hot dipping operations
 
-* Acid splash, chemical burns - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
-
+* Acid splash, chemical burns
+    * Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
     * Acid and alkali handling, degreasing, pickling and plating operations, glass breakage, chemical spray, liquid
 bitumen handling
 
-* Abrasive blasting materials - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
-
+* ## Abrasive blasting materials
+    * Use Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
     * Sand blasting, shot blasting, shotcreting
 
-* Glare, stray light (for reduction of visible radiation) - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
-
+* ## Glare, stray light (for reduction of visible radiation)
+    * Use Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
     * Reflecting, bright sun and lights, reflected welding flash, photographic copying
 
-* Injurious optical radiation (moderate reduction of optical radiation) - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
+* ## Injurious optical radiation (moderate reduction of optical radiation)
+    * Use Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
+    * Torch cutting, welding, brazing, furnace work, metal pouring, spot welding, photographic copying
 
-    * Torch cutting, welding, brazing, furnace work, metal
-pouring, spot welding, photographic copyring
-
-* Injurious optical radiation (large reduction of optical radiation) - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
-
-    * Electric arc welding, heavy gas cutting, plasma spraying and cutting, inert gas shielded arc welding, atomic hydrogen welding
-
-    * Sand blasting, shot blasting, shotcreting
+* ## Injurious optical radiation (large reduction of optical radiation)
+    * Use Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
+    * Electric arc welding, heavy gas cutting, plasma spraying and cutting, inert gas shielded arc welding, atomic hydrogen welding, Sand blasting, shot blasting, shotcreting
 
 
