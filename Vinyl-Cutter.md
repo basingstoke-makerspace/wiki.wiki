@@ -2,6 +2,11 @@
 With a 610mm/24Inch cutting width.
 * Donated by [[rLab]]
 
+##Risks
+
+* Keep hair/loose clothing clear of the rollers
+* Check for signs of damage to the case or frayed cables
+
 ## Uses
 The vinyl cutter is used to cut self-adhesive designs of various patterns (typically text and logos) to be stuck on to a workpiece. For more advanced usage it could also be used to make stencils for chemical processes or paint.
 * Signs
