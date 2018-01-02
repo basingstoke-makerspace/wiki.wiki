@@ -5,6 +5,8 @@ All members are free to edit/add content, please contact us on the [[google grou
 
 [[Activities and Interests]]
 
+[[Projects]]
+
 [[Equipment]] - (Including instructions and Risk Assessments)
 
 [[Communication]] - How to get in touch
