@@ -12,7 +12,7 @@
     * First aid kits
     
 
-Membership policies
+* Membership policies
     * [[Safeguarding at Makerspace]]
     * No smoking policy 
 
