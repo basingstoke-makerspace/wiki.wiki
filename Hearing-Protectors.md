@@ -94,7 +94,7 @@ hearing protector for 5 min in a 8-hour shift, the maximum protection will be 20
 
 ## Ear protectors must be used ALL THE TIME to get full benefit.
 
-## 2.12 How should I care for my hearing protection device?
+##How should I care for my hearing protection device?
  * Follow the manufacturer's instructions.
    * Check hearing protection regularly for wear and tear.
    * Replace ear cushions or plugs that are no longer pliable.
