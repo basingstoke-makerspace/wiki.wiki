@@ -2,9 +2,11 @@
 * Lulzbot Taz 4 3D Printer
 * CNC Carving Machine
 * [[Vinyl Cutter]]
+* Smartboard
 
 ## Wishlist
 
+* Projector
 * Dremel
 * Soldering
 * Hand tools
