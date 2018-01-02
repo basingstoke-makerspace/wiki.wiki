@@ -10,7 +10,12 @@
     * Heaters
     * Fire extinguishers
     * First aid kits
-    * No smoking policy
+    
+
+Membership policies
+    * [[Safeguarding at Makerspace]]
+    * No smoking policy 
+
 
 * Equipment use policies
     * Charging for usage
