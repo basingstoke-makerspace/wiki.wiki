@@ -2,6 +2,6 @@
 * [[Events and Talks]]
 * [[Activities and Interests]]
 * [[Equipment]]
-* [[Communication]] - How to get in touch
+* [[Communication]]
 * [[People]]
 * [[Safety]]
