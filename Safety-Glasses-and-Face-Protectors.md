@@ -73,7 +73,7 @@ limitations for each type of eye or face protection.
 If you are at risk for eye or face injury at work, you should wear appropriate protection.
 To select the proper protectors follow the recommendations in the table below.
 
-**Selection of Eye and Face Protection**
+**# Selection of Eye and Face Protection**
 
 * ## Flying objects
     * Use Spectacles (1A), Goggles (2A,2B), Non-Rigid Hood(5A,5B) or Face Shield(6A)   
