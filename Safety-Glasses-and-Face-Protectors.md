@@ -17,21 +17,21 @@ Comparison of Lens Material Characteristics
 
 * Polycarbonate  
      * Strongest material for impact resistance
-      * Lightweight
-      * Can be coated for scratch resistance
-      * Most have built-in UV radiation protection
+     * Lightweight
+     * Can be coated for scratch resistance
+     * Most have built-in UV radiation protection
 * Plastic (CR39)  
-      * About one-half the weight of glass
-      * Resistant to solvents and pitting
-      * More choices for coatings and tinting
+     * About one-half the weight of glass
+     * Resistant to solvents and pitting
+     * More choices for coatings and tinting
 * Trivex  
-      * More impact resistant than CR39 Plastic
-      * Less impact resistant than polycarbonate
-      * UV radiation absorption properties
+     * More impact resistant than CR39 Plastic
+     * Less impact resistant than polycarbonate
+     * UV radiation absorption properties
 * Glass  
-      * High-density material (heavy lenses)
-      * Loses impact resistance if scratched
-      * Does not meet impact criteria as set by CSA
+     * High-density material (heavy lenses)
+     * Loses impact resistance if scratched
+     * Does not meet impact criteria as set by CSA
 
 **1.3 What is the difference between plastic and polycarbonate?**
 
