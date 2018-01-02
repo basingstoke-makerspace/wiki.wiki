@@ -32,18 +32,16 @@
 * Do not carry tools in a way that interferes with using both hands on a ladder, while climbing on a structure, or when doing any hazardous work. If working on a ladder or scaffold, tools should be raised and lowered using a bucket and hand line.
 * Do not carry a sharp tool in your pocket.
 
-### Specific Hand-tools
-
 ## Handsaws
 
 Saws are made in various shapes and sizes and for many uses. Use the correct saw for the job.
-*  Wear safety glasses or goggles, or a face shield (with safety glasses or goggles).
+
+*  Wear safety glasses or goggles, or a face shield (with safety glasses or goggles).
 *  Select a saw of proper shape and size for stock being used.
 *  Select a saw with the number of teeth per inch (TPI) in order to get the desired finish. For example: a coarse tooth blade (e.g., 2 or 3 TPI) should be used for thicker stock. 18 to 32 TPI should be used on thinner metals or plastic (0.5 cm or 1/4 inch). General wood cutting typically requires about 4 TPI.
 *  Choose a saw handle that keeps wrist in a natural position in the horizontal plane.
 *  Choose saw with a handle opening of at least 12 cm (5 in.) long and 6 cm (2.5 in.) wide and slanted at a 15° angle.
-
-* Saws are made in various shapes and sizes and for many uses. Use the correct saw for the job.
+*  Saws are made in various shapes and sizes and for many uses. Use the correct saw for the job.
 *  Wear safety glasses or goggles, or a face shield (with safety glasses or goggles).
 *  Select a saw of proper shape and size for stock being used.
 *  Select a saw with the number of teeth per inch (TPI) in order to get the desired finish. For example: a coarse tooth blade (e.g., 2 or 3 TPI) should be used for thicker stock. 18 to 32 TPI should be used on thinner metals or plastic (0.5 cm or 1/4 inch). General wood cutting typically requires about 4 TPI.
@@ -58,8 +56,10 @@ Saws are made in various shapes and sizes and for many uses. Use the correct saw
 *  Protect teeth of saw when not in use.
 *  Keep saw blades clean.
 
-### Hacksaw
+### Hacksaws
+
 Select correct blade for material being cut.
+
 *  Secure blade with the teeth pointing forward. Tighten the nut until the blade is under tension.
 *  Keep blade rigid, and frame properly aligned.
 *  Cut using steady strokes, directed away from you.
