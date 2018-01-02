@@ -1,7 +1,7 @@
 * Formal Health and Safety policy.
     * Formal training plan for members
     * Accident reporting policy 
-    * Protective equipment
+    * [[Personal Protective Equipment Guide]]
     * Fire Safety
 * Formal Health and Safety assessments
     * Risk assessments
