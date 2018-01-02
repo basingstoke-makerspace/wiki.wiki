@@ -60,7 +60,6 @@ on. Keep them in a case when they are not being worn.
 interfere with vision and do not provide protection.
      * Replace damaged parts only with identical parts from the original manufacturer to
 ensure the same safety rating.
-Personal Protective Equipment Guide 17th October 2015 Page 4 of 10
 
 **1.5 What should I know about lens colours?**
 
@@ -73,17 +72,17 @@ limitations for each type of eye or face protection.
 If you are at risk for eye or face injury at work, you should wear appropriate protection.
 To select the proper protectors follow the recommendations in the table below.
 
-**# Selection of Eye and Face Protection**
+# Selection of Eye and Face Protection
 
 * ## Flying objects
     * Use Spectacles (1A), Goggles (2A,2B), Non-Rigid Hood(5A,5B) or Face Shield(6A)   
-    * Chipping, drilling, scaling, grinding, polishing, buffing,riveting, punching, shearing, hammer mills, crushing,
+    * Chipping, drilling, scaling, grinding, polishing, buffing, riveting, punching, shearing, hammer mills, crushing,
 heavy sawing, planning, wire and strip handling, hammering, unpacking, nailing, punch press, lathe work,
 etc.
 
 * ## Flying particles, dust, wind, etc.
     * Use Spectacles (1A), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
-    * Woodworking, sanding, light metal working and machining, exposure to dust and wind, resistance welding (no radiation exposure), sand, cement, agregate handling, painting, concrete work, plastering,material batching and mixing.
+    * Woodworking, sanding, light metal working and machining, exposure to dust and wind, resistance welding (no radiation exposure), sand, cement, aggregate handling, painting, concrete work, plastering, material batching and mixing.
 
 * ## Heat, sparks and splash from molten materials 
     * Spectacles (1B), Goggles (2C), Non-Rigid Hood(5C,5D), Face Shield(6b,6C)   
@@ -96,7 +95,7 @@ bitumen handling
 
 * ## Abrasive blasting materials
     * Use  Goggles (2B), Non-Rigid Hood(5B), Face Shield(6B)   
-    * Sand blasting, shot blasting, shotcreting
+    * Sand blasting, shot blasting, shot-creting
 
 * ## Glare, stray light (for reduction of visible radiation)
     * Use Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6B)   
@@ -108,6 +107,6 @@ bitumen handling
 
 * ## Injurious optical radiation (large reduction of optical radiation)
     * Welding Helmet (Class3) Welding Hand shield (Class 4)   
-    * Electric arc welding, heavy gas cutting, plasma spraying and cutting, inert gas shielded arc welding, atomic hydrogen welding, Sand blasting, shot blasting, shotcreting
+    * Electric arc welding, heavy gas cutting, plasma spraying and cutting, inert gas shielded arc welding, atomic hydrogen welding, Sand blasting, shot blasting, shot-creting
 
 
