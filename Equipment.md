@@ -1,3 +1,5 @@
+**Specific equipment**
+
 * 40W Laser Cutter
 * Lulzbot Taz 4 3D Printer
 * CNC Carving Machine
