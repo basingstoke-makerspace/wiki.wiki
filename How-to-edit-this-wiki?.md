@@ -9,7 +9,7 @@ Click edit on any page or section and start making changes.
 
 *The basic markup you need are '''<nowiki>==headings==</nowiki>''', '''<nowiki>*list items</nowiki>''' and '''<nowiki>[[page links]]</nowiki>'''.
 *To find out more remember you can edit to see the source or go to [http://www.mediawiki.org/wiki/Help:Formatting http://www.mediawiki.org/wiki/Help:Formatting]
-*Try things out at [[Special:MyPage]]
+
 
 ## Create a new page.
 
@@ -17,7 +17,7 @@ There are several ways to start a new page
 *<nowiki>[[link to it]]</nowiki> from another page and start editing
 *search for it
 *type it into the URL
-See [http://www.mediawiki.org/wiki/Help:Starting_a_new_page http://www.mediawiki.org/wiki/Help:Starting_a_new_page]
+See [wiki help](http://www.mediawiki.org/wiki/Help)  or [starting a new page](http://www.mediawiki.org/wiki/Help:Starting_a_new_page)
 
 ## Categories
 
