@@ -12,6 +12,7 @@ substitutes for hearing protectors and should not be worn where hearing protecto
 required to protect against exposure to noise.
 
 ## Select hearing protection that is:
+
  * Correct for the job.
  * Provides adequate protection. Check the manufacturer's literature.
  * Comfortable enough to be accepted and worn.
