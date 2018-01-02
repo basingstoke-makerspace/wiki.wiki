@@ -1,19 +1,19 @@
 ## Welcome to the [[Basingstoke Makerspace|What is a Makerspace?]] wiki!
 All members are free to edit/add content, please contact us on the [[google group|Communication]] for access.
 
-[[Events and Talks]]
+* [[Events and Talks]]
 
-[[Activities and Interests]]
+* [[Activities and Interests]]
 
-[[Projects]]
+* [[Projects]]
 
-[[Equipment]] - (Including instructions and Risk Assessments)
+* [[Equipment]] - (Including instructions and Risk Assessments)
 
-[[Communication]] - How to get in touch
+* [[Communication]] - How to get in touch
 
-[[People]]
+* [[People]]
 
-[[Safety]]
+* [[Safety]]
 
 [[Makerspace policies]]
 
