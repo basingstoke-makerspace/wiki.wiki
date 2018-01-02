@@ -13,10 +13,11 @@ Click edit on any page or section and start making changes.
 
 ## Create a new page.
 
-There are several ways to start a new page
-*<nowiki>[[link to it]]</nowiki> from another page and start editing
-*search for it
-*type it into the URL
+There are several ways to start a new page: 
+*  Link to it from another page and start editing
+*  Search for it
+*  Type it into the URL
+
 See [wiki help](http://www.mediawiki.org/wiki/Help)  or [starting a new page](http://www.mediawiki.org/wiki/Help:Starting_a_new_page)
 
 ## Categories
@@ -30,7 +31,6 @@ To categorise pages add <nowiki>[[Category:My Group of Pages]]</nowiki> to a pag
 *Don't worry about organisation too much. Pages can be moved around, split/combined, categorised easily later.
 *Don't try to own pages. The wiki is a community effort, expect people to make changes, tidy up formatting, etc. Big exceptions to this are User: and Project: pages which have clear ownership
 *Likewise, respect other people. They may have different formatting preferences or even disagree about facts but try not to make unnecesary changes or start an editing war. If in doubt we can all talk to each other. :)
-See more tips and examples at [[help:examples]]
 
 ## Further Info
 
