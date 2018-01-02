@@ -1,19 +1,14 @@
 
-**1.1 How do I recognize safety glasses?**
+**1.1 Types of Safety glasses**
 
-Lenses: The Canadian Standards Association (CSA)-certified safety glasses have plastic
-polycarbonate lenses. They are stronger than regular lenses, are impact-resistant, and come
-in prescription and non-prescription (plano or zero-power lens) forms.
-Markings on safety glasses: The manufacturer or supplier logo is marked (or etched) on all
-approved safety lenses, frames (front and temple), removable side shields, and other parts
-of the glasses, goggles, or helmets.
+* Spectacles (Class 1a,1b)
+* Goggles (Class 2a,2b,2c)
+* Welding Helmet (Class3)
+* Welding Hand shield (Class 4)
+* Non-Rigid hoods (class 5a,5b,5c,5d)
+* Face shields (Class 6a, 6b,6c) 
 
-Frames: Safety frames are stronger than street-wear frames and are often heat resistant.
-They are also designed to prevent lenses from being pushed into the eyes.
-
-**1.2 What are the pros and cons of the different lenses?**
-
-Comparison of Lens Material Characteristics
+**1.2 Comparison of Lens Material Characteristics**
 
 * Polycarbonate  
      * Strongest material for impact resistance
@@ -71,13 +66,51 @@ Personal Protective Equipment Guide 17th October 2015 Page 4 of 10
 
 Lenses can be clear, tinted, photochromic or polarized. Each type offers various levels of
 ultraviolet protection, including no protection (even when coloured). Do not be fooled by
-the colour of the lenses.
-Conduct a hazard assessment to identify the hazards that workers may be exposed to, and
-then select appropriate PPE when engineering controls or other more permanent methods
-of control are not possible. Consult with the PPE manufacturer about the uses and
+the colour of the lenses. Consult with the PPE manufacturer about the uses and
 limitations for each type of eye or face protection.
 
 **1.6 How do I select the proper safety glasses and face protection?**
 If you are at risk for eye or face injury at work, you should wear appropriate protection.
 To select the proper protectors follow the recommendations in the table below.
-Selection of Eye and Face Protection
+
+**Selection of Eye and Face Protection**
+
+* Flying objects  - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
+
+    * Chipping, drilling, scaling, grinding, polishing, buffing,riveting, punching, shearing, hammer mills, crushing,
+heavy sawing, planning, wire and strip handling, hammering, unpacking, nailing, punch press, lathe work,
+etc.
+
+* Flying particles, dust, wind, etc.  - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
+
+    * Woodworking, sanding, light metal working and machining, exposure to dust and wind, resistance welding (no radiation exposure), sand, cement, agregate handling, painting, concrete work, plastering,material batching and mixing.
+
+* Heat, sparks and splash from molten materials - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
+
+    * Babbiting, casting, pouring molten metal, brazing, soldering, spot welding, stud welding, hot dipping operations
+
+* Acid splash, chemical burns - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
+
+    * Acid and alkali handling, degreasing, pickling and plating operations, glass breakage, chemical spray, liquid
+bitumen handling
+
+* Abrasive blasting materials - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
+
+    * Sand blasting, shot blasting, shotcreting
+
+* Glare, stray light (for reduction of visible radiation) - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
+
+    * Reflecting, bright sun and lights, reflected welding flash, photographic copying
+
+* Injurious optical radiation (moderate reduction of optical radiation) - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
+
+    * Torch cutting, welding, brazing, furnace work, metal
+pouring, spot welding, photographic copyring
+
+* Injurious optical radiation (large reduction of optical radiation) - Spectacles (1A,1B), Goggles (2A,2B), Non-Rigid Hood(5A,5B), Face Shield(6A)   
+
+    * Electric arc welding, heavy gas cutting, plasma spraying and cutting, inert gas shielded arc welding, atomic hydrogen welding
+
+    * Sand blasting, shot blasting, shotcreting
+
+
