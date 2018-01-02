@@ -1,5 +1,5 @@
-* Emergencies
-    * Contact phone numbers  -  (07479555217)
+* Emergencies -  ring +447469 770833 to contact a Director
+    * Alternate contact phone numbers   - +44747 9555217
     * What to do in an emergency
     * Reporting an accident
     
