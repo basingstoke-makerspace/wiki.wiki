@@ -1,4 +1,6 @@
-* Member Projects
-    *  [Self Balancing Robot  - Steve Davidson (Jan 2018) ](https://stevedee.net/2017/08/11/self-balancing-robot/)
-
-
+* Maker space activities
+   * Electrical installation
+   * Card access for makerspace
+   * Outdoor clean-up
+   * Dividing up the space for different activities
+   * Broadband supplier and wired vs WiFi policy within the space
