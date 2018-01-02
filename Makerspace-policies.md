@@ -5,17 +5,28 @@
     * Heaters
     * Fire extinguishers
     * First aid kits
-* No smoking policy
-* Internet
-    * How to access the internet
-* Policy on charging for usage
-* Policy on personal kit brought to the space to work on individually
-* Policy on induction for specific equipment
+    * No smoking policy
+
+* Equipment use policies
+    * Charging for usage
+    * Personal kit brought to the space
+    * Induction for specific equipment 
+    * Kitchen equipment
+    * Computer equipment
+    * Personal Protective Equipment
+    * Hand Tools Usage Guide
+    * Powered Hand Tools Usage Guide
+    * Woodworking Machines Usage Guide
+    * Metalworking Machines Usage Guide
+    * HPC 3020 Laser Engraver/Cutter 
+    * 3D printers 
+    * Vinyl Cutter 
+     
 * Formal electronic records
      * Electronic records & intellectual property
      * List of equipment donated to Makerspace
      * List of equipment loaned to Makerspace
-     * Kit brought to the space to work on by a group
+
 
 
 
