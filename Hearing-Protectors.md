@@ -13,9 +13,9 @@ required to protect against exposure to noise.
 
 ## Select hearing protection that is:
 
- * Correct for the job.
- * Provides adequate protection. Check the manufacturer's literature.
- * Comfortable enough to be accepted and worn.
+* Correct for the job.
+* Provides adequate protection. Check the manufacturer's literature.
+* Comfortable enough to be accepted and worn.
 
 There are advantages and disadvantages associated with the use of either ear muffs or ear
 plugs.
