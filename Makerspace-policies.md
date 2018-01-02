@@ -18,7 +18,7 @@
     * Induction for specific equipment 
     * Kitchen equipment
     * Computer equipment
-    * Personal Protective Equipment
+    * [[Personal Protective Equipment Guide]]
     * Hand Tools Usage Guide
     * Powered Hand Tools Usage Guide
     * Woodworking Machines Usage Guide
