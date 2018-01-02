@@ -19,3 +19,17 @@
 * Textiles
     * Industrial Sewing Machine
     * Embroiding Machine
+    
+* Equipment use policies 
+    * Kitchen equipment
+    * Computer equipment
+    * Personal Protective Equipment
+    * Hand Tools Usage Guide
+    * Powered Hand Tools Usage Guide
+    * Woodworking Machines Usage Guide
+    * Metalworking Machines Usage Guide
+    * HPC 3020 Laser Engraver/Cutter 
+    * 3D printers 
+    * Vinyl Cutter 
+
+
