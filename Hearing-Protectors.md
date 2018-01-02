@@ -91,5 +91,15 @@ hearing protector for 5 min in a 8-hour shift, the maximum protection will be 20
         99%                      20dB
         99.9%                    30dB
 
+## Ear protectors must be used ALL THE TIME to get full benefit.
 
+## 2.12 How should I care for my hearing protection device?
+ * Follow the manufacturer's instructions.
+   * Check hearing protection regularly for wear and tear.
+   * Replace ear cushions or plugs that are no longer pliable.
+   * Replace a unit when head bands are so stretched that they do not keep ear cushions snugly against the head.
+   * Disassemble ear muffs to clean.
+   * Wash ear muffs with a mild liquid detergent in warm water, and then rinse in clean warm water. Ensure that sound-attenuating material inside the ear cushions does not get wet.
+   * Use a soft brush to remove skin oil and dirt that can harden ear cushions.
+   * Squeeze excess moisture from the plugs or cushions and then place them on a clean surface to air dry. (Check the manufacturer's recommendations first to find out if the ear plugs are washable.)
 
