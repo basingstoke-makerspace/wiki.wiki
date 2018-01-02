@@ -21,7 +21,7 @@ Membership policies
     * Charging for usage
     * Personal kit brought to the space
     * Induction for specific equipment 
-    * Kitchen equipment
+    * [[Kitchen equipment]]
     * Computer equipment
     * [[Personal Protective Equipment Guide]]
     * [[Hand Tools Usage Guide]]
