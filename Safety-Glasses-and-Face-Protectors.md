@@ -16,7 +16,7 @@ They are also designed to prevent lenses from being pushed into the eyes.
 Comparison of Lens Material Characteristics
 
 * Polycarbonate  
-      * Strongest material for impact resistance
+     * Strongest material for impact resistance
       * Lightweight
       * Can be coated for scratch resistance
       * Most have built-in UV radiation protection
