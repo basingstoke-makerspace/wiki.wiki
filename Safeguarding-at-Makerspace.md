@@ -23,9 +23,10 @@ Members should make themselves aware of legal and community responsibilities rel
 Members organising events and activities must actively investigate any risks with respect to safeguarding. If any specific risks are identified the Basingstoke Makerspace safeguarding team must be involved and an Basingstoke Makerspacesafeguarding team member must agree the control measures.
 
 
-'''If feel you are being harassed or witness a breach of this code of conduct, please contact the Basingstoke Makerspace safeguarding team. All reports will be treated in accordance with the confidentially statement below, and will be examined seriously.'''
+If feel you are being harassed or witness a breach of this code of conduct, please contact the Basingstoke Makerspace safeguarding team. All reports will be treated in accordance with the confidentially statement below, and will be examined seriously.
 
-==== Basingstoke Makerspace Safeguarding Team ====
+## Basingstoke Makerspace Safeguarding Team
+
 The team are:
 * ?????????  - Basingstoke Makerspace Member
 * ????????? - Basingstoke Makerspace Member
