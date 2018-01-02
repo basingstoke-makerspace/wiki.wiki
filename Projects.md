@@ -41,7 +41,27 @@
 
 </td>
 
-<td width="300">My main CAD/CAM program. Programmable parametric CAD Other CAD/CAM programs Image engraving Box Joints (also see Tailmaker) Tracing a bitmap into a smooth image Fix 3D meshes (has 3D print capabilities) Good mesh editor for fixing problems Vector image editor program.SVG files Incredible 3D generator. Depth maps to G-code to drive X-Carve Generates G-code for Engraving/Carving. Read, scale, rotate, split, wrap Gcode X-Carve dedicated CAD/CAM G-Code Senders Best G-code sender to drive the X-Carve Online G-code commenter Wooden gear design Commercial touch plate</td>
+<td width="300">
+My main CAD/CAM program. 
+Programmable parametric CAD 
+Other CAD/CAM programs 
+Image engraving 
+Box Joints (also see Tailmaker) 
+Tracing a bitmap into a smooth image 
+Fix 3D meshes (has 3D print capabilities) 
+Good mesh editor for fixing problems 
+Vector image editor program.
+SVG files 
+Incredible 3D generator. 
+Depth maps to G-code to drive X-Carve 
+Generates G-code for Engraving/Carving.
+Read, scale, rotate, split, wrap Gcode 
+X-Carve dedicated CAD/CAM
+G-Code Senders 
+Best G-code sender to drive the X-Carve 
+Online G-code commenter 
+Wooden gear design 
+Commercial touch plate</td>
 
 </tr>
 
