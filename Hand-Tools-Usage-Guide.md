@@ -65,7 +65,7 @@ Select correct blade for material being cut.
 *  Cut using steady strokes, directed away from you.
 *  Use entire length of blade in each cutting stroke.
 *  Use light machine oil on the blade to keep it from overheating and breaking.
-*    Cut harder materials more slowly than soft materials.
+*  Cut harder materials more slowly than soft materials.
 *  Clamp thin, flat pieces requiring edge cutting.
 *  Keep saw blades clean and lightly oiled.
 *  Do not apply too much pressure on the blade as the blade may break.
