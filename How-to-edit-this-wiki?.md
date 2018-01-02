@@ -35,4 +35,5 @@ To categorise pages add '''<nowiki>[[Category:My Group of Pages]]</nowiki>''' to
 ## Further Info
 
 *See [http://www.mediawiki.org/wiki/Help:Editing http://www.mediawiki.org/wiki/Help:Editing] for more help
-*Ask on the [https://groups.google.com/d/topic/reading-hackspace/UAfdLQr5u1E/discussion google group] for more help or feature requests
+
+*Ask on  [[Google group|https://groups.google.com/forum/#!forum/bsk-makerspace]],  for more help or feature requests
