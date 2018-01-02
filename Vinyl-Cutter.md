@@ -2,7 +2,7 @@
 With a 610mm/24Inch cutting width.
 * Donated by [[rLab]]
 
-##Risks
+## Risks
 
 * Keep hair/loose clothing clear of the rollers
 * Check for signs of damage to the case or frayed cables
