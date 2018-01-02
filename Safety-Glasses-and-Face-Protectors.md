@@ -88,7 +88,7 @@ etc.
     * Spectacles (1B), Goggles (2C), Non-Rigid Hood(5C,5D), Face Shield(6b,6C)   
     * Babbiting, casting, pouring molten metal, brazing, soldering, spot welding, stud welding, hot dipping operations
 
-* Acid splash, chemical burns
+* ## Acid splash, chemical burns
     * Goggles (2B), Non-Rigid Hood(5B), Face Shield(6B)   
     * Acid and alkali handling, degreasing, pickling and plating operations, glass breakage, chemical spray, liquid
 bitumen handling
