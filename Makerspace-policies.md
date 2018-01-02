@@ -1,3 +1,8 @@
+* Emergencies
+    * Contact phone numbers  -  (07479555217)
+    * What to do in an emergency
+    * Reporting an accident
+    
 * Premises  
     * How to access building
     * Securing the building
