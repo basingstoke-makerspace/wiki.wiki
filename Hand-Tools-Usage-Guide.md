@@ -1,6 +1,6 @@
 ### General Hand Tool Operation
 
-* Always provide training on how to choose the right tool for the job, how to correctly use each tool, and how to identify when tools need repair.
+* Always ask if you do not know the right tool for the job, how to correctly use each tool, or how to identify when tools need repair.
 * Select the right tool for the job. Substitutes increase the chance of having an accident.
 * Use tools designed to allow wrist to stay straight. Avoid using hand tools with your wrist bent.
 * Ensure that employees are properly trained in the safe use of hand tools.
