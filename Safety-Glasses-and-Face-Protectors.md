@@ -50,26 +50,25 @@ and injecting them into a mould.
 
 If eye protection is required, establish a complete eye safety protection program including
 selection, fit testing, training, maintenance and inspection.
-*  1.4.1 Fit
- Ensure your safety glasses fit properly. Eye size, bridge size and temple length all
+* 1.4.1 Fit
+     * Ensure your safety glasses fit properly. Eye size, bridge size and temple length all
 vary. Safety glasses should be individually assigned and fitted.
- Wear safety glasses so that the temples fit comfortably over the ears. The frame
+     * Wear safety glasses so that the temples fit comfortably over the ears. The frame
 should be as close to the face as possible and adequately supported by the bridge of
 the nose.
-*  1.4.2 Care
-Safety glasses need maintenance.
- Clean your safety glasses daily. Follow the manufacturer's instructions. Avoid rough
-handling that can scratch lenses.
- Scratches impair vision and can weaken lenses.
- Store your safety glasses in a clean, dry place where they cannot fall or be stepped
+* 1.4.2 Care
+     * Safety glasses need maintenance. Clean your safety glasses daily. Follow the manufacturer's instructions. Avoid rough handling that can scratch lenses.
+     * Scratches impair vision and can weaken lenses.
+     * Store your safety glasses in a clean, dry place where they cannot fall or be stepped
 on. Keep them in a case when they are not being worn.
- Replace scratched, pitted, broken, bent or ill-fitting glasses. Damaged glasses
+     * Replace scratched, pitted, broken, bent or ill-fitting glasses. Damaged glasses
 interfere with vision and do not provide protection.
- Replace damaged parts only with identical parts from the original manufacturer to
+     * Replace damaged parts only with identical parts from the original manufacturer to
 ensure the same safety rating.
 Personal Protective Equipment Guide 17th October 2015 Page 4 of 10
 
 **1.5 What should I know about lens colours?**
+
 Lenses can be clear, tinted, photochromic or polarized. Each type offers various levels of
 ultraviolet protection, including no protection (even when coloured). Do not be fooled by
 the colour of the lenses.
