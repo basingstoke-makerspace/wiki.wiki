@@ -22,7 +22,7 @@ See [wiki help](http://www.mediawiki.org/wiki/Help)  or [starting a new page](ht
 
 ## Categories
 
-To categorise pages add <nowiki>[[Category:My Group of Pages]]</nowiki> to a page.
+To categorise pages add '''<nowiki>[[Category:My Group of Pages]]</nowiki>''' to a page.
 *Categories can be added to categories as well but they work best treated like tags more than a strict tree
 
 ## Tips
