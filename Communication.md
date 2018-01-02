@@ -14,3 +14,4 @@ For spreading the word and showing examples, please direct discussions to the Go
 * [[Twitter|https://twitter.com/BSK_Makerspace/]]
 * [[Meetup|https://www.meetup.com/Basingstoke-Makerspace/]]
 * [[Instagram|https://www.instagram.com/basingstokemakerspace/]]
+
