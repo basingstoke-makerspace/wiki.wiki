@@ -1,6 +1,3 @@
-# Makerspace User Agreement
- 
-
 Users of the MakerSpace are subject to the rules in this User Agreement  as well as any other applicable  policies and procedures. Failure to abide by all applicable policies and procedures will result in suspension or loss of MakerSpace use privileges.
 
 Users must complete and sign the  MakerSpace User Agreement before using the MakerSpace. Upon completion of the MakerSpace User Agreement form, a MakerSpace ID  and card access will be issued to signify that the completed agreement form has been signed.  Select material, equipment, and tools require a MakerSpace card access.
