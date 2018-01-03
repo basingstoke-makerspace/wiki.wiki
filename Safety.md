@@ -3,7 +3,7 @@
     * Accident reporting policy 
     * [[Personal Protective Equipment Guide]]
     * [[Smoking alcohol and drugs]]
-    * Fire Safety
+    * [[Fire Safety]]
     * Single working and unattended equipment operation
 * Formal Health and Safety assessments
     * Risk assessments
