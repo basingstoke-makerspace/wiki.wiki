@@ -1,0 +1,1 @@
+The building is a no smoking zone. We kindly ask that smokers use the external area to the left of the front entrance. 
