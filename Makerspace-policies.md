@@ -14,6 +14,7 @@
 
 * Membership policies
     * [[Safeguarding at Makerspace]]
+    * [[New member procedure]]
     * No smoking policy
     * Storage of project materials 
 
