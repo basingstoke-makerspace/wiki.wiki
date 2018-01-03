@@ -1,4 +1,4 @@
-#  The Smoking, drugs and alcohol policy has the following aims:
+#  This policy has the following aims:
  
 * To maintain a safe and healthy environment for members and visitors. 
 * To minimize drug and alcohol related injuries to persons or property. 
