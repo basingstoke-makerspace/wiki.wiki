@@ -11,7 +11,7 @@
     * Fire extinguishers
     * First aid kits
     * Storage of project materials 
-    * [[Smoking alchohol & drugs]]
+    * [[Smoking alchohol and drugs]]
     * [[Safety]]    
 
 * Membership policies
