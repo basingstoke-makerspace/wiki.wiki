@@ -10,15 +10,15 @@
     * Heaters
     * Fire extinguishers
     * First aid kits
-    
+    * Storage of project materials 
+    * [[No smoking policy]]
+    * [[Safety]]    
 
 * Membership policies
     * [[Makerspace rules]]
     * [[Safeguarding at Makerspace]]
     * [[Makerspace user agreement]]
-    * No smoking policy
-    * Storage of project materials 
-
+    * [[Brochure for prospective members]]
 
 * Equipment use policies
     * Charging for usage
