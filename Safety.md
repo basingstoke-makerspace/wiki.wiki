@@ -3,6 +3,7 @@
     * Accident reporting policy 
     * [[Personal Protective Equipment Guide]]
     * Fire Safety
+    * Single working and unattended equipment operation
 * Formal Health and Safety assessments
     * Risk assessments
         * Responsible people
