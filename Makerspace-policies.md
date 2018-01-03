@@ -16,7 +16,6 @@
     * [[Makerspace rules]]
     * [[Safeguarding at Makerspace]]
     * [[Makerspace user agreement]]
-    * [[New member sign-up form]]
     * No smoking policy
     * Storage of project materials 
 
