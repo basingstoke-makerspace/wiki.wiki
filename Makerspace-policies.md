@@ -23,6 +23,7 @@
 * Equipment use policies
     * Charging for usage
     * Personal kit brought to the space
+    * [[Unattended equipment policy]]
 
      
 * Formal electronic records
