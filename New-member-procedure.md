@@ -10,7 +10,7 @@ We're standing on the shoulders of the members that came before us, and we're on
 Another big thing about the makerspace is the skill sharing, social nature of it. We're all in this together, and we need to work together to make the space more excellent over time. 
 
 ## Members responsibilities in the makerspace
-*Know and follow the [[rules]], keep in mind these key ones:
+*Know and follow the [[Makerspace rules]], keep in mind these key ones:
 **Members must not use any tool they cannot verify is safe to use themselves
 **Members must not use any tool they do not know how to use safely
 **Members must prevent other members from using tools in an unsafe fashion
