@@ -1,5 +1,5 @@
 
-Makerspace User Agreement
+# Makerspace User Agreement
  
 
 Users of the MakerSpace are subject to the rules in this User Agreement  as well as any other applicable  policies and procedures. Failure to abide by all applicable policies and procedures will result in suspension or loss of MakerSpace use privileges.
@@ -11,21 +11,21 @@ Basingstoke  MakerSpace membership is available for makers of ages 18 and up.  U
 Users of the  MakerSpace agree to respect any and all applicable copyright laws and licensing agreements. Furthermore, users agree not to use the MakerSpace in violation of any local, county, or national, regulations, or laws.
 
 When using the Basingstoke Makerspace, I agree to:
-• Ask for help when I am uncertain of what to do or how to operate equipment.
-•Report accidents and injuries immediately   to Makerspace staff.
-•Act responsibly and be courteous to other MakerSpace users.
-•Check in and check out  when entering and exiting.
-•Use safety guidelines and safety gear   (glasses, gloves, etc.)
-•Work and behave in a way that  protects the safety of myself and others  .
-•Take responsibility for my own materials and property.
-•Use the Makerspace for  maker activities only.
-•Respect and abide by all  Basingstoke makerspace guidelines and policies
+* Ask for help when I am uncertain of what to do or how to operate equipment.
+* Report accidents and injuries immediately   to Makerspace staff.
+* Act responsibly and be courteous to other MakerSpace users.
+* Check in and check out  when entering and exiting.
+* Use safety guidelines and safety gear   (glasses, gloves, etc.)
+* Work and behave in a way that  protects the safety of myself and others  .
+* Take responsibility for my own materials and property.
+* Use the Makerspace for  maker activities only.
+* Respect and abide by all  Basingstoke makerspace guidelines and policies
 
 When using the Basingstoke Makerspace, I agree  NOT to:
-Leave  food and drinks without lids in the Makerspace.
-Use the Makerspace to create any objects that endanger anyone.
-Bring alcohol of any kind into the MakerSpace.
-Use  files, data, images, or any other materials  that will infringe any law or statute, or infringe upon any third-party’s copyright, patent, proprietary or intellectual property rights.
+* Leave  food and drinks without lids in the Makerspace.
+* Use the Makerspace to create any objects that endanger anyone.
+* Bring alcohol of any kind into the MakerSpace.
+* Use  files, data, images, or any other materials  that will infringe any law or statute, or infringe upon any third-party’s copyright, patent, proprietary or intellectual property rights.
 
 I agree that I have completed and fully understand the  Basingstoke Makerspace Safety Orientation  and that I am aware of the risks associated with using the equipment in the space.
 
