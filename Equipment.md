@@ -4,7 +4,8 @@
 * Lulzbot Taz 4 3D Printer
 * CNC Carving Machine
 * [[Vinyl Cutter]]
-* Smartboard
+* Smartboard 
+
 
 **General equipment**
 
@@ -14,6 +15,8 @@
 * [[Hand Tools Usage Guide]]
 * Powered Hand Tools Usage Guide
 * Woodworking Machines Usage Guide
+* Powered Hand Tools Usage Guide
+* Metalworking Machines Usage Guide
 * Metalworking Machines Usage Guide
 
 **Wishlist**
