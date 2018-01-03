@@ -13,6 +13,7 @@
     
 
 * Membership policies
+    * [[Makerspace rules]]
     * [[Safeguarding at Makerspace]]
     * [[New member procedure]]
     * No smoking policy
