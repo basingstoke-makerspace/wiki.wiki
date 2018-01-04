@@ -4,7 +4,8 @@
 
 ### Primary contact is our [[Google group|https://groups.google.com/forum/#!forum/bsk-makerspace]], free for anyone to join.
 
-* Website: [[http://www.basingstokemakerspace.org.uk]]
+* Website: [[http://www.basingstokemakerspace.org.uk]] 
+* Basingstoke Makerspace Wiki: [https://github.com/basingstoke-makerspace/wiki/wiki](https://github.com/basingstoke-makerspace/wiki/wiki)
 * Join [[our Discord channel|https://discord.gg/vmXYJDw]] for text/voice chat
 * Email admin@basingstokemakerspace.org.uk or ring +447469 770833 to contact a Director
 
