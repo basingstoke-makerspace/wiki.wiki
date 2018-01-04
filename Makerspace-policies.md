@@ -11,12 +11,13 @@
     * Fire extinguishers
     * First aid kits
     * Storage of project materials 
+    * [[Safeguarding at Makerspace]]
     * [[Smoking alchohol and drugs]]
     * [[Safety]]    
 
 * Membership policies
+    * [[Become a Member]]
     * [[Makerspace rules]]
-    * [[Safeguarding at Makerspace]]
     * [[Makerspace user agreement]]
     * [[Brochure for prospective members]]
 
