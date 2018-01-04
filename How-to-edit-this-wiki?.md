@@ -27,10 +27,10 @@ To categorise pages add '''<nowiki>[[Category:My Group of Pages]]</nowiki>''' to
 
 ## Tips
 
-*Save early and often. Don't worry about incomplete pages or changes. A skeleton of info can always be filled out later.
-*Don't worry about organisation too much. Pages can be moved around, split/combined, categorised easily later.
-*Don't try to own pages. The wiki is a community effort, expect people to make changes, tidy up formatting, etc. Big exceptions to this are User: and Project: pages which have clear ownership
-*Likewise, respect other people. They may have different formatting preferences or even disagree about facts but try not to make unnecesary changes or start an editing war. If in doubt we can all talk to each other. :)
+* Save early and often. Don't worry about incomplete pages or changes. A skeleton of info can always be filled out later.
+* Don't worry about organisation too much. Pages can be moved around, split/combined, categorised easily later.
+* Don't try to own pages. The wiki is a community effort, expect people to make changes, tidy up formatting, etc. Big exceptions to this are [[People]]: and [[Projects]] pages which have clear ownership
+* Likewise, respect other people. They may have different formatting preferences or even disagree about facts but try not to make unnecesary changes or start an editing war. If in doubt we can all talk to each other. :)
 
 ## Further Info
 
