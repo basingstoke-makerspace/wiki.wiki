@@ -1,5 +1,8 @@
 ## Welcome to the [[Basingstoke Makerspace|What is a Makerspace?]] wiki!
+
 All members are free to edit/add content, please contact us on the [[google group|Communication]] for access.
+
+Click on  the makerspace logo in the navigation box ob the right to return to this page
 
 * [[Events and Talks]]
 
