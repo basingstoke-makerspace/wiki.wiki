@@ -2,7 +2,7 @@
 
 All members are free to edit/add content, please contact us on the [[google group|Communication]] for access.
 
-Click on  the makerspace logo in the navigation box ob the right to return to this page
+You can lick on the makerspace logo in the navigation box om the right at any time to return to this page
 
 * [[Events and Talks]]
 
