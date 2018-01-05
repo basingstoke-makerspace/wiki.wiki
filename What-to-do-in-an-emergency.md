@@ -19,6 +19,8 @@
 
 In order to be prepared for any emergency event, the Makerspace has a plan for reasonably foreseeable incidents and prepared this outlining procedures to be followed in such an event. These plans will be discussed with the emergency services before being finalised.
 
+## Aims of procedure
+
 * Establish procedures to be followed by employees in the event of an emergency situation, including:-
     * Appoint persons to be responsible for specific procedures in the event of an emergency situation including:- 
     * fire wardens 
