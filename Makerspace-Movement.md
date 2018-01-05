@@ -6,8 +6,8 @@ The Maker community, in common with Men's sheds, and other supportive groups suc
 
 * [RLab - Reading Hackspace](http://rlab.org.uk/)
 * [NADHack - Newbury Makerspace](https://www.facebook.com/newburyhackspace/)
-• [Oxford Hackspace](https://oxhack.org/) 
-• [SoMakeIt - Southampton](https://www.somakeit.org.uk/) 
-•Swindon Hackspace
+* [Oxford Hackspace](https://oxhack.org/) 
+* [SoMakeIt - Southampton](https://www.somakeit.org.uk/) 
+* Swindon Hackspace
 
  
