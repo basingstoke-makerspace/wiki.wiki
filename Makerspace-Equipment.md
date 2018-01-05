@@ -1,13 +1,12 @@
 **Specific equipment**
 
-| Equipment  | Help  | Risk register  |  Owner | Comment |
-|:-:|:-:|:-:|:-:|:-:|
-| 40W Laser Cutter  |   |   |   |   |
-| Lulzbot Taz 4 3D Printer  |   |   |   |   |
-| CNC Carving Machine  |   |   |   |   |
-| [[Vinyl Cutter]]  |   |   |   |   
-|  Smartboard  |   |   |   | 
- 
+* 40W Laser Cutter
+* Lulzbot Taz 4 3D Printer
+* CNC Carving Machine
+* [[Vinyl Cutter]]
+* Smartboard 
+
+
 **General equipment**
 
 * [[Kitchen equipment]]
