@@ -1,6 +1,6 @@
 Contravention of these rules will likely result in you being asked to leave the space.  In some cases, at the discretion of the Directors, this will be permanent.
 
-Rules
+## Rules
  * Rules listed earlier in the list below trump all rules listed later in the list.
  * <div id="Rule 1"> **Rule 1 **    The directors discretion and decision trumps all rules.
  * <div id="Rule 2"> **Rule 2**    Be Safe.</div>
