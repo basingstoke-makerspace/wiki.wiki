@@ -126,7 +126,8 @@ The aim of this page is to provide links to software that is best (in terms of c
 * 3D Scanning 
 * 3D scanning with Xbox Kinect 
 * IP camera display 
-* 3D model to cardboard with tabs [Wikipedia List](https://en.wikipedia.org/wiki/Comparison_of_photogrammetry_software)
+* 3D model to cardboard with tabs 
+* [Wikipedia List](https://en.wikipedia.org/wiki/Comparison_of_photogrammetry_software)
 
 </td>
 
