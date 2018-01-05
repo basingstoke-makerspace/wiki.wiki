@@ -1,9 +1,8 @@
-### **The aim of this page is to provide links to software that I have found best (in terms of cost and usability) i.e. actual software that I personally regularly use and would recommend to others.**
+The aim of this page is to provide links to software that is best (in terms of cost and usability) i.e. software that I regularly use and would recommend to others.
 
 # CNC relevant
 
 <table>
-
 <tbody>
 
 <tr>
@@ -69,7 +68,7 @@
 
 <td></td>
 
-<td width="250">
+<td>
 
 *   [Photoshop-6](http://www.adobe.com/uk/products/photoshopfamily.html)
 *   [Irfanview](http://www.irfanview.com/) (Free)
@@ -79,7 +78,15 @@
 
 </td>
 
-<td width="300">(Commercial) photo-editing Free image editor and file re-namer Usable video editor Screen Video grab Video format converter</td>
+<td>
+
+* (Commercial) photo-editing
+* Free image editor and file re-namer 
+* Usable video editor 
+* Screen Video grab 
+* Video format converter
+
+</td>
 
 </tr>
 
@@ -95,9 +102,8 @@
 
 <tr>
 
-<td></td>
 
-<td width="250">
+<td>
 
 *   [Agisoft-Photoscan](http://www.agisoft.com/)
 *   [K-scan](http://www.kscan3d.com/) (Free)
@@ -111,7 +117,18 @@
 
 </td>
 
-<td width="300">Best Photogrammetry 3D scanning 3D Scanning system 3D Scanning 3D Scanning 3D scanning with Xbox Kinect IP camera display 3D model to cardboard with tabs [Wikipedia List](https://en.wikipedia.org/wiki/Comparison_of_photogrammetry_software)</td>
+<td>
+
+* Best Photogrammetry 
+* 3D scanning 
+* 3D Scanning system 
+* 3D Scanning 
+* 3D Scanning 
+* 3D scanning with Xbox Kinect 
+* IP camera display 
+* 3D model to cardboard with tabs [Wikipedia List](https://en.wikipedia.org/wiki/Comparison_of_photogrammetry_software)
+
+</td>
 
 </tr>
 
@@ -129,7 +146,7 @@
 
 <td></td>
 
-<td width="250">
+<td>
 
 *   [Maple](https://www.maplesoft.com/products/Maple/)
 *   [Mathmatica](https://www.wolfram.com/mathematica/)
@@ -140,7 +157,13 @@
 
 </td>
 
-<td width="300">(Commercial) Math program (Commercial) Math program (Commercial) Best graph program ever (Commercial) Math Development Stats program LaTeX editor</td>
+<td>
+
+* (Commercial) Math program 
+* (Commercial) Math program 
+* (Commercial) Best graph program ever 
+* (Commercial) Math Development Stats program 
+* LaTeX editor</td>
 
 </tr>
 
@@ -156,9 +179,9 @@
 
 <tr>
 
-<td></td>
 
-<td width="250">
+
+<td>
 
 *   [Python (free)](https://www.python.org/)
 *   [Eclipse](https://www.eclipse.org/)(Free)
@@ -173,7 +196,19 @@
 
 </td>
 
-<td width="300">Programming language Programming Dev Environment Programming Dev Environment Editor with syntax checking Editor with syntax checking Game engine Neat JavaScript graphics File finding program Flowcharting - reverse engineering Linked-data database</td>
+<td>
+
+* Programming language 
+* Programming Dev Environment 
+* Programming Dev Environment 
+* Editor with syntax checking 
+* Editor with syntax checking 
+* Game engine 
+* Neat JavaScript graphics 
+* File finding program 
+* Flowcharting - reverse engineering Linked-data database
+
+</td>
 
 </tr>
 
@@ -189,9 +224,7 @@
 
 <tr>
 
-<td></td>
-
-<td width="250">
+<td>
 
 *   [Belarc Advisor](https://www.belarc.com/products_belarc_advisor) (Free)
 *   [Expression Web](https://www.microsoft.com/en-us/download/details.aspx?id=36179)(Free)
@@ -202,7 +235,16 @@
 
 </td>
 
-<td width="300">Overview of computer Microsoft web editor Good video editor Photo editor - organiser Don’t do things twice Cluster search</td>
+<td>
+
+* Overview of computer
+* Microsoft web editor
+* Good video editor 
+* Photo editor - organiser 
+* Don’t do things twice 
+* Cluster search
+
+</td>
 
 </tr>
 
@@ -217,8 +259,6 @@
 <tbody>
 
 <tr>
-
-<td></td>
 
 <td width="250">
 
@@ -235,7 +275,20 @@
 
 </td>
 
-<td width="300">Learn about your postcode in 2009 Plot map heat data Plot pins on Google maps Data correlations Data correlations Natural language processing Social network data Natural language processing Physics generator Neural nets for time series data</td>
+<td">
+
+* Learn about your postcode in 2009 
+* Plot map heat data 
+* Plot pins on Google maps 
+* Data correlations 
+* Data correlations 
+* Natural language processing 
+* Social network data 
+* Natural language processing 
+* Physics generator 
+* Neural nets for time series data
+
+</td>
 
 </tr>
 
@@ -251,9 +304,9 @@
 
 <tr>
 
-<td></td>
 
-<td width="250">
+
+<td>
 
 *   [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
 *   [Slic3r](http://slic3r.org/)
@@ -261,7 +314,15 @@
 
 </td>
 
-<td width="300">3D printer Gcode generator 3D printer Gcode generator Slicer for 3D medical files</td>
+<td>
+
+3D printer 
+Gcode generator 
+3D printer 
+Gcode generator 
+Slicer for 3D medical files
+
+</td>
 
 </tr>
 
