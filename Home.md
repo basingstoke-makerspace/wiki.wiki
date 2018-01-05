@@ -6,11 +6,11 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[New to the Makerspace?]]   - Start here!
 
+* [[The Makerspace]]
+
 * [[Events and Talks]]
 
-* [[Activities and Projects]]
-
-* [[Projects]] 
+* [[Activities and Projects]] 
 
 * [[Equipment]] 
 
