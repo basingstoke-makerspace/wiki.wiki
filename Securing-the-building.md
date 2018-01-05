@@ -8,11 +8,11 @@
 
 The last member to leave the building must execute the following procedures to ensure the building and equipment are safe and secure. 
 
-    *  Ensure the Workshop is tidy 
-    *  Waste material in bins preferably outside 
-    *  Tools and materials put away 
-    *  Project sheet completed for work left out 
-    *  Clean workbenches 
+*   Ensure the Workshop is tidy 
+*   Waste material in bins preferably outside 
+*   Tools and materials put away 
+*   Project sheet completed for work left out 
+*   Clean workbenches 
 
 ##  Prevent Fire
  
