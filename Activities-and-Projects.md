@@ -1,7 +1,7 @@
 * Makerspace Activities
 
     *  Electronics, Arduino and Raspberry Pi
-    *  Software Activities
+    *  [[Software Activities]]
     *  Craft Activities
     *  Photography
     *  3D printing
