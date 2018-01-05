@@ -2,6 +2,7 @@ The Basingstoke Makerspace project was started by [[Ben]], [[Eric]], [[Kevin]] a
 
 We currently occupy the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW. 
 * [[Makerspace Rules]]
+* [[Logo and stationery]]
 * How to access building
 * Securing the building
 * Accessing the internet
