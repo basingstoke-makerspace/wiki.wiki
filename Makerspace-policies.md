@@ -1,11 +1,18 @@
-* Emergencies -  ring +447469 770833 to contact a Director
-    * Alternate contact phone numbers   - +44747 9555217
-    * What to do in an emergency
-    * Reporting an accident
+## Makerspace safety policies 
 
-* [[Safety Information]]    
-    
-    * [[Smoking alchohol and drugs]]        
+* Formal Health and Safety policies.
+    * [[What to do in an emergency]] 
+    * [[Unattended equipment policy]]
+    * [[Smoking alcohol and drugs]]
+    * [[Makerspace Safeguarding]] 
+    * [[Personal Protective Equipment Guide]]
+    * [[Smoking alcohol and drugs]]
+    * [[Equipment and chemical labelling]]
+    * [[Fire Safety]]
+    * see also : [[Safety Information]]
+    * Training plan for members
+    * Accident reporting policy
+    * Responsible people        
 
 * Membership policies
     * [[Become a Member]]
@@ -16,7 +23,7 @@
 * Equipment use policies
     * Charging for usage
     * Personal kit brought to the space
-    * [[Unattended equipment policy]]
+
 
      
 * Formal electronic records
