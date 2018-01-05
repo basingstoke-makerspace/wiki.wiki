@@ -7,10 +7,8 @@
 <tbody>
 
 <tr>
-
-<td></td>
-
 <td>
+
 *   [Fusion 360](http://stevedee.net/neat-software/fusion-360/) (Free)
 *   [OpenSCAD](http://www.openscad.org/)(Free)
 *   [CAD/CAM](http://stevedee.net/other-cadcam/) (Free/Comm)
@@ -52,7 +50,6 @@
 *   Online G-code commenter 
 *   Wooden gear design 
 *   Commercial touch plate
-
 </td>
 
 </tr>
