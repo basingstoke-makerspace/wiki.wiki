@@ -2,18 +2,10 @@
     * Alternate contact phone numbers   - +44747 9555217
     * What to do in an emergency
     * Reporting an accident
+
+* [[Safety]]    
     
-* Premises  
-    * How to access building
-    * Securing the building
-    * Accessing the internet
-    * Heaters
-    * Fire extinguishers
-    * First aid kits
-    * Storage of project materials 
-    * [[Safeguarding at Makerspace]]
-    * [[Smoking alchohol and drugs]]
-    * [[Safety]]    
+    * [[Smoking alchohol and drugs]]        
 
 * Membership policies
     * [[Become a Member]]
