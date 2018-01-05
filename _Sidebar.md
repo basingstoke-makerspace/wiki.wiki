@@ -10,7 +10,7 @@
 
 * [[Makerspace Equipment]] 
 
-* [[Safety]]
+* [[Safety Information]]
 
 * [[Makerspace policies]]
 
