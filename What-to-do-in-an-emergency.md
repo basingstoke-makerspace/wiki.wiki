@@ -13,8 +13,9 @@
     * Evacuate the building as soon as the alarm is heard
     * Assist any disabled employees to evacuate the area
     * Only switch off any equipment which could further compound the risk
-    * Report to the assembly points.
-    * Make a list of individuals known to be in the Building
+    * Check for people in kitchen, toilets and charity if it is safe to do so on the way out. 
+    * Report to the assembly point on opposite side of road to the front of the makerspace
+    * Make a list of individuals known to be in the building
     * Contact the directors
 
 In order to be prepared for any emergency event, the Makerspace has a plan for reasonably foreseeable incidents and prepared this outlining procedures to be followed in such an event. These plans will be discussed with the emergency services before being finalised.
