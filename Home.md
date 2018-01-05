@@ -14,7 +14,7 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Equipment]] - (Including instructions and Risk Assessments)
 
-* [[Communication]] - How to get in touch
+* [[Communication]] 
 
 * [[People]]
 
@@ -22,7 +22,7 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Makerspace policies]]
 
-* [[Contact details]]
+* [[Contact details]] - How to get in touch
 
 
 (This is aimed at people who are already members so quick access to info rather than ads to join)
