@@ -11,11 +11,9 @@
     * [[Fire Safety]]
 
 * Health and Safety Risk Assessments
-
-* [[Fire_Risk_assessment]]  - In progress Jan 2018 
-* Single working and unattended equipment operation
-* Risk assessment status
-* Asbestos (none known)
-* Hazardous material storage (if allowed at all)
-* COSH assessments and Safety Datasheets
-* Laser Safety 
+    * [[Fire_Risk_assessment]]  - In progress Jan 2018 
+    * Single working and unattended equipment operation
+    * Asbestos (none known)
+    * Hazardous material storage (if allowed at all)
+    * COSH assessments and Safety Datasheets
+    * Laser Safety 
