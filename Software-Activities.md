@@ -1,4 +1,4 @@
-The aim of this page is to provide links to software that is best (in terms of cost and usability) i.e. software that I regularly use and would recommend to others.
+The aim of this page is to provide links to software that is best (in terms of cost and usability) i.e. software that members regularly use and would recommend to others.
 
 # CNC relevant
 
