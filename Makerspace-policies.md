@@ -3,7 +3,7 @@
     * What to do in an emergency
     * Reporting an accident
 
-* [[Safety]]    
+* [[Safety Information]]    
     
     * [[Smoking alchohol and drugs]]        
 
