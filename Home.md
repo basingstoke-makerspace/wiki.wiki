@@ -20,6 +20,6 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Makerspace policies]]
 
-* [[Contact details]] - How to get in touch
+* [[Contact details]] 
 
 [[How to edit this wiki?]]
