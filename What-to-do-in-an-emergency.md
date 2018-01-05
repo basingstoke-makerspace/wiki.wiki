@@ -26,7 +26,8 @@ In order to be prepared for any emergency event, the Makerspace has a plan for r
     * first aiders
 
 
-Written version of the procedures need to be provided to all users of the building, including details of:
+Written version of the procedures need to be provided to all users of the building, including details of:-
+
     * The responsibilities of persons
     * How the plans cover night and shift working, weekend working and closures for holidays.
     * An up to date call-out list for key personnel and that this is readily accessible.
