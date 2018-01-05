@@ -1,6 +1,6 @@
 [![logo](../raw/master/images/bmslogowh.jpg)](Home)
 
-* [[New to the Makerspace?]]   - Start here!
+* [[New to the Makerspace?]]
 
 * [[The Makerspace]]
 
