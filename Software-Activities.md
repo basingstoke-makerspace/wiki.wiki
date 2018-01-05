@@ -35,7 +35,8 @@
 *   CAD/CAM program. 
 *   Programmable parametric CAD 
 *   Other CAD/CAM programs 
-*   Image engraving Box Joints (also see Tailmaker) 
+*   Image engraving 
+*   Box Joints (also see Tailmaker) 
 *   Tracing a bitmap into a smooth image 
 *   Fix 3D meshes (has 3D print capabilities) 
 *   Good mesh editor for fixing problems 
