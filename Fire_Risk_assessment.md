@@ -78,5 +78,25 @@ Step 2 Identify people at risk
 | Are combustible materials kept away from ignition sources?      | Yes  | Defined waste storage areas   |    |
 | Are all windows and openings closed last thing at night?        | Yes  | Makerspace lockup procedures  |    |
 | Is your fire alarm system adequate for your premises?           | Yes  | Installed alarm and exit signs| emergency lighting   |
-| Will everybody be warned if the fire alarm operates?           | No  | Audible alarm only| emergency lighting   |
-| Can everyone escape without assistance?           | Yes  | wheelchair access  |   Rear exit not ideal for weheelchair  |
+| Will everybody be warned if the fire alarm operates?            | no  | Audible alarm only| emergency lighting   |
+| Can everyone escape without assistance?                         | Yes  | wheelchair access  |   Rear exit not ideal for weheelchair  |
+| Is the means of escape adequate for the layout of the building? | Yes  | Front and rear emergency exits  |   Fire near bar potential concern  |
+|Are all fire exits easily identified by correct signage?         |Yes  | |   |
+|Are escape routes free from obstruction and storage?             |Yes  | |   |
+|Are all doors on escape routes easily opened without a key?      |Yes  | |   |
+|Do all doors on escape routes open in the direction of escape?   |Yes  | |   |
+|Can everyone escape in a reasonable time?       |Yes  | |   |
+|Are escape routes adequately lit if the regular lighting system fails?       |Yes  | |   |
+|Is the lighting adequate to illuminate circulation routes?       |Yes  | |   |
+|Do you have fire fighting equipment?      |Yes  | |   |
+|Is the fire fighting equipment adequate for the risks present?       |Yes  | |   |
+|Are housekeeping and general waste management adequate?       |Yes  | |   |
+Are security arrangements sufficient to prevent unauthorised access?       |Yes  | |   |
+|Are measures adequate to prevent the incidents of arson?      |Yes  | |   |
+|Are your premises free of any large open roof spaces or concealed ceiling voids?      |No | |   |
+|Would a fire in your premises be contained wholly within it?     |No  | | Attached to Charity space  |
+|Can the fire service easily get to your premises?    |Yes  | |   |
+
+ * Additional Information:
+       * Check fire extinguishers, mounting and locations
+       * Keep clear policy for exit routes.  
