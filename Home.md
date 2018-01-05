@@ -4,15 +4,15 @@ All members are free to edit/add content, please contact us on the [[google grou
 
 You can click on the makerspace logo in the navigation box at any time to return to this page
 
-* [[New to the Makerspace?]]   - start here!
+* [[New to the Makerspace?]]   - Start here!
 
 * [[Events and Talks]]
 
-* [[Activities and Interests]]
+* [[Activities and Projects]]
 
-* [[Projects]]
+* [[Projects]] 
 
-* [[Equipment]] - (Including instructions and Risk Assessments)
+* [[Equipment]] 
 
 * [[People]]
 
