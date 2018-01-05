@@ -10,8 +10,7 @@
     * [[Equipment and chemical labelling]]
     * [[Fire Safety]]
 
-* Health and Safety assessments
-    * Risk assessments
+* Health and Safety Risk Assessments
         * Single working and unattended equipment operation
         * Risk assessment status
         * Asbestos (none known)
