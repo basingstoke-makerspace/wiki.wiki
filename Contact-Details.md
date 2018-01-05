@@ -1,16 +1,6 @@
 ## [[How to Become a Member|Become a Member]]
 
-{{#display_map:51.4577, -0.9800
-| service=openlayers
-}}
-
-
-
-
-
-* Google Navigator will put you around the corner from the space. R-Lab is on a small trading estate, with an entrance just past that for Iceland, to the right of the car garage, in the corner. 
-
-Use [http://maps.google.com/mapsq=rlab+reading+england&hl=en&sll=37.0625,-95.677068&sspn=55.586984,79.013672&hq=rlab&hnear=Reading,+United+Kingdom&t=m&z=16&iwloc=A this link] 
+ {gmap} Phillips Hall, Iowa City, IA {gmap}
 
 ### [[Open Evening Tuesdays 7-9pm]]
 
