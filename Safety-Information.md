@@ -5,7 +5,8 @@
 
 * Formal Health and Safety policy.
     * Formal training plan for members
-    * Accident reporting policy 
+    * Accident reporting policy
+    * [[Makerspace Safeguarding]] 
     * [[Personal Protective Equipment Guide]]
     * [[Smoking alcohol and drugs]]
     * [[Fire Safety]]
