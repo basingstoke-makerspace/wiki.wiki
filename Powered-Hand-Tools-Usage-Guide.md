@@ -1,4 +1,4 @@
-*Battery powered hand tools
+* Battery powered hand tools
 
     * Use only the kind of battery that the tool manufacturer specifies for the battery powered tool that you are using.
     * Recharge a battery powered tool only with a charger that is specifically intended for the battery in that tool.
