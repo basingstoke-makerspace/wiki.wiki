@@ -1,14 +1,14 @@
 Contravention of these rules will likely result in you being asked to leave the space.  In some cases, at the discretion of the Directors, this will be permanent.
 
-==Rules==
-Rules listed earlier in the list below trump all rules listed later in the list.
-# <div id="Rule 1"></div>The directors discretion and decision trumps all rules.
-# <div id="Rule 2"></div>Be Safe.
-# <div id="Rule 3"></div>Do not attempt to fit your desired behaviour into these rules.  Instead attempt to find a behaviour which complies with the Objectives of the Hackspace and the intent of the Rules.
-# <div id="Rule 4"></div>If, in the act of doing something, you would place an unwelcome burden of any kind on any individual or organisation, do not do that thing.
-# <div id="Rule 5"></div>If you have done something which, inadvertently, placed an unwelcome burden of any kind on any individual or organisation, do what you can to reverse the effects of that burden.
-# <div id="Rule 6"></div>If, in not doing something, you would place an unwelcome burden of any kind of any individual or organisation, make sure that you do that thing.
-# <div id="Rule 7"></div>Leave the Hackspace and its occupants in a better situation than you found them.
+Rules
+* Rules listed earlier in the list below trump all rules listed later in the list.
+* <div id="Rule 1"></div>The directors discretion and decision trumps all rules.
+* <div id="Rule 2"></div>Be Safe.
+* <div id="Rule 3"></div>Do not attempt to fit your desired behaviour into these rules.  Instead attempt to find a behaviour which complies with the Objectives of the Hackspace and the intent of the Rules.
+* <div id="Rule 4"></div>If, in the act of doing something, you would place an unwelcome burden of any kind on any individual or organisation, do not do that thing.
+* <div id="Rule 5"></div>If you have done something which, inadvertently, placed an unwelcome burden of any kind on any individual or organisation, do what you can to reverse the effects of that burden.
+* <div id="Rule 6"></div>If, in not doing something, you would place an unwelcome burden of any kind of any individual or organisation, make sure that you do that thing.
+* <div id="Rule 7"></div>Leave the Hackspace and its occupants in a better situation than you found them.
 
 ## Interpretation
 This section comprises some example rules/interpretations/extrapolations of the rules above.
