@@ -10,13 +10,15 @@
     * [[Personal Protective Equipment Guide]]
     * [[Smoking alcohol and drugs]]
     * [[Fire Safety]]
+    * Responsible people
     * Single working and unattended equipment operation
 
 * Formal Health and Safety assessments
     * Risk assessments
-        * Responsible people
         * Single person working
         * Risk assessment status
         * Asbestos (none known)
         * Hazardous material storage (if allowed at all)
-        * COSH assessments
+        * COSH assessments and Safety Datasheets
+        * [[Equipment and chemical labelling]]
+        * Laser Safety 
