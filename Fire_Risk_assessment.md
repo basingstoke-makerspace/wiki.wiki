@@ -11,7 +11,7 @@
    * Date of assessment: 10/1/2018
    * Carried out by: ????
    * Position: Director
-   * Use of Premises:Makerspace - community workshop where members work on projects related to technology crafts and arts
+   * Use of Premises: Makerspace - community workshop where members work on projects related to technology crafts and arts
 
 * Occupancy
 
@@ -24,7 +24,7 @@
     * Number of stories: One
     * Number of basements: none
 
-* Step 1 Identify Fire hazards
+## Step 1 Identify Fire hazards
 
 | Type         | Risk Location  | Risk present  | Existing controls  |  Comments |
 |:-:|:-:|:-:|:-:|:-:|
@@ -39,7 +39,7 @@
 | Unattended equipment  | Whole Makerspace  | Door access  | PAT tested  | Unattended Equipment procedures  |
 | Other Sources | Whole Makerspace  |  Visitors | Visitor control & Member induction  |   |
 
-Sources of fuel and oxygen
+## Sources of fuel and oxygen
  
 |  Type | Location  | Risk present  | Control measures  | Comments |
 |:-:|:-:|:-:|:-:|:-:|
@@ -54,6 +54,29 @@ Sources of fuel and oxygen
 | Oxygen supplies   | Oxidising chemicals  | yes   |   |   |
 | Machining dust  | Whole makerspace  | yes  | Extractor / clean up  | Provide dust extraction wiki page for dust creation |
 
-
+Step 2 Identify people at risk
      
+|  Type | Findings  |
+|:-:|:-:|
+|  Sensory risk - People with visual or hearing impairments  | Low light levels in some areas of the building. Trip hazards and obstacles dues to projects in progress  |
+|  Mobility risk - People with visual or hearing impairments  | Low light levels in some areas of the building. Trip hazards and obstacles dues to projects in progress  | The makerspace has reasonable access for people with physical impairments. Escape route from rear fire exit is not ideal for wheelchairs. |
+|  Familiarity risk - People who may be new to the premises and not familiar to its layout, seasonal workers, contractors, visitors or customers  | Simple layout to building with emergency instructions near door  |
+|  Numbers Risk: Large numbers of people, small numbers of disabled people  | Controlled access  |
+|  Others: Lone Workers / People Working in Isolation / Young Persons  | There are frequently lone workers in makerspace. Young people are only present when accompanied by an adult.  |
 
+ * Additional Information:
+       * Guidance is given to new members on lone working, especially for equipment and processes with high risk. 
+       * Hazards for people with physical impairments cannot be completely eliminated at the current makerspace.  
+       * We will need to advise visitors of the risks, and manage the risks on a per visit basis.
+       * Large events for the public should have a separate risk assessment,  to reduce risk to tolerable.
+
+## Step 3  Evaluate, Remove, Reduce and protect from risk
+
+| Evaluate  |   |  Controlled | Comments   | 
+|:-:|:-:|:-:| :-:|
+| Are ignition sources controlled to reduce the chances of fire?  | Yes  | Tidy workspace procedure      |    |
+| Are combustible materials kept away from ignition sources?      | Yes  | Defined waste storage areas   |    |
+| Are all windows and openings closed last thing at night?        | Yes  | Makerspace lockup procedures  |    |
+| Is your fire alarm system adequate for your premises?           | Yes  | Installed alarm and exit signs| emergency lighting   |
+| Will everybody be warned if the fire alarm operates?           | No  | Audible alarm only| emergency lighting   |
+| Can everyone escape without assistance?           | Yes  | wheelchair access  |   Rear exit not ideal for weheelchair  |
