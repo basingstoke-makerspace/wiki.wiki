@@ -3,7 +3,8 @@
 The person discovering the emergency should take on the role of incident controller:-
 
     * Raise the alarm
-    * Identify means of escape and encourage non involved individuals to go to the Assembly points
+    * Identify means of escape
+    * Encourage non involved individuals to go to the Assembly points
     * Summons the emergency services (if necessary)
     * Provide first aid if safe to do so, ideally identify first aider
     * Arrange to evacuate disabled persons
