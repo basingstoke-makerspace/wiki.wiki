@@ -12,9 +12,7 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Activities and Projects]] 
 
-* [[Equipment]] 
-
-* [[People]]
+* [[Makerspace Equipment]] 
 
 * [[Safety]]
 
