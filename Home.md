@@ -6,6 +6,8 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[New to the Makerspace?]]   - Start here!
 
+* [[What to do in an emergency]]
+
 * [[The Makerspace]]
 
 * [[Events and Talks]]
