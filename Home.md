@@ -8,7 +8,7 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Events and Talks]]
 
-* [[Activities and Interests]
+* [[Activities and Interests]]
 
 * [[Makerspace and Member Projects]]
 
