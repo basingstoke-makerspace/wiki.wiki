@@ -1,7 +1,6 @@
 ## Emergency procedures can be found next to the exits
 
-The person discovering the emergency should take on the role of incident controller:-
-
+* The person discovering the emergency should take on the role of incident controller:-
     * Raise the alarm
     * Identify means of escape
     * Encourage non involved individuals to go to the Assembly points
@@ -9,8 +8,7 @@ The person discovering the emergency should take on the role of incident control
     * Provide first aid if safe to do so, ideally identify first aider
     * Arrange to evacuate disabled persons
    
-Individuals (without special responsibilities) should:-
-
+* Individuals (without special responsibilities) should:-
     * Not attempt fire fighting or other emergency action for which they have not been trained
     * Evacuate the building as soon as the alarm is heard
     * Assist any disabled employees to evacuate the area
@@ -21,13 +19,12 @@ Individuals (without special responsibilities) should:-
 
 In order to be prepared for any emergency event, the Makerspace has a plan for reasonably foreseeable incidents and prepared this outlining procedures to be followed in such an event. These plans will be discussed with the emergency services before being finalised.
 
-    * Establish procedures to be followed by employees in the event of an emergency situation, including:-
+* Establish procedures to be followed by employees in the event of an emergency situation, including:-
     * Appoint persons to be responsible for specific procedures in the event of an emergency situation including:- 
     * fire wardens 
     * first aiders
 
-
-Written version of the procedures need to be provided to all users of the building, including details of:-
+* Written version of the procedures need to be provided to all users of the building, including details of:-
 
     * The responsibilities of persons
     * How the plans cover night and shift working, weekend working and closures for holidays.
@@ -52,24 +49,26 @@ Once an emergency plan is in place, it is essential that all employees (particul
 (e)	liase with emergency services and with the HSE.
 (f)	arrange for a log of the emergency to be kept.
 
-2.	The incident controller should:-
+* The incident controller should:-
 
-(a)	if necessary, carry out duties (a) and (b) above until the main site controller arrives
-(b)	direct operations at the scene of the incident, i.e.
-(i)	rescue and fire fighting, until the fire brigade arrives
-(ii)	searching for casualties
-(iii)	evacuation of employees to assembly areas
-(c)	set up communications with the emergency control centre
-(d)	advise and inform the emergency services
-(e)	brief the main site controller.
+    * if necessary, carry out duties (a) and (b) above until the main site controller arrives
+    * direct operations at the scene of the incident, i.e.
+    * rescue and fire fighting, until the fire brigade arrives
+    * searching for casualties
+    * evacuation of employees to assembly areas
+    * set up communications with the emergency control centre
+    * advise and inform the emergency services
+    * brief the main site controller.
 
 
 
-SUMMARY
+## SUMMARY
 
-Most emergency situations are unlikely if all risks at the workplace are adequately controlled, but they should still be prepared for. When devising an emergency plan it is important to:-
+Most emergency situations are unlikely if all risks at the workplace are adequately controlled, but they should still be prepared for. 
 
-(a)	nominate personnel to be responsible for specific emergency actions and ensure that they are trained to deal with their responsibilities.
-(b)	ensure that all employees without special responsibilities are aware of how to evacuate the area without delay.
-(c)	test the emergency plan and "rehearse" it at suitable intervals, reviewing it if any shortcomings become apparent.
+* When devising an emergency plan it is important to:-
+
+    * nominate personnel to be responsible for specific emergency actions and ensure that they are trained to deal with their responsibilities.
+    * ensure that all employees without special responsibilities are aware of how to evacuate the area without delay.
+    * test the emergency plan and "rehearse" it at suitable intervals, reviewing it if any shortcomings become apparent.
 
