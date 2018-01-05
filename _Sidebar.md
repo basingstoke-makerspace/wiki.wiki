@@ -1,12 +1,12 @@
 [![logo](../raw/master/images/bmslogowh.jpg)](Home)
 
-* [[New to the Makerspace?  - start here!]]
+* [[New to the Makerspace?]]   - Start here!
+
+* [[The Makerspace]]
 
 * [[Events and Talks]]
 
-* [[Activities and Interests]]
-
-* [[Makerspace and Member Projects]]
+* [[Activities and Projects]] 
 
 * [[Equipment]] 
 
