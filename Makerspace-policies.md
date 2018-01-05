@@ -20,6 +20,7 @@
     * [[Makerspace user agreement]]
     * [[Membership storage]]
     * [[Brochure for prospective members]]
+    * [[Grievance policy]]
 
 * Equipment use policies
     * Charging for usage
