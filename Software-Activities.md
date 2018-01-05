@@ -107,8 +107,8 @@ The aim of this page is to provide links to software that is best (in terms of c
 
 *   [Agisoft-Photoscan](http://www.agisoft.com/)
 *   [K-scan](http://www.kscan3d.com/) (Free)
-*   [**DAVID Starter-Kit**](http://www.shapeking.com/3d-scan/david-starter-kit/)(Free)
-*   [**ReconstructMe**](http://www.shapeking.com/3d-scan/reconstructme/)(Free)
+*   [DAVID Starter-Kit](http://www.shapeking.com/3d-scan/david-starter-kit/)(Free)
+*   [ReconstructMe](http://www.shapeking.com/3d-scan/reconstructme/)(Free)
 *   [Scanect](http://skanect.occipital.com/download/#sensors) (Free)
 *   [Kinect STK](http://skanect.occipital.com/download/#sensors) (Free)
 *   [IP Camera viewer](http://www.deskshare.com/ip-camera-viewer.aspx) (Free)
@@ -163,7 +163,8 @@ The aim of this page is to provide links to software that is best (in terms of c
 * (Commercial) Math program 
 * (Commercial) Math program 
 * (Commercial) Best graph program ever 
-* (Commercial) Math Development Stats program 
+* (Commercial) Math Development 
+* Stats program 
 * LaTeX editor</td>
 
 </tr>
