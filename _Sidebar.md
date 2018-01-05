@@ -2,6 +2,8 @@
 
 * [[New to the Makerspace?]]
 
+* [[What to do in an emergency]]
+
 * [[The Makerspace]]
 
 * [[Events and Talks]]
