@@ -319,10 +319,8 @@ The aim of this page is to provide links to software that is best (in terms of c
 
 <td>
 
-* 3D printer 
-* Gcode generator 
-* 3D printer 
-* Gcode generator 
+* 3D printer Gcode generator 
+* 3D printer Gcode generator 
 * Slicer for 3D medical files
 
 </td>
