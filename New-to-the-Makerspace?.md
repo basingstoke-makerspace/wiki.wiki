@@ -1,6 +1,4 @@
-# Welcome to the Basingstoke Makerspace.
-
-This wiki is the first place to look if you need any information. We try to keep the information as current as possible and would encourage you to tell us if you feel that information is missing or could be presented in a more direct form.  The [[Home]] page can be reached by clicking on the icon on any page.
+This wiki is the first place to look if you need any information. We try to keep the information as current as possible and would encourage you to tell us if you feel that any information is missing or could be presented in a more direct form.  The [[Home]] page can be reached by clicking on the icon on any page.
 
 The aim of the Makerspace is three fold;
 1. To provide a safe environment with support in terms of advice and equipment to enable you to make or repair items.
