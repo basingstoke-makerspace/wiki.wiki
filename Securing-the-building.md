@@ -1,11 +1,5 @@
 ## Last Member Out Procedure
 
-* Aims:
-
-    * Prevent Fire
-    * Ensure electrical equipment is shutdown
-    * Ensure the building is secure at all exits
-
 The last member to leave the building must execute the following procedures to ensure the building and equipment are safe and secure. 
 
 *   Ensure the Workshop is tidy 
