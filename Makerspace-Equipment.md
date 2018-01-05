@@ -17,7 +17,7 @@
 * Woodworking Machines Usage Guide
 * Powered Hand Tools Usage Guide
 * Metalworking Machines Usage Guide
-* Metalworking Machines Usage Guide
+
 
 **Wishlist**
 
