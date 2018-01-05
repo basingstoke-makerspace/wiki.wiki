@@ -1,11 +1,12 @@
 * Makerspace Activities
 
-    *  Electronics, Arduino and Raspberry Pi
+    *  [[Electronics]], [[Arduino]] and [[Raspberry Pi]]
     *  [[Software Activities]]
     *  Craft Activities
+    *  [Cosplay](https://stevedee.net/2017/08/18/cosplay/)
     *  Photography
-    *  3D printing
-    *  Milling and turning
+    *  [[3D printing]]
+    *  [[Milling and turning]]
 
 * Makerspace Group Projects
 
