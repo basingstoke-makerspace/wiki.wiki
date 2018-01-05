@@ -18,7 +18,7 @@ Rule 4, #Rule 5 and #Rule 6 can be summarised as "Be Nice to People".  You shoul
 
 ### Behaviour
 * Do not attempt to force your interpretation of these Rules onto another Member (Rule 1).
-* [[https://en.wikipedia.org/wiki/Rules_lawyer Rules Lawyering]] is inappropriate and against the community spirit of the Hackspace (Rule 1, Rule 3).
+* [[https://en.wikipedia.org/wiki/Rules Lawyering]] is inappropriate and against the community spirit of the Hackspace (Rule 1, Rule 3).
 * People cannot and should not be hacked emotionally, mentally or physically (Rule 4).  Anything that makes people feel worse about themselves or their environment around them must be avoided.  The following items are examples of unacceptable behaviours:
     * Manipulation
     * Bullying
@@ -44,6 +44,7 @@ Rule 4, #Rule 5 and #Rule 6 can be summarised as "Be Nice to People".  You shoul
     * Remove your projects when leaving the space (Rule 6, Rule 7).
     * Return tools to the correct location as soon as you have finished using them (Rule 6).
     * Report broken/lost/missing tools and arrange their repair or replenishment (Rule 5, Rule 6, Rule 7).
+    * Do all you can to avoid anything that may upset the neighbours of the makerspace (Rule 4).  
 
 Safety
     * Safety is YOUR responsibility.  Junior members under your care are YOUR responsibility (Rule 2, Rule 6).
