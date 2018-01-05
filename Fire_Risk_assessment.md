@@ -128,13 +128,13 @@ It is recommended that you review your fire safety risk assessment regularly (re
 In premises where there is a low occupancy level and all the occupants are able bodied and capable of using the means of escape without assistance; very little chance of a fire starting; few if any highly combustible or flammable materials or other fuels for a fire; fire is unlikely to spread quickly; and will be quickly detected so that all people will quickly know that a fire has occurred and can make their escape, then the risk can usually be regarded as ‘lower’.
 In most cases however, the risk will usually be ‘normal’.
 
-    * Low: Unusually low likelihood of fire as a result of negligible potential sources of ignition.
-    * Normal: Normal fire hazards (e.g. potential ignition sources) for this type of occupancy, with fire hazards generally subject to appropriate controls.
-    * High: Lack of adequate controls applied to one or more significant fire hazards, such as to result in significant increase in the likelihood of fire.
+* Low: Unusually low likelihood of fire as a result of negligible potential sources of ignition.
+* Normal: Normal fire hazards (e.g. potential ignition sources) for this type of occupancy, with fire hazards generally subject to appropriate controls.
+* High: Lack of adequate controls applied to one or more significant fire hazards, such as to result in significant increase in the likelihood of fire.
 
 Taking into account both the active and passive fire prevention measures and general fire precautions observed at the time of this fire safety risk assessment, it is considered that the hazard from fire (likelihood of fire) at these premises is: ## NORMAL
 
-Fire safety Action Plan
+## Fire safety Action Plan
 
 Each item should be allocated a priority as follows: -
 
