@@ -10,8 +10,7 @@
 
 <td></td>
 
-<td width="250">
-
+<td>
 *   [Fusion 360](http://stevedee.net/neat-software/fusion-360/) (Free)
 *   [OpenSCAD](http://www.openscad.org/)(Free)
 *   [CAD/CAM](http://stevedee.net/other-cadcam/) (Free/Comm)
@@ -31,10 +30,10 @@
 *   [Gcode commenter](http://www.buildlog.net/cnc_laser/cnc/gcode_comment.html)(Free)
 *   [Gear design](http://woodgears.ca/gear_cutting/template.html) (Free)
 *   [Triquetra 3D touch probe](https://triquetra-cnc.com/)
-
 </td>
 
-<td width="300">
+<td>
+
 *   CAD/CAM program. 
 *   Programmable parametric CAD 
 *   Other CAD/CAM programs 
@@ -42,16 +41,18 @@
 *   Tracing a bitmap into a smooth image 
 *   Fix 3D meshes (has 3D print capabilities) 
 *   Good mesh editor for fixing problems 
-*   Vector image editor program.SVG files 
+*   Vector image editor program .SVG files 
 *   Incredible 3D generator. 
 *   Depth maps to G-code to drive X-Carve 
 *   Generates G-code for Engraving/Carving. 
 *   Read, scale, rotate, split, wrap Gcode 
-*   X-Carve dedicated CAD/CAM G-Code Senders 
+*   X-Carve dedicated CAD/CAM 
+*   G-Code Senders 
 *   Best G-code sender to drive the X-Carve 
 *   Online G-code commenter 
 *   Wooden gear design 
 *   Commercial touch plate
+
 </td>
 
 </tr>
