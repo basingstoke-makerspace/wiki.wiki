@@ -3,22 +3,18 @@
     * What to do in an emergency
     * Reporting an accident
 
-* Formal Health and Safety policy.
-    * Formal training plan for members
-    * Accident reporting policy
+* Health and Safety.
     * [[Makerspace Safeguarding]] 
     * [[Personal Protective Equipment Guide]]
     * [[Smoking alcohol and drugs]]
+    * [[Equipment and chemical labelling]]
     * [[Fire Safety]]
-    * Responsible people
-    * Single working and unattended equipment operation
 
-* Formal Health and Safety assessments
+* Health and Safety assessments
     * Risk assessments
-        * Single person working
+        * Single working and unattended equipment operation
         * Risk assessment status
         * Asbestos (none known)
         * Hazardous material storage (if allowed at all)
         * COSH assessments and Safety Datasheets
-        * [[Equipment and chemical labelling]]
         * Laser Safety 
