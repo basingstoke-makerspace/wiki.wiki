@@ -1,5 +1,3 @@
-## Handsaws
-
 Saws are made in various shapes and sizes and for many uses. Use the correct saw for the job.
 
 *  Wear safety glasses or goggles, or a face shield (with safety glasses or goggles).
