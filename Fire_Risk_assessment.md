@@ -54,7 +54,7 @@
 | Oxygen supplies   | Oxidising chemicals  | yes   |   |   |
 | Machining dust  | Whole makerspace  | yes  | Extractor / clean up  | Provide dust extraction wiki page for dust creation |
 
-Step 2 Identify people at risk
+## Step 2 Identify people at risk
      
 |  Type | Findings  |
 |:-:|:-:|
@@ -64,7 +64,7 @@ Step 2 Identify people at risk
 |  Numbers Risk: Large numbers of people, small numbers of disabled people  | Controlled access  |
 |  Others: Lone Workers / People Working in Isolation / Young Persons  | There are frequently lone workers in makerspace. Young people are only present when accompanied by an adult.  |
 
- * Additional Information:
+ * Conclusions:
        * Guidance is given to new members on lone working, especially for equipment and processes with high risk. 
        * Hazards for people with physical impairments cannot be completely eliminated at the current makerspace.  
        * We will need to advise visitors of the risks, and manage the risks on a per visit basis.
@@ -97,6 +97,60 @@ Are security arrangements sufficient to prevent unauthorised access?       |Yes 
 |Would a fire in your premises be contained wholly within it?     |No  | | Attached to Charity space  |
 |Can the fire service easily get to your premises?    |Yes  | |   |
 
- * Additional Information:
+ * Conclusions:
        * Check fire extinguishers, mounting and locations
        * Keep clear policy for exit routes.  
+
+
+## Step 4 Record, Plan, Inform, Instruct and Train
+
+| Evaluate  |   | Control  | Comment  | 
+|:-:|:-:|:-:|:-:|
+| Have you made an emergency plan?  |  NO |   |   |
+| Have you provided fire instruction and staff training?  |  NO |   |   |
+| Are there records of fire drills to test your training and emergency plan?  | NO  |   |   | 
+| Are there records of maintenance on all fire safety measures?  | NO  |   |   |
+| Have you recorded the significant findings of this assessment  | NO  |   |   |
+
+ * Conclusions:
+       * Publish escape plan on wiki
+       * Publish emergency plan on wiki
+       * Execute fire drill
+
+## Step 5 Review
+
+### Date of next review  January 2019   
+
+It is recommended that you review your fire safety risk assessment regularly (recommended every 12 months) OR if you make changes to the layout of your premises, any changes to work processes, significantly increase the amount of combustible materials stored or displayed or sources of ignition, change your opening hours (e.g. to include night time opening etc.) or any failures in your fire safety precautions then you should review your fire safety risk assessment.
+
+## Evaluate level of fire risk
+
+In premises where there is a low occupancy level and all the occupants are able bodied and capable of using the means of escape without assistance; very little chance of a fire starting; few if any highly combustible or flammable materials or other fuels for a fire; fire is unlikely to spread quickly; and will be quickly detected so that all people will quickly know that a fire has occurred and can make their escape, then the risk can usually be regarded as ‘lower’.
+In most cases however, the risk will usually be ‘normal’.
+
+    * Low: Unusually low likelihood of fire as a result of negligible potential sources of ignition.
+    * Normal: Normal fire hazards (e.g. potential ignition sources) for this type of occupancy, with fire hazards generally subject to appropriate controls.
+    * High: Lack of adequate controls applied to one or more significant fire hazards, such as to result in significant increase in the likelihood of fire.
+
+Taking into account both the active and passive fire prevention measures and general fire precautions observed at the time of this fire safety risk assessment, it is considered that the hazard from fire (likelihood of fire) at these premises is: ## NORMAL
+
+Fire safety Action Plan
+
+Each item should be allocated a priority as follows: -
+
+* Priority 1: Needs attention immediately
+* Priority 2:Needs attention within 1 month
+* Priority 3:Needs attention within the next 6 months
+* Priority 4:Needs attention within the next 12 months
+
+| Reference  | Action required  | Priority  | Action by whom  |  Completion date  | Action Completed  | 
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|Provide dust extraction for CNC |   |   |   |   |   |
+|Keep clear exit routs on Wiki   |   |   |   |   |   |
+|Publish escape plan on wiki   |   |   |   |   |   |
+|Last man out wiki procedures   |   |   |   |   |   |
+|Chemical cupboard   |   |   |   |   |   |
+| Wiki procedure for hot equipment  |   |   |   |   |   |
+| Wiki procedure for high dust tools  |   |   |   |   |   |
+| procedure for working behind bar  |   |   |   |   |   |
+   
