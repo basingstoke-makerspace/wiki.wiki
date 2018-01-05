@@ -14,4 +14,4 @@
 
 * [[Makerspace policies]]
 
-* [[Contact details]]* [[New to the Makerspace?]]   - Start here!
+* [[Contact details]]
