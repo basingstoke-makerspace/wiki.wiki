@@ -1,56 +1,20 @@
-## Powered Hand Tools Usage Guide
+*Battery powered hand tools
+    * Use only the kind of battery that the tool manufacturer specifies for the battery powered tool that you are using.
+    * Recharge a battery powered tool only with a charger that is specifically intended for the battery in that tool.
+    * Remove the battery from the tool or ensure that the tool is switched off or locked off before changing accessories, making adjustments, or storing the tool.
+    * Store a battery pack safely so that no metal parts, nails, screws, wrenches and so on can come in contact with the battery terminals; this could result in shorting the battery and possibly cause sparks, fires or burns.
 
+* What should you do while using powered hand tools?
 
-* Use only the kind of battery that the tool manufacturer specifies for the battery powered tool that you are using.
-* Recharge a battery powered tool only with a charger that is specifically intended for the battery in that tool.
-* Remove the battery from the tool or ensure that the tool is switched off or locked off before changing accessories, making adjustments, or storing the tool.
-* Store a battery pack safely so that no metal parts, nails, screws, wrenches and so on can come in contact with the battery terminals; this could result in shorting the battery and possibly cause sparks, fires or burns.
+    * Wear or use personal protective equipment (PPE) or clothing that is appropriate for the work you are doing; this may include items such as safety glasses or goggles, or a face shield (with safety glasses or goggles), hearing protection, dust mask, gloves, safety boots or shoes, or rubber boots.
+    * Switch off the tools before connecting them to a power supply.
+    * If a power cord feels more than comfortably warm or if a tool is sparking, have it checked by an electrician or other qualified person.
+    * Disconnect the power supply before making adjustments or changing accessories.
+    * Remove any wrenches and adjusting tools before turning on a tool.
+    * Inspect the cord for fraying or damage before each use. Tag defective tools clearly with an "Out of service" tag and replace immediately with a tool in good running order.
+    * During use, keep power cords clear of tools and the path that the tool will take.
 
-# What should you do while using powered hand tools?
-
-* Wear or use personal protective equipment (PPE) or clothing that is appropriate for the work you are doing; this may include items such as safety glasses or goggles, or a face shield (with safety glasses or goggles), hearing protection, dust mask, gloves, safety boots or shoes, or rubber boots.
-
-
-
-Switch off the tools before connecting them to a power supply.
-
-
-
-Switch off the tools before connecting them to a power
-
-supply.
-
-
-
-If a power cord feels more than comfortably warm or if a tool is sparking, have it 
-
-checked by an electrician or other qualified person.
-
-
-
-Disconnect the power supply before making adjustments or changing accessories.
-
-
-
-Remove any wrenches and adjustin
-
-g tools before turning on a tool.
-
-
-
-Inspect the cord for fraying or damage before each use. Tag defective tools clearly 
-
-with an "Out of service" tag and replace immediately with a tool in good running 
-
-order.
-
-
-
-During use, keep power cords clear of tools and th
-
-e path that the tool will take.
-
-
+# EDIT IN PROGRESS
 
 Use clamps, a vice or other devices to hold and support the piece being worked on, 
 
