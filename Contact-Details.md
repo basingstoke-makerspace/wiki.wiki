@@ -2,6 +2,11 @@
 
 ### [[Open Evening Tuesdays 7-9pm]]
 
+* Come and see what we do
+* No need to contact us in advance to say that you’re coming;
+* It’s completely free of charge; and
+* Don’t be shy – none of us bite.
+
 ### Primary contact is our [[Google group|https://groups.google.com/forum/#!forum/bsk-makerspace]], free for anyone to join.
 
 * Website: [[http://www.basingstokemakerspace.org.uk]] 
