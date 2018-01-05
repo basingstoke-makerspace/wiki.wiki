@@ -11,7 +11,8 @@ The aim of the Makerspace is three fold;
     * You must be over 18 years. Anyone visiting who is under this age must be accompanied and supervised by a responsible adult at all times.
     * Performance of high risk activities should be communicated to other individuals present if they might be effected. Other members may object to the activity at that time.
     * Be aware of restrictions on chemicals/activities in kitchen. It is a food preparation area and must be treated as such.
-    * Clean up after using the space. 
+    * Clean up after using the space.
+    * Keep clear paths to exit 
     * Anything that is prohibited by our lease or insurance is really actually prohibited (No sleeping, no fissionable materials, etc.)
 
 It's important for members to respect the shared nature of the space, and keep benches tidy, clean up after themselves, and it's nice when people do some work on the space (i.e. take the bins out, sweep the floor, we don't have cleaners to do this for us!) 
