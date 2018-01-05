@@ -1,11 +1,11 @@
-# Directors
+The Makerspace project was started by [[Ben]], [[Eric]], [[Kevin]] and [[Nigel]] in late 2016. They are directors of the  limited non-profit company that runs the makerspace. Current members include: [Steve Davidson](https://stevedee.net/) Feel free to add your name here (some people may value their privacy)
 
-* [[Ben]]
-* [[Eric]]
-* [[Kevin]]
-* [[Nigel]]
-
-# Members
-Feel free to add yourself here (some people may value their privacy)
-
-* [Steve Davidson](https://stevedee.net/)
+We currently occupy the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW. 
+  
+    * How to access building
+    * Securing the building
+    * Accessing the internet
+    * Heaters
+    * Fire extinguishers
+    * First aid kits
+    * Storage of project materials 
