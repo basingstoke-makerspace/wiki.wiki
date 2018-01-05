@@ -1,6 +1,6 @@
 This wiki is the first place to look if you need any information. We try to keep the information as current as possible and would encourage you to tell us if you feel that any information is missing or could be presented in a more direct form.  The [[Home]] page can be reached by clicking on the Makerspace icon on any page. You can help by adding to these pages (see [[How to edit this wiki?]] ) Information sources other than this wiki can be found on the [[Contact details]] page.
 
-## The aim of the Makerspace is;
+## The aims of the Makerspace are:
 
 1. To provide a safe environment with support in terms of advice and equipment to enable you to make or repair items.
 2. To provide a community that respects the needs of everybody involved.
