@@ -18,6 +18,7 @@
     * [[Become a Member]]
     * [[Makerspace rules]]
     * [[Makerspace user agreement]]
+    * [[Membership storage]]
     * [[Brochure for prospective members]]
 
 * Equipment use policies
