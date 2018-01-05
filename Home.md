@@ -14,8 +14,6 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Equipment]] - (Including instructions and Risk Assessments)
 
-* [[Communication]] 
-
 * [[People]]
 
 * [[Safety]]
