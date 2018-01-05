@@ -1,7 +1,9 @@
 Contravention of these rules will likely result in you being asked to leave the space.  In some cases, at the discretion of the Directors, this will be permanent.
 
 ## Rules
- * Rules listed earlier in the list below trump all rules listed later in the list.
+
+* Rules listed earlier in the list below trump all rules listed later in the list.
+
  * <div id="Rule 1"> Rule 1 - The directors discretion and decision trumps all rules.
  * <div id="Rule 2"> Rule 2 - Be Safe.</div>
  * <div id="Rule 3"> Rule 3 - Do not attempt to fit your desired behaviour into these rules.  Instead attempt to find a behaviour which complies with the Objectives of the Hackspace and the intent of the Rules."</div>
