@@ -17,7 +17,7 @@ Be aware of restrictions on chemicals/activities in kitchen. It is a food prepar
 * Clean up after using the space.
 * Keep clear paths to exits
 * Be aware of restrictions on chemicals/activities in kitchen. It is a food preparation area. 
-* Anything that is prohibited by our lease or insurance is really actually prohibited (No sleeping, no fissionable materials, etc.)
+* Anything that is prohibited by our lease or insurance is really actually prohibited (No sleeping, no naked flames, no fissionable materials, etc.)
 
 It's important for members to respect the shared nature of the space, and keep benches tidy, clean up after themselves, and it's nice when people do some work on the space (i.e. take the bins out, sweep the floor, we don't have cleaners to do this for us!) Everyone has the right to do work to improve the space. Consider whether any 'improvements' might impact on other members, and generally post on the mailing list before making drastic changes, but feel free to make proposals, suggestions and present ideas, and just get on and sort things out! Another big thing about a makerspace is the  skill sharing and the social nature of the community. We can all work together to improve the space over time
 
