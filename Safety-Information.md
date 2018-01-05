@@ -12,7 +12,8 @@
 
 * Health and Safety Risk Assessments
     * [[Fire_Risk_assessment]]  - In progress Jan 2018 
-    * Single working and unattended equipment operation
+    * Single working procedure
+    * Unattended equipment operation
     * Asbestos (none known)
     * Hazardous material storage (if allowed at all)
     * COSH assessments and Safety Datasheets
