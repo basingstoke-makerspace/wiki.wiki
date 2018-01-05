@@ -1,6 +1,6 @@
 * Emergencies -  ring +447469 770833 to contact a Director
     * Alternate contact phone numbers   - +44747 9555217
-    * What to do in an emergency
+    * [[What to do in an emergency]]
     * Reporting an accident
 
 * Health and Safety.
