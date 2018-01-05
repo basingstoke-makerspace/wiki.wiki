@@ -7,7 +7,7 @@ This wiki is the first place to look if you need any information about our Maker
 3. To provide a pleasant, non-confrontational and supportive social environment for members.
 4. To support the wider [[Makerspace Movement]]
 
-All the makerspace [[rules]] support the above aims. 
+All the [[makerspace rules]] support the above aims. 
 
 ## Broadly if you use the Makerspace:
 
