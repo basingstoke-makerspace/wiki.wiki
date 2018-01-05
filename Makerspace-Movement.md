@@ -1,0 +1,3 @@
+This makerspace would not exist without support from surrounding makerspaces/ Hack spaces. Support has come in many forms from explicit gifts of hardware. We have also benefitted from advice on everything from grant application and finances, to daleks, to shoes. Indeed many of the pages of this wiki show remarkable similarity to those of nearby makerspaces.
+
+The Maker community, in common with Men's sheds, and other supportive groups such as Sci-Cafe and the Skeptics have been generous in their support for which we are very greatful. 
