@@ -1,4 +1,4 @@
-[![logo](../raw/master/images/header.png)](Home)
+[![logo](../raw/master/images/header.PNG)](Home)
 
 [![logo](../raw/master/images/bmslogowh.jpg)](Home)
 
