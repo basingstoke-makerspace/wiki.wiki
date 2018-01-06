@@ -11,6 +11,5 @@ The main purpose of the Arduino board is to interface with the devices and senso
  
 If your project has very limited hardware interaction, but is slightly complex on the software you should choose Raspberry Pi, which is used in the same way as a Linux Desktop computer.The Raspberry Pi is a credit card sized fully functional computer. It has all the trappings of a computer, with a dedicated memory, processor, and a graphics card for output through HDMI. It even runs a specially designed version of the Linux operating system.
 
-Though the Raspberry Pi doesn’t offer internal storage, SD cards can be used as the flash memory in the system, allowing you to quickly swap out different versions of the operating system or software updates to debug. Because of this device has independent network connectivity, you can also set it up to access networks via SSH, or transfer files to it using FTP.  The expansion board for a Raspberry Pi is called a Hat. The Piano HAT is a small piano add-on for the Raspberry Pi with touch sensitive operation, allowing you to play music in Python, control software synths and take control of hardware synthesizers. |
-
+Though the Raspberry Pi doesn’t offer internal storage, SD cards can be used as the flash memory in the system, allowing you to quickly swap out different versions of the operating system or software updates to debug. Because this device has independent network connectivity, you can also set it up to access networks via SSH, or transfer files to it using FTP.  The expansion board for a Raspberry Pi is called a Hat. 
 
