@@ -11,5 +11,5 @@ We currently occupy the rear half of Maritime House, 65, New Rd, Basingstoke RG2
     * Heaters
     * Fire extinguishers
     * First aid kits
-    * Storage of project materials
+    * [[Membership Storage]]
  
