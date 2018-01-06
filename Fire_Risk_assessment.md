@@ -1,5 +1,3 @@
-## Fire Safety Risk Assessment (Small Premises) Oct 2011
-
 * Details
 
    * Company Name: Basingstoke Makerspace Ltd.
@@ -65,6 +63,7 @@
 |  Others: Lone Workers / People Working in Isolation / Young Persons  | There are frequently lone workers in makerspace. Young people are only present when accompanied by an adult.  |
 
  * Conclusions:
+
        * Guidance is given to new members on lone working, especially for equipment and processes with high risk. 
        * Hazards for people with physical impairments cannot be completely eliminated at the current makerspace.  
        * We will need to advise visitors of the risks, and manage the risks on a per visit basis.
