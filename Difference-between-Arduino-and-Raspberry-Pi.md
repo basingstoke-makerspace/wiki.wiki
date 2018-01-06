@@ -1,5 +1,5 @@
  ![arduino](../raw/master/images/arduino.png)
-##              Arduino is a Micro-controler      Raspberry Pi is a Linux Computer
+### Arduino is a Micro-controler  |   Raspberry Pi is a Linux Computer
 
 ## When to use Arduino
 
