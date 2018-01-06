@@ -1,6 +1,6 @@
-Responsible person : Steve Davidson 
-Category: RED - No use without training
-Ownership: On loan to Makerspace by Steve Davidson
+* Responsible person : Steve Davidson 
+* Category: RED - No use without training
+* Ownership: On loan to Makerspace by Steve Davidson
 
 ## Description
 
