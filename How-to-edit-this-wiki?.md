@@ -18,11 +18,6 @@ There are several ways to start a new page:
 *  Search for it
 *  Type it into the URL
 
-## Categories
-
-To categorise pages add '''<nowiki>[[Category:My Group of Pages]]</nowiki>''' to a page.
-* Categories can be added to categories as well but they work best treated like tags more than a strict tree
-
 ## Tips
 
 * Save early and often. Don't worry about incomplete pages or changes. A skeleton of info can always be filled out later.
@@ -32,6 +27,6 @@ To categorise pages add '''<nowiki>[[Category:My Group of Pages]]</nowiki>''' to
 
 ## Further Info
 
-*See [http://www.mediawiki.org/wiki/Help:Editing http://www.mediawiki.org/wiki/Help:Editing] for more help
+* See https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet for more help
 
-*Ask on  [[Google group|https://groups.google.com/forum/#!forum/bsk-makerspace]],  for more help or feature requests
+* Ask on  [[Google group|https://groups.google.com/forum/#!forum/bsk-makerspace]],  for more help or feature requests
