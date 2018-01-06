@@ -18,8 +18,6 @@ There are several ways to start a new page:
 *  Search for it
 *  Type it into the URL
 
-See [wiki help](http://www.mediawiki.org/wiki/Help)  or [starting a new page](http://www.mediawiki.org/wiki/Help:Starting_a_new_page)
-
 ## Categories
 
 To categorise pages add '''<nowiki>[[Category:My Group of Pages]]</nowiki>''' to a page.
