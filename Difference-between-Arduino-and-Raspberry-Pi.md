@@ -1,1 +1,1 @@
-[![logo](../raw/master/images/Raspberry Pi.png)](Home)
+![Raspberry Pi]([![logo](../raw/master/images/Raspberry Pi.png)](Home))
