@@ -1,3 +1,2 @@
-![Raspberry Pi]([![logo](../raw/master/images/Raspberry Pi.png)](Home))
+![Raspberry Pi]([![logo](../raw/master/images/arduino.png)](Home))
 
-[![logo](../raw/master/images/bmslogobl.jpg)](Home)
