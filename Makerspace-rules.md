@@ -39,16 +39,16 @@ Rule 4, Rule 5 and Rule 6 can be summarised as "Be Nice to People".  You should 
 
 ## The workspace
 
-    * Leave the Hackspace better organised than you found it (Rule 6, Rule 7).
-    * Leave the Hackspace cleaner than you found it (Rule 6, Rule 7).
-    * Everything you do in the space should be done in a manner to allow everyone else to continue using the space, for example:
-       * If using consumable items ensure that replenishment is occurring (Rule 5, Rule 6, Rule 7).
-       * If you break something fix it or engage someone else to help you fix it (Rule 5, Rule 7).
-       * Clear space as soon as you have finished using it (Rule 6).
-       * Remove your projects when leaving the space (Rule 6, Rule 7).
-       * Return tools to the correct location as soon as you have finished using them (Rule 6).
-       * Report broken/lost/missing tools and arrange their repair or replenishment (Rule 5, Rule 6, Rule 7).
-       * Do all you can to avoid anything that may upset the neighbours of the makerspace (Rule 4).  
+* Leave the Hackspace better organised than you found it (Rule 6, Rule 7).
+* Leave the Hackspace cleaner than you found it (Rule 6, Rule 7).
+* Everything you do in the space should be done in a manner to allow everyone else to continue using the space, for example:
+   * If using consumable items ensure that replenishment is occurring (Rule 5, Rule 6, Rule 7).
+   * If you break something fix it or engage someone else to help you fix it (Rule 5, Rule 7).
+   * Clear space as soon as you have finished using it (Rule 6).
+   * Remove your projects when leaving the space (Rule 6, Rule 7).
+   * Return tools to the correct location as soon as you have finished using them (Rule 6).
+   * Report broken/lost/missing tools and arrange their repair or replenishment (Rule 5, Rule 6, Rule 7).
+   * Do all you can to avoid anything that may upset the neighbours of the makerspace (Rule 4).  
 
 ## Safety
 
