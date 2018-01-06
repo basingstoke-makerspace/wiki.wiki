@@ -1,7 +1,5 @@
 ## [[How to Become a Member|Become a Member]]
 
- {gmap} Phillips Hall, Iowa City, IA {gmap}
-
 ### [[Open Evening Tuesdays 7-9pm]]
 
 * Come and see what we do
