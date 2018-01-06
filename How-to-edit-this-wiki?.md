@@ -7,8 +7,8 @@ Currently speak to Ben for a login. We are looking at ways to simplify this.
 ## Start Editing
 Click edit on any page or section and start making changes.
 
-*The basic markup you need are '''<nowiki>==headings==</nowiki>''', '''<nowiki>*list items</nowiki>''' and '''<nowiki>[[page links]]</nowiki>'''.
-*To find out more remember you can edit to see the source or go to [http://www.mediawiki.org/wiki/Help:Formatting http://www.mediawiki.org/wiki/Help:Formatting]
+*The basic markup you need are '''<nowiki>#headings#</nowiki>''', '''<nowiki>* list items</nowiki>''' and '''<nowiki>[[page links]]</nowiki>'''.
+*To find out more remember you can edit to see the source or go to https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 
 ## Create a new page.
