@@ -1,6 +1,6 @@
-![arduino](../raw/master/images/arduino.png)
+ ![arduino](../raw/master/images/arduino.png)
 
-##                   Arduino                                                       Raspberry Pi 
+> ##                   Arduino                                                       Raspberry Pi 
 
 ## When to use Arduino
 
