@@ -5,7 +5,7 @@ We currently occupy the rear half of Maritime House, 65, New Rd, Basingstoke RG2
 * [[Logo and stationery]]
 * How to access building
 * [[Securing the building]]
-* Accessing the internet
+* [[Accessing the internet]]
 * Layout of the Makerspace
     * Fire exits
     * Heaters
