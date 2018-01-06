@@ -1,0 +1,1 @@
+The internet can be accessed by WiFi or by Ethernet connections on the side walls of the makerspace.
