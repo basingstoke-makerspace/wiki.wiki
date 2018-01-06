@@ -2,7 +2,7 @@
 
 * 40W Laser Cutter
 * [[Lulzbot Taz 4 3D Printer]]
-* CNC Carving Machine
+* [[X-Carve CNC Carving Machine]]
 * [[Vinyl Cutter]]
 * Smartboard 
 
