@@ -23,7 +23,7 @@ When using the Basingstoke Makerspace, I agree  NOT to:
 * Bring alcohol of any kind into the MakerSpace.
 * Use  files, data, images, or any other materials  that will infringe any law or statute, or infringe upon any third-party’s copyright, patent, proprietary or intellectual property rights.
 
-I agree that I have completed and fully understand the  Basingstoke Makerspace Safety Orientation  and that I am aware of the risks associated with using the equipment in the space.
+I agree that I have been given and fully reviewed the  [[Basingstoke Makerspace Orientation Package]]  and that I am aware of the risks associated with using equipment in the maker space.
 
 Full name
 
