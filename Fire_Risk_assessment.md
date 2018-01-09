@@ -79,7 +79,7 @@
 | Is your fire alarm system adequate for your premises?           | Yes  | Installed alarm and exit signs| emergency lighting   |
 | Will everybody be warned if the fire alarm operates?            | no  | Audible alarm only| emergency lighting   |
 | Can everyone escape without assistance?                         | Yes  | wheelchair access  |   Rear exit not ideal for weheelchair  |
-| Is the means of escape adequate for the layout of the building? | Yes  | Front and rear emergency exits  |   Fire near bar potential concern  |
+| Is the means of escape adequate for the layout of the building? | No  | Front and rear building emergency exits  |   Fire to rear of  bar exit problem  |
 |Are all fire exits easily identified by correct signage?         |Yes  | |   |
 |Are escape routes free from obstruction and storage?             |Yes  | |   |
 |Are all doors on escape routes easily opened without a key?      |Yes  | |   |
@@ -98,7 +98,8 @@ Are security arrangements sufficient to prevent unauthorised access?       |Yes 
 
  * Conclusions:
        * Check fire extinguishers, mounting and locations
-       * Keep clear policy for exit routes.  
+       * Keep clear policy for exit routes. 
+       * Rear of bar Problem
 
 
 ## Step 4 Record, Plan, Inform, Instruct and Train
@@ -131,7 +132,7 @@ In most cases however, the risk will usually be ‘normal’.
 * Normal: Normal fire hazards (e.g. potential ignition sources) for this type of occupancy, with fire hazards generally subject to appropriate controls.
 * High: Lack of adequate controls applied to one or more significant fire hazards, such as to result in significant increase in the likelihood of fire.
 
-Taking into account both the active and passive fire prevention measures and general fire precautions observed at the time of this fire safety risk assessment, it is considered that the hazard from fire (likelihood of fire) at these premises is: ## NORMAL
+Taking into account both the active and passive fire prevention measures and general fire precautions observed at the time of this fire safety risk assessment, it is considered that the hazard from fire (likelihood of fire) at these premises is: ## NORMAL   ( HIGH for rear of Bar) 
 
 ## Fire safety Action Plan
 
@@ -144,12 +145,12 @@ Each item should be allocated a priority as follows: -
 
 | Reference  | Action required  | Priority  | Action by whom  |  Completion date  | Action Completed  | 
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|Provide dust extraction for CNC |   |   |   |   |   |
-|Keep clear exit routs on Wiki   |   |   |   |   |   |
-|Publish escape plan on wiki   |   |   |   |   |   |
-|Last man out wiki procedures   |   |   |   |   |   |
-|Chemical cupboard   |   |   |   |   |   |
-| Wiki procedure for hot equipment  |   |   |   |   |   |
-| Wiki procedure for high dust tools  |   |   |   |   |   |
-| procedure for working behind bar  |   |   |   |   |   |
+|Dust extraction for CNC | Provide extraction system  | 2  |   | 1/3/2018  | No  |
+|Keep clear exit routs | Keep clear sign on exit routes  |  2 |   | 1/3/2018  | No   |
+|Escape plan   | Publish  on wiki  |  2 |   | 1/3/2018  | No   |
+|Last man out    | wiki procedure  | 2  |   | 1/3/2018  | No   |
+|Chemical cupboard   | Identify cupboard location and procedures  | 1  |   |  1/2/2018 | No   |
+|Hot equipment  | Wiki procedure|  2 |   |1/3/2018   |No    |
+|High dust tools  | Wiki procedure | 2  |   | 1/3/2018  | No   |
+|Behind bar problem | Close off or external crash bar  | 1  |   | 1/2/2018  | No   |
    
