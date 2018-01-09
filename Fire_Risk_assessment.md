@@ -62,7 +62,7 @@
 |  Numbers Risk: Large numbers of people, small numbers of disabled people  | Controlled access  |
 |  Others: Lone Workers / People Working in Isolation / Young Persons  | There are frequently lone workers in makerspace. Young people are only present when accompanied by an adult.  |
 
-* Conclusions:
+### Conclusions:
 
 * Guidance is given to new members on lone working, especially for equipment and processes with high risk. 
 * Hazards for people with physical impairments cannot be completely eliminated at the current makerspace.  
@@ -96,7 +96,8 @@ Are security arrangements sufficient to prevent unauthorised access?       |Yes 
 |Would a fire in your premises be contained wholly within it?     |No  | | Attached to Charity space  |
 |Can the fire service easily get to your premises?    |Yes  | |   |
 
- * Conclusions:
+### Conclusions:
+
        * Check fire extinguishers, mounting and locations
        * Keep clear policy for exit routes. 
        * Rear of bar Problem
