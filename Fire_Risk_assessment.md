@@ -114,7 +114,8 @@ Are security arrangements sufficient to prevent unauthorised access?       |Yes 
 | Are there records of maintenance on all fire safety measures?  | NO  |   |   |
 | Have you recorded the significant findings of this assessment  | NO  |   |   |
 
- * Conclusions:
+### Conclusions:
+
        * Publish escape plan on wiki
        * Publish emergency plan on wiki
        * Execute fire drill
@@ -161,9 +162,12 @@ Each item should be allocated a priority as follows: -
 |Check fire extinguishers, instruction mounting and locations | Wiki procedure  | 1  |   | 1/2/2018  | No   |
 |High dust tools  | Wiki procedure | 2  |   | 1/3/2018  | No   |
 
-## Other issues
+## Notes
  
 * Hazards for people with physical impairments cannot be completely eliminated at the current makerspace.  
 * We will need to advise visitors of the risks, and manage the risks on a per visit basis.
 * Large events for the public should have a separate risk assessment,  to reduce risk to tolerable.
+
+
+### Review completed: not yet completed
    
