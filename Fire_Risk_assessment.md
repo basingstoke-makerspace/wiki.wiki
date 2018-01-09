@@ -62,12 +62,12 @@
 |  Numbers Risk: Large numbers of people, small numbers of disabled people  | Controlled access  |
 |  Others: Lone Workers / People Working in Isolation / Young Persons  | There are frequently lone workers in makerspace. Young people are only present when accompanied by an adult.  |
 
- * Conclusions:
+* Conclusions:
 
-       * Guidance is given to new members on lone working, especially for equipment and processes with high risk. 
-       * Hazards for people with physical impairments cannot be completely eliminated at the current makerspace.  
-       * We will need to advise visitors of the risks, and manage the risks on a per visit basis.
-       * Large events for the public should have a separate risk assessment,  to reduce risk to tolerable.
+* Guidance is given to new members on lone working, especially for equipment and processes with high risk. 
+* Hazards for people with physical impairments cannot be completely eliminated at the current makerspace.  
+* We will need to advise visitors of the risks, and manage the risks on a per visit basis.
+* Large events for the public should have a separate risk assessment,  to reduce risk to tolerable.
 
 ## Step 3  Evaluate, Remove, Reduce and protect from risk
 
@@ -80,19 +80,19 @@
 | Will everybody be warned if the fire alarm operates?            | no  | Audible alarm only| emergency lighting   |
 | Can everyone escape without assistance?                         | Yes  | wheelchair access  |   Rear exit not ideal for weheelchair  |
 | Is the means of escape adequate for the layout of the building? | No  | Front and rear building emergency exits  |   Fire to rear of  bar exit problem  |
-|Are all fire exits easily identified by correct signage?         |Yes  | |   |
-|Are escape routes free from obstruction and storage?             |Yes  | |   |
-|Are all doors on escape routes easily opened without a key?      |Yes  | |   |
+|Are all fire exits easily identified by correct signage?         |No  | |   |
+|Are escape routes free from obstruction and storage?             |No  | | Being addressed  |
+|Are all doors on escape routes easily opened without a key?      |No  | | Rear door behind bar  |
 |Do all doors on escape routes open in the direction of escape?   |Yes  | |   |
 |Can everyone escape in a reasonable time?       |Yes  | |   |
-|Are escape routes adequately lit if the regular lighting system fails?       |Yes  | |   |
+|Are escape routes adequately lit if the regular lighting system fails?       |Yes/No  | Exception behind the bar| |
 |Is the lighting adequate to illuminate circulation routes?       |Yes  | |   |
 |Do you have fire fighting equipment?      |Yes  | |   |
 |Is the fire fighting equipment adequate for the risks present?       |Yes  | |   |
 |Are housekeeping and general waste management adequate?       |Yes  | |   |
-Are security arrangements sufficient to prevent unauthorised access?       |Yes  | |   |
-|Are measures adequate to prevent the incidents of arson?      |Yes  | |   |
-|Are your premises free of any large open roof spaces or concealed ceiling voids?      |No | |   |
+Are security arrangements sufficient to prevent unauthorised access?       |Yes  | | Card Access  |
+|Are measures adequate to prevent the incidents of arson?      |Yes  | | Card Access  |
+|Are your premises free of any large open roof spaces or concealed ceiling voids?      |No | | No flammable items other than tiles|
 |Would a fire in your premises be contained wholly within it?     |No  | | Attached to Charity space  |
 |Can the fire service easily get to your premises?    |Yes  | |   |
 
@@ -100,13 +100,14 @@ Are security arrangements sufficient to prevent unauthorised access?       |Yes 
        * Check fire extinguishers, mounting and locations
        * Keep clear policy for exit routes. 
        * Rear of bar Problem
+       * Keep front of building free of flammable materials
 
 
 ## Step 4 Record, Plan, Inform, Instruct and Train
 
 | Evaluate  |   | Control  | Comment  | 
 |:-:|:-:|:-:|:-:|
-| Have you made an emergency plan?  |  NO |   |   |
+| Have you made an emergency plan?  |  In progress |   |   |
 | Have you provided fire instruction and staff training?  |  NO |   |   |
 | Are there records of fire drills to test your training and emergency plan?  | NO  |   |   | 
 | Are there records of maintenance on all fire safety measures?  | NO  |   |   |
@@ -143,14 +144,25 @@ Each item should be allocated a priority as follows: -
 * Priority 3:Needs attention within the next 6 months
 * Priority 4:Needs attention within the next 12 months
 
-| Reference  | Action required  | Priority  | Action by whom  |  Completion date  | Action Completed  | 
+| Item  | Action required  | Priority  | Action by whom  |  Completion date  | Action Completed  | 
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |Dust extraction for CNC | Provide extraction system  | 2  |   | 1/3/2018  | No  |
-|Keep clear exit routs | Keep clear sign on exit routes  |  2 |   | 1/3/2018  | No   |
+|Keep clear exit routes | Policy and Keep clear sign for exit routes  |  2 |   | 1/3/2018  | No   |
 |Escape plan   | Publish  on wiki  |  2 |   | 1/3/2018  | No   |
+|Emergency plan   | Publish  on wiki  |  2 |   | 1/3/2018  | No   |
+|Execute fire drill   | Publish  on wiki  |  2 |   | 1/3/2018  | No   |
 |Last man out    | wiki procedure  | 2  |   | 1/3/2018  | No   |
+|lone working | Guidance given to new members - wiki procedure  | 2  |   | 1/3/2018  | No   |
 |Chemical cupboard   | Identify cupboard location and procedures  | 1  |   |  1/2/2018 | No   |
 |Hot equipment  | Wiki procedure|  2 |   |1/3/2018   |No    |
 |High dust tools  | Wiki procedure | 2  |   | 1/3/2018  | No   |
-|Behind bar problem | Close off or external crash bar  | 1  |   | 1/2/2018  | No   |
+|Keep front of building free of flammable materials  | Wiki procedure | 2  |   | 1/3/2018  | No   |
+|Check fire extinguishers, instruction mounting and locations | Wiki procedure  | 1  |   | 1/2/2018  | No   |
+|High dust tools  | Wiki procedure | 2  |   | 1/3/2018  | No   |
+
+## Other issues
+ 
+* Hazards for people with physical impairments cannot be completely eliminated at the current makerspace.  
+* We will need to advise visitors of the risks, and manage the risks on a per visit basis.
+* Large events for the public should have a separate risk assessment,  to reduce risk to tolerable.
    
