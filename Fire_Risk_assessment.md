@@ -57,7 +57,7 @@
 |  Type | Findings  |
 |:-:|:-:|
 |  Sensory risk - People with visual or hearing impairments  | Low light levels in some areas of the building. Trip hazards and obstacles dues to projects in progress  |
-|  Mobility risk - People with visual or hearing impairments  | Low light levels in some areas of the building. Trip hazards and obstacles dues to projects in progress  | The makerspace has reasonable access for people with physical impairments. Escape route from rear fire exit is not ideal for wheelchairs. |
+|  Mobility risk - People with visual or hearing impairments  | Low light levels in some areas of the building. Trip hazards and obstacles dues to projects in progress  | Escape route from rear fire exit is not ideal for wheelchairs. |
 |  Familiarity risk - People who may be new to the premises and not familiar to its layout, seasonal workers, contractors, visitors or customers  | Simple layout to building with emergency instructions near door  |
 |  Numbers Risk: Large numbers of people, small numbers of disabled people  | Controlled access  |
 |  Others: Lone Workers / People Working in Isolation / Young Persons  | There are frequently lone workers in makerspace. Young people are only present when accompanied by an adult.  |
