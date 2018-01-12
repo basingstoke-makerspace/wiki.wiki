@@ -1,7 +1,7 @@
 ## Aims:
 * We must comply with the required Fire Safety Legislation
 * Basingstoke Makerspace was setup to support high risk activities involved in maker activities
-* Our insurance does not allow 
+* Our insurance does not allow naked flames
 * Our fire safety planning must be robust enough to protect our members, the public, premises and assets.
 
 ## Fire Risk Assessment
