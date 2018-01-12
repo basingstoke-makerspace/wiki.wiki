@@ -7,6 +7,7 @@
     *  Photography
     *  [[3D printing]]
     *  [[Milling and turning]]
+    *  [[Laser cutting]]
 
 * Makerspace Group Projects
 
