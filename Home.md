@@ -14,6 +14,8 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Activities and Projects]] 
 
+<<a name="bookmark1" ></a>
+
 * [[Makerspace Equipment]] 
 
 * [[Safety Information]]
