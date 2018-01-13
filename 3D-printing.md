@@ -35,7 +35,7 @@ The charges are to be used to fund replacement parts that we can't make includin
 * 3D printer Gcode generator 
 * 3D printer Gcode generator 
 * Slicer for 3D medical files
-* clout interface for 3D printer
+* Cloud interface for 3D printer
 
 </td>
 
