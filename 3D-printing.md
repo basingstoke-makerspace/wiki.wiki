@@ -11,6 +11,38 @@ Please note an entry in the respective printer's log book and put money in the h
 
 The charges are to be used to fund replacement parts that we can't make including electronics, heated bed, motors and hot end. The charges will be reviewed once we have seen what kind of usage the printers are put to and the level of wear and tear they experience.
 
+## Relevant software
+
+<table>
+
+<tbody>
+
+<tr>
+
+
+
+<td>
+
+*   [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
+*   [Slic3r](http://slic3r.org/)
+*   [3D Slicer](http://3D Slicer: https://www.slicer.org/)
+
+</td>
+
+<td>
+
+* 3D printer Gcode generator 
+* 3D printer Gcode generator 
+* Slicer for 3D medical files
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
 There is an installation of "Octoprint" on the Raspberry Pi  
 
 ## Recommended settings
