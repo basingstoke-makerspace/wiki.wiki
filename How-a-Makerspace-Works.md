@@ -1,1 +1,1 @@
-There is a need to explain to both new and existing members how a makerspace works, membership, being "Not-for-Profit, individual responsibility, safety the status use and ownership of different pieces of equipment etc. 
+There is a need to explain to both new and existing members how a makerspace works, membership, being "Not-for-Profit, individual responsibility, safety, the status use and ownership of different pieces of equipment etc. 
