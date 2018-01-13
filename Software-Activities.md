@@ -314,7 +314,7 @@ The aim of this page is to provide links to software that is best (in terms of c
 *   [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
 *   [Slic3r](http://slic3r.org/)
 *   [3D Slicer](https://www.slicer.org/)
-*   [Octoprint]{https://OctoPrint.org/)
+*   [Octo print]{https://www.OctoPrint.org/)
 
 </td>
 
