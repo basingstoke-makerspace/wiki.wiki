@@ -26,6 +26,7 @@ The charges are to be used to fund replacement parts that we can't make includin
 *   [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
 *   [Slic3r](http://slic3r.org/)
 *   [3D Slicer](http://3D Slicer: https://www.slicer.org/)
+*   [Octoprint]{https://octoprint.org/)
 
 </td>
 
@@ -34,6 +35,7 @@ The charges are to be used to fund replacement parts that we can't make includin
 * 3D printer Gcode generator 
 * 3D printer Gcode generator 
 * Slicer for 3D medical files
+* clout interface for 3D printer
 
 </td>
 
