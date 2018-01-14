@@ -9,7 +9,7 @@ As a new visitor be sure to ask for a car pass. Parking without one could result
 1. To provide a safe environment with support in terms of advice and equipment to enable you to make or repair items.
 2. To provide a community that respects the needs of everybody involved.
 3. To provide a pleasant, non-confrontational and supportive social environment for members.
-4. To be a supportive part of the wider [[Makerspace Movement]]
+4. To be a supportive part of the wider [[Makerspace Community]]
 
 All the [[makerspace rules]] support the above aims. 
 
