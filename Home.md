@@ -8,7 +8,7 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[New to the Makerspace?]]
 
-* [[Makerspace Movement]]
+* [[Makerspace Community]]
 
 * [[Our Makerspace]]
 
