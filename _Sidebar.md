@@ -4,7 +4,7 @@
 
 * [[New to the Makerspace?]]
 
-* [[Makerspace Movement]]
+* [[Makerspace Community]]
 
 * [[Our Makerspace]]
 
