@@ -4,10 +4,10 @@ We currently occupy the rear half of Maritime House, 65, New Rd, Basingstoke RG2
 
 * [[Makerspace Rules]]
 * [[Logo and stationery]]
-* How to access building
+* Building access
    * Car parking
    * Handicap access
-* [[Securing the building]]
+   * [[Securing the building]]
 * Layout of the Makerspace
     * Fire exits
     * Heaters
