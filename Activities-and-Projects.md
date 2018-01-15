@@ -7,7 +7,8 @@
     *  [Cosplay](https://stevedee.net/2017/08/18/cosplay/)
     *  [[Photography]]
     *  [[3D printing]]
-    *  [[Milling and turning]]
+    *  [[Milling]] 
+    *  [[Turning]]
     *  [[Laser cutting]]
 
 * Makerspace Group Projects
