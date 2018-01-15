@@ -23,10 +23,12 @@
 
     *  [Self Balancing Robot  - Steve Davidson (Jan 2018) ](https://stevedee.net/2017/08/11/self-balancing-robot/)
     *  [Cosplay Costume Creation  -  Steve Davidson (Dec 2017)](https://stevedee.net/2017/08/18/cosplay/)
+    *  Illuminated Makerspace sign  - Jason Mayo (Jan 2018) 
 
 * Suggestions for new Projects
 
-    *  Makerspace sign
     *  Photographic studio
+    *  Wet Darkroom
+    *  Latex preparation area
 
 
