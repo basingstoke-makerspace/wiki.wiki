@@ -10,12 +10,14 @@
    * Carried out by: ????
    * Position: Director
    * Use of Premises: Makerspace - community workshop where members work on projects related to technology crafts and arts
+   * Useful reference doc  https://www.gov.uk/government/publications/making-your-premises-safe-from-fire
 
 * Occupancy
 
     * Times in use:                Weekdays and weekends - 24 Hours
     * Total numbers of staff:      Weekdays and weekends - 24 Hours
     * Typical Persons Present:     Weekdays 0-20  Weekends 0-40
+ 
 
 * Size 
     * Total size of premises: 1400 sq foot (Makerspace)  700 sqft (Julian House)
