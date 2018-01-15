@@ -1,4 +1,4 @@
- #   PAGE UNDER CONSTRUCTION* 
+                #   PAGE UNDER CONSTRUCTION 
 
 
 # Woodworking Machines Usage Guide
