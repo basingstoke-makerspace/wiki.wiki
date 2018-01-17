@@ -11,7 +11,7 @@ As a new visitor be sure to ask for a car pass. Parking without one could result
 3. To provide a pleasant, non-confrontational and supportive social environment for members.
 4. To be a supportive part of the wider [[Makerspace Community]]
 
-All the [[makerspace rules]] support the above aims. 
+All the [[makerspace rules (draft)]] support the above aims. 
 
 ## Broadly if you use the Makerspace:
 
