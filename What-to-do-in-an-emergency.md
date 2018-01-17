@@ -4,7 +4,7 @@
     * Raise the alarm
     * Identify means of escape
     * Encourage non involved individuals to go to the Assembly points
-    * Summons the emergency services (if necessary)
+    * Summons the emergency services i.e. dial 999 (if necessary)
     * Provide first aid if safe to do so, ideally identify first aider
     * Arrange to evacuate disabled persons
    
