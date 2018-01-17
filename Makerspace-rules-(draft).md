@@ -1,3 +1,6 @@
+NOTE ... The Directors have NOT yet agreed these rules. They are essentially a copy of NadHack's rules placed here as a basis for discussion. These rules seem preferable to Rlab's rules as they are statements of principles (like a constitution) with rules emerging as specific example of the principles)
+
+
 ## Rules
 
 Contravention of these rules will likely result in you being asked to leave the space.  In some cases, at the discretion of the Directors, this will be permanent.
