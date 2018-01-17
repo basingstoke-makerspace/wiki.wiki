@@ -1,6 +1,6 @@
-Contravention of these rules will likely result in you being asked to leave the space.  In some cases, at the discretion of the Directors, this will be permanent.
-
 ## Rules
+
+Contravention of these rules will likely result in you being asked to leave the space.  In some cases, at the discretion of the Directors, this will be permanent.
 
 * Rules listed earlier in the list below trump all rules listed later in the list.
 
