@@ -24,12 +24,9 @@ Projector, Dremel, Soldering, Hand tools, Drill press, Band saw, Angle grinder, 
 
 **Tool register**
 
-|Item|Name| Description|Owner|status|Pat-test|Wiki reference|  
-|T0001|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|https://github.com/basingstoke-makerspace/wiki/wiki/Makerspace-Equipment/#T1|  <a href=#T1>
-|T0002|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|https://github.com/basingstoke-makerspace/wiki/wiki/Makerspace-Equipment/#T1|  <a href=#T2>
-|T0003|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|https://github.com/basingstoke-makerspace/wiki/wiki/Makerspace-Equipment/#T1|  <a href=#T3>
-|T0004|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|https://github.com/basingstoke-makerspace/wiki/wiki/Makerspace-Equipment/#T1|  <a href=#T4>
-|T0005|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|https://github.com/basingstoke-makerspace/wiki/wiki/Makerspace-Equipment/#T1|  <a href=#T5>
-|T0006|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|https://github.com/basingstoke-makerspace/wiki/wiki/Makerspace-Equipment/#T1|  <a href=#T6>
- 
-   
+|Item|Name| Description|Owner|status|Pat-test|Usage colour|
+|<a href=#T1>T0001|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|Green|
+|<a href=#T1>T0001|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|Green| 
+|<a href=#T1>T0001|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|Green| 
+|<a href=#T1>T0001|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|Green|
+|<a href=#T1>T0001|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|Green|  
