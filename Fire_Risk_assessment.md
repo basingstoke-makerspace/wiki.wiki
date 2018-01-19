@@ -87,7 +87,7 @@
 |Are all doors on escape routes easily opened without a key?      |No  | | Rear door behind bar  |
 |Do all doors on escape routes open in the direction of escape?   |Yes  | |   |
 |Can everyone escape in a reasonable time?       |Yes  | |   |
-|Are escape routes adequately lit if the regular lighting system fails?       |Yes/No  | Exception behind the bar| |
+|Are escape routes adequately lit if the regular lighting system fails?       |No  | Behind the bar|Lights will not turn from green to white |
 |Is the lighting adequate to illuminate circulation routes?       |Yes  | |   |
 |Do you have fire fighting equipment?      |Yes  | |   |
 |Is the fire fighting equipment adequate for the risks present?       |Yes  | |   |
