@@ -11,7 +11,7 @@
    * Carried out by: ????
    * Position: Director
    * Use of Premises: Makerspace - community workshop where members work on projects related to technology crafts and arts
-   * Useful reference doc  https://www.gov.uk/government/publications/making-your-premises-safe-from-fire
+   * Useful reference https://www.gov.uk/government/publications/making-your-premises-safe-from-fire
     
 
 * Occupancy
