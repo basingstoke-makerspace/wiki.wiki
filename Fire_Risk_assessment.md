@@ -1,5 +1,6 @@
 * Details
 
+   * [[What-to-do-in-an-emergency]]
    * Company Name: Basingstoke Makerspace Ltd.
    * Premises Name: Basingstoke Makerspace
    * Address: Maritime House, 65, New Rd, Basingstoke RG21 7PW.
@@ -11,7 +12,7 @@
    * Position: Director
    * Use of Premises: Makerspace - community workshop where members work on projects related to technology crafts and arts
    * Useful reference doc  https://www.gov.uk/government/publications/making-your-premises-safe-from-fire
-   * [[What-to-do-in-an-emergency]]
+    
 
 * Occupancy
 
