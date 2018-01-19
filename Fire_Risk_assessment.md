@@ -11,6 +11,7 @@
    * Position: Director
    * Use of Premises: Makerspace - community workshop where members work on projects related to technology crafts and arts
    * Useful reference doc  https://www.gov.uk/government/publications/making-your-premises-safe-from-fire
+   * [[What-to-do-in-an-emergency]]
 
 * Occupancy
 
@@ -100,6 +101,7 @@ Are security arrangements sufficient to prevent unauthorised access?       |Yes 
 
 ### Conclusions:
 
+       * Emergency lights green to white issue
        * Check fire extinguishers, mounting and locations
        * Keep clear policy for exit routes. 
        * Rear of bar Problem
@@ -150,6 +152,7 @@ Each item should be allocated a priority as follows: -
 
 | Item  | Action required  | Priority  | Action by whom  |  Completion date  | Action Completed  | 
 |:-:|:-:|:-:|:-:|:-:|:-:|
+|Emergency lights green to white issue| Address or mitigate  | 1 |   | 1/3/2018  | No  |
 |Dust extraction for CNC | Provide extraction system  | 2  |   | 1/3/2018  | No  |
 |Keep clear exit routes | Policy and Keep clear sign for exit routes  |  2 |   | 1/3/2018  | No   |
 |Escape plan   | Publish  on wiki  |  2 |   | 1/3/2018  | No   |
