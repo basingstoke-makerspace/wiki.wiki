@@ -26,7 +26,7 @@ When using the Basingstoke Makerspace, I agree NOT to:
 * Use  files, data, images, or any other materials  that will infringe any law or statute, or infringe upon any third-party’s copyright, patent, proprietary or intellectual property rights.
 
 When using the Basingstoke Makerspace, I prefer the following:
-* I am/am not happy (please select) for the makerspace to use my image (without any personal information) on publicity information. 
+* I am/am not happy (please select) for the makerspace to use incidental images of me without any personal information attached for makerspace publicity information (see [[Privacy policy]] ). 
 
 I agree that I have been given and fully reviewed the  [[Basingstoke Makerspace Orientation Package]]  and that I am aware of the risks associated with using equipment in the maker space.
 
