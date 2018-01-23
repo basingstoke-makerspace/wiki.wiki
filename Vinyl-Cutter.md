@@ -9,8 +9,9 @@
 * **Responsible person**:Ben 
 * **Access control**:Blue - Potential damage to equipment - operational instruction (oscilloscope) 
 * **Permission to modify**:NOT to be modified/hacked/dismantled for parts etc. 
-* **PAT testing status:**Not tested 
+* **PAT testing status:** Not tested 
 * **Location:**  Main space near stage 
+* **Notes:**  Donated by r=Lab
 
 ## Risks
 
