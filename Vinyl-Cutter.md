@@ -1,16 +1,16 @@
-# Foison C24 Viynl cutter  With a 610mm/24Inch cutting width.
+## Foison C24 Viynl cutter with a 610mm/24Inch cutting width.
 
-**Asset Name**:Vinyl Cutter 
-**Asset Number**:00012 
-**Category List**:Significant tool (CNC, laser , Lathe, welder, etc.) 
-**Description:** A vinyl cutter allowing designs, words, logos etc. to be cut out of vinyl and attached to a surface 
-**Operational status**:Seems to work correctly 
-**Owner**:Basingstoke makerspace 
-**Responsible person**:Ben 
-**Access control**:Blue - Potential damage to equipment - operational instruction (oscilloscope) 
-**Permission to modify**:NOT to be modified/hacked/dismantled for parts etc. 
-**PAT testing status:**Not tested 
-**Location:**  Main space near stage 
+* **Asset Name**:Vinyl Cutter 
+* **Asset Number**:00012 
+* **Category List**:Significant tool (CNC, laser , Lathe, welder, etc.) 
+* **Description:** A vinyl cutter allowing designs, words, logos etc. to be cut out of vinyl and attached to a surface 
+* **Operational status**:Seems to work correctly 
+* **Owner**:Basingstoke makerspace 
+* **Responsible person**:Ben 
+* **Access control**:Blue - Potential damage to equipment - operational instruction (oscilloscope) 
+* **Permission to modify**:NOT to be modified/hacked/dismantled for parts etc. 
+* **PAT testing status:**Not tested 
+* **Location:**  Main space near stage 
 
 ## Risks
 
