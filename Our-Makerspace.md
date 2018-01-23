@@ -16,6 +16,15 @@ We currently occupy the rear half of Maritime House, 65, New Rd, Basingstoke RG2
     * Fire extinguishers
     * First aid kits
     * [[Membership Storage]]
+* Membership policies
+    * [[Become a Member]]
+    * [[Makerspace rules (draft)]]
+    * [[Makerspace user agreement]]
+    * [[Basingstoke Makerspace Orientation Package]]
+    * [[Privacy policy]]
+    * [[Membership storage]]
+    * [[Brochure for prospective members]]
+    * [[Grievance policy]]
 
 Current members include: 
 
