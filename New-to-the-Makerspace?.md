@@ -15,6 +15,7 @@ All the [[makerspace rules (draft)]] support the above aims.
 
 ## Broadly if you use the Makerspace:
 
+* You are responsible for your own safety.
 * You should only use equipment that you have been trained on.
 * You must be over 18 years. Anyone under this age must be accompanied and supervised by a responsible adult at all times.
 * Performance of high risk activities should be communicated to other individuals present if they might be effected. 
