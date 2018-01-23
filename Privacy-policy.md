@@ -1,4 +1,4 @@
-The aim of the privacy policy is to infringe members privacy as little as possible consistent with the practical operation of the makerspace consistent with on the [[Makerspace Rules]].
+The aim of the privacy policy is to infringe members privacy as little as possible consistent with the practical operation of the makerspace consistent with on the [[Makerspace rules (draft)]].
 
 ### Information on the Internet
 
