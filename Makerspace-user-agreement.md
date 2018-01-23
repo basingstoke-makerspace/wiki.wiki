@@ -8,20 +8,25 @@ Users of the  MakerSpace agree to respect any and all applicable copyright laws 
 
 When using the Basingstoke Makerspace, I agree to:
 * Ask for help when I am uncertain of what to do or how to operate equipment.
-* Report accidents and injuries immediately   to Makerspace staff.
+* Report accidents and injuries immediately to Makerspace staff.
 * Act responsibly and be courteous to other MakerSpace users.
 * Check in and check out  when entering and exiting.
-* Use safety guidelines and safety gear   (glasses, gloves, etc.)
-* Work and behave in a way that  protects the safety of myself and others  .
+* Use safety guidelines and safety gear(glasses, gloves, etc.)
+* The use of video surveillance for safety and security reasons.
+* Work and behave in a way that  protects the safety of myself and others.
 * Take responsibility for my own materials and property.
 * Use the Makerspace for  maker activities only.
 * Respect and abide by all  Basingstoke makerspace guidelines and policies
+* Inform the makerspace of any personal issue that may impact on safety. 
 
-When using the Basingstoke Makerspace, I agree  NOT to:
+When using the Basingstoke Makerspace, I agree NOT to:
 * Leave  food and drinks without lids in the Makerspace.
 * Use the Makerspace to create any objects that endanger anyone.
 * Bring alcohol of any kind into the MakerSpace.
 * Use  files, data, images, or any other materials  that will infringe any law or statute, or infringe upon any third-party’s copyright, patent, proprietary or intellectual property rights.
+
+When using the Basingstoke Makerspace, I prefer the following:
+* I am/am not happy (please select) for the makerspace to use my image (without any personal information) on publicity information. 
 
 I agree that I have been given and fully reviewed the  [[Basingstoke Makerspace Orientation Package]]  and that I am aware of the risks associated with using equipment in the maker space.
 
