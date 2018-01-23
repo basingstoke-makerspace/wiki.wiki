@@ -3,6 +3,7 @@ The Basingstoke Makerspace project was started by [[Ben]], [[Eric]], [[Kevin]] a
 We currently occupy the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW.  The front of the building is occupied by [Julian House charity for the homeless.](https://www.julianhouse.org.uk/). For information on WiFi and internet see [[Accessing the internet]].
 
 * [[Makerspace Rules (draft)]]
+* [[Basingstoke Makerspace Orientation Package]]
 * [[Logo and stationery]]
 * Makerspace Building 
    * Card Access
@@ -18,11 +19,8 @@ We currently occupy the rear half of Maritime House, 65, New Rd, Basingstoke RG2
     * [[Membership Storage]]
 * Membership policies
     * [[Become a Member]]
-    * [[Makerspace rules (draft)]]
     * [[Makerspace user agreement]]
-    * [[Basingstoke Makerspace Orientation Package]]
     * [[Privacy policy]]
-    * [[Membership storage]]
     * [[Brochure for prospective members]]
     * [[Grievance policy]]
 
