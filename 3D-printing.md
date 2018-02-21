@@ -1,6 +1,11 @@
-Before using the printers, please ensure you have been tutored in how to operate them. Instruction can be given by Eric and Ben. Please contact them directly to arrange training. The instructions here are designed for the reference of trained members to properly maintain the 3D printers.
+Before using the printers, please ensure you have been tutored in how to operate them. Instruction can be given by Eric and Ben. Please contact them directly to arrange training. The instructions here are designed for the reference of trained members to properly maintain the 3D printers. David Price has produced an excellent [Build guide for TVRR R3](http://tvrrug.org.uk/R3-Build-Guides/) machines that may be of interest to users.
 
-David Price has produced an excellent [Build guide for TVRR R3](http://tvrrug.org.uk/R3-Build-Guides/) machines that may be of interest to users. 
+## Workflow for 3D printing
+
+* Acquire a 3D model. You can either obtain [3D models from the internet] or [Create your own 3D Models] 
+* Read 3D model into a slicer program that will add support structures for overhangs, then slice the resulting model into layers. For each layer work the slicer will work out where the 3D printer head needs to move and provide instructions to the 3D printer about extrusion temperature and speed, heated bed temperature, layer thickness, etc.  
+* Create G-code in a slicer
+* Send G-code to printer
 
 ## Charges
 At the moment we are considering a charge for using the 3D printers to cover filament use and machine maintenance;
