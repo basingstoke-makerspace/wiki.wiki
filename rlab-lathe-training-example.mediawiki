@@ -1,0 +1,377 @@
+		<field name="old_text">&lt;big&gt;&lt;big&gt;'''Lathe Training Offered'''&lt;/big&gt;&lt;/big&gt;
+
+
+'''Training course contents - WORK IN PROGRESS'''
+Training plans are being written up/modified at the moment, we've mostly settled on the course contents now and training is still available but contents of courses may change slightly in future. Only induction training is compulsory for using the Lathe. Other training levels are not required even if you want to perform tasks that are covered in them, the only requirement for performing any operation as that you're confident you can do it safely! If you're in any doubt at all contact one of the training providers for help. Beginner training is covered as one module, but you can pick'n'mix from intermediate training if you don't want to do the entire course, just contact a training provider and ask.
+
+
+PLEASE NOTE : All trainers are volunteers who are providing training to the best of their ability but are NOT qualified instructors. Training provided is best-effort basis but you and you alone are responsible for your safety while using the lathe and for satisfying yourself that you can operate the lathe safely. There are professional training courses available from various providers in Reading if you feel they are appropriate for the level of work you intend to undertake
+
+== Standard training courses ==
+=== Induction ===
+This is the most basic training and provides only the absolute essentials. With the new card-based access control system coming soon then we may have a lot of people who suddenly need induction despite being already familiar with lathe work. That means this induction needs to be short enough we can do it quickly and in bulk cause we don't want people getting pissed off and skipping it or trying to bypass the control system. The plan for induction training is fairly stable now and all trainers should be working from this plan, suggestions for improvements are still welcomed though! 
+{| class=&quot;wikitable&quot; border=&quot;1&quot;
+|-
+! Topic
+! Detailed contents
+! Rationale
+|-
+| Proper Clothing
+| Sleeves tied back, no loose or flowing clothing, long hair tied back, risks of rings. Mention the catch points of the chuck and the 2 powerfeed screws. Mention the main slide handle can catch things, mention loose clothing can catch the handwheels and upset work.
+| Obvious Safety issues, don't want to get pulled in!
+|-
+| PPE
+| Goggles when using lathe, gloves possibly for loading/unloading sharp objects but NEVER while actually using the Lathe. Proper positioning of the guard and warning that it's mostly to catch splatter and offers only limited protection
+| Basic safety information
+|-
+|Nomenclature
+|The proper names for all the various parts of the Lathe
+|Got to have common language to communicate effectively 
+|-
+|Start-up/Shutdown
+|Location of main power switches, location of the 2 E-Stops, using the control level most of the time but it's OK to use the brake peddle as a normal stop if the part geometry makes it necessary, location of card reader once we have it. Clean the lathe off before use if it's noticeably dusty, especially the slideways. Turn the Lathe off whenever you leave it, even briefly. Putting the &quot;Out of Order&quot; sign on the lathe if you see a problem and notifying maintenance team
+|Stopping and starting! Turning off when unattended in case someone brushes power lever
+|-
+|Oil System
+|Location of the 3 sight glasses, what they should show, who to contact if they don't, using automatic one-shot oiler
+|Don't want people running the machine when dry
+|-
+|Materials Selection
+|Which materials can the Lathe operate on, types of metals and their properties, plastics that can be turned and modifications needed to do so, materials that cannot be used on the lathe.
+YES - Steel, Aluminium ( with caution ), Brass, Acrylic, Nylon (caution about long swarf), Delarin
+
+NO - Wood (but see basic training), Polycarbonate (but see basic training), Ceramics &amp; Glass
+|People need to be able to choose the right material for their project, other materials to be covered in basic training
+|-
+|Selecting suitable speeds
+|Using the chart above the Lathe. It's OK to start out going slower than the chart suggests to give yourself more time to react as you learn and work up to the full speeds listed 
+|Just the chart, calculations and modifications for various operations are basic training
+|-
+|Mounting the tools
+|Holding the tools in the holders, keeping as little as possible sticking out, how the holders grip properly and how to fit them into the quick-change toolpost and tightening the toolpost. Mention how to set the toolpost to perpendicular, don't cover angled tool positions. Brief visible inspection of tools before fitting, checking for sharpness
+|Cover only the basic carbide/steel roughing tool, leave the rest for basic training
+|-
+|Tailstock mounting
+|Fitting the drill or the live centre, aligning the tang, keeping the tapers clean and dry, ejecting the tool
+|Need to know this to set tool height
+|-
+|Setting tool height
+|Locking/Unlocking the tool height adjustment, setting it using the live-centre in the tailstock, How accurate this needs to be and effects of getting it wrong. Too low - Tool grabs and work rides up, Too-high - excessive friction and tool failing to cut. Don't adjust unless obviously quite far out as the carbide tools won't generally need adjusting
+| We'll get a lot of broken carbides if this isn't done right
+|-
+|Mounting Workpeices
+|Inwards gripping only using the 3-jaw chuck(Outwards and Jaw-change for basic training), smallest amount possible exposed, use of the through-bore, approximate truing and even tightening. Not leaving the key in the chuck! Large/Long/Delicate pieces can't be held at this level of training
+|Holding the work securely but only on a basic level for induction.
+|-
+|The 3 slides
+|Mainslide for fast parallel moves but warn it's easy to slam the tool into something, can be used for turning when absolute parallel motion is vital but usually much easier to use top-slide. Cross slide for perpendicular moves, show how the dial works and how to zero it and mention that's it's calibrated for DIAMETER and not radius, Top slide for small controlled reasonably parallel moves, describe how it can be used to cut tapers and how to re-set it to parallel. Don't cover details of taper-turning, that's basic training.
+|How to move the tool around!
+|-
+|The Lamp
+|Positioning the mag-base lamp properly, taking care that it won't foul over the full range of motion intended. Beware of stroboscopic effects. Using the main work-light mostly because it doesn't have stroboscopic effects with the LED lamp for a precise light-source for detail work. 
+|Getting a clear view, and not being fooled by strobe effect
+|-
+|Make sure feeds are off
+|Making sure that the powerfeed and screwcutting feed are disengaged before starting up the Lathe. The two levers that control then and what the disengaged position is. 
+|Don't cover using the powerfeeds for induction since that will require also covering how to select suitable feedrates or we risk someone just using whatever the machine is currently set for with possibly harmful results.
+|-
+|Facing off
+|Crude positioning using the main slide, then actual job done on the cross and top slides, show how to touch on then zero dials and advance suitable amounts, Cover listening to the tool and the machine. Cover going slower near the centre and what it means if there's a nub left or the tool tries to ride up (tool height wrongly set). Smooth even movement using 2 hands on the slides. Cover warning signs of very bad chip form(all materials) and colour(steels), discrete small chips with a slight yellow colour are best, silver is fine, blue is too hot for HSS. Long ribbon swarf although not ideal is acceptable, very small chips, dust, or &quot;vanishing&quot; chips are rubbing and NOT OK. 
+|Covering the very basics of Facing off
+|-
+|Parallel Turning
+|Picking the correct slide for the length of cut, positioning correctly at start of cut. Touching on and zeroing dials. Smooth even progress using 2 hands on wheel. What good chip form looks like. Reasonable depth of cut for roughing. Accurately stopping at the same place on multiple passes. Limitation on doing long cuts (can't do them at this training level) or working on small diameter workpeices ( need for much shallower cuts and care over tool forces) Cleaning up the shoulder.
+|Basics of Parallel turning
+|-
+|Drilling
+|Mounting the drill chucks in the tail-stock. Selecting suitable drills for the material. Using centre-drills to start the hole. Selecting suitable speeds using the table on the wall. How to move and position the tail-stock, how to lock it off, how to advance the quill. Maximum drilling capacities for each chuck, maximum drilling depths. Watching out for thermal issues. Using the dial on the tail-stock to pick a depth, depth from tip and depth from shoulder drilling.
+|Using a drill safely and to the target depth
+|-
+|Parting off
+|Using the carbide insert, the need to ensure very accurate perpendicular tool positioning and precise and very even movement. Parting should be done at less than 35% spindle speed compared to other cuts and with the use of copious cutting lubricant and frequently reapplied. Cover maximum parting depth based on the tools protrusion.
+|Ideally people should be able to do this to use the lathe properly but induction shouldn't cover grooving or using the parting blades, only the insert tool
+|-
+|Cleaning
+|Picking up swarf, watching out for sharp edges and cuts. Where to put the waste swarf. Wiping down the machine and especially the bed, reoiling after wipe down if heavy cleaning was needed. Using the vacuum and blue towels to clean up the tray, cleaning the guard
+|Keeping the Lathe clean!
+|}
+
+=== Basic ===
+This one is to cover people who intend to seriously use the lathe in an upcoming project but who don't need to handle complex or detailed work so quite a bit of what was previously induction will now appear here. During basic training people should get to make a useful or decorative object using the Lathe and demonstrating most of the techniques here, not decided yet what that will be. Basic training will require people have completed induction first and will take upwards of 2 hours
+
+{| class=&quot;wikitable&quot; border=&quot;1&quot;
+|-
+! Topic
+! Detailed contents
+! Rationale
+|-
+| Use of cutting fluids and other lubricants
+| Using the 3 types of cutting lubricant, the spray, the liquid and the gel, when each is used. Avoiding fling and mess using the gelled lubricant, using the spray and liquid when deeper penetration is needed to reach cutting faces. Use of proper lubricants for aluminium (the CT-90 is &quot;Universal&quot; and can be used) Once the flood coolant system is installed how to check and operate it and when to use it, how it affects cutting speeds, avoiding spray, cleaning machine after use. Before the flood coolant system warn users it's coming and they'll need a refresher once it's fitted
+|Extends tool life, allows deeper faster cuts and helps keep machine clean
+|-
+|Materials selection
+|More advanced materials and how to work with them
+
+Aluminum - OK with proper lubricant
+
+Acrylic/Polycarbonate/Nylon/ABS - Needs razor sharp tooling so freshly ground steel may be beat carbide and the need for short cuts and breaks and watch out for heating especially on polycarbonate
+
+Wood - Only if there's a LOT of extraction to keep dust off the lathe
+
+GRPs/Carbon-fibre - No
+
+Cast Iron - Yes, slow speeds, warn of magnetic hazardous dust, first cut must be deep
+
+Stainless Steel - Yes with carbide tooling, warn of work-hardening and the need not to be too gentle , need for coolant for good results
+|Next step up on materials 
+|-
+|Switching between 3-jaw and collet chucks and when to use each
+|Use the bed protector at all times, toecap boots a good idea when changing chucks, how the camlocks work and who to call if they're out of spec, even tightening, alignment marks, where the chucks are kept. Keeping the nose and taper spotlessly clean. How the 3-jaw is quick and easy but doesn't hold concentrically, how the collet chuck does but only grips smaller objects. Collet chuck is preferred for materials that it can hold. 
+|These 2 cover everything that's needed for beginner training
+|-
+|Making sure Lathe is left with 3-jaw fitted
+|3-jaw chuck with it's jaws set in inward-gripping mode and correctly balanced must always be left in the lathe when after you're done
+|So we don't need to train induction-only users in chuck changing
+|-
+|Advanced work-holding using 3-jaw
+|How to change the jaws, winding them out to release, maintaining number order, getting new ones engaged in proper sequence. Using it to grip inwards on the regular jaws, gripping outwards on thick-walled tubes/rings using alternate jaws, gripping inwards on large objects using alternate jaws. Using internal supports for delicate materials, warn that the small steps on jaws grip less strongly and will require smaller depth-of-cut for roughing. Using dial gauge and shims to accurately align parts in the 3-jaw. Continue to emphasise that only the minimum possible protrusion from the chuck should be used.
+|Not covering gripping large/thin-walled/long things that will require steadys until intermediate
+|-
+|Using the collet chuck
+|Fitting it to the head, changing the collet and respecting the keyway, tightening up evenly and remembering to take the key out. No speed limit on this chuck and can hold round or hex bar only. Holds concentricity accurately and work can be removed and replaced repeatedly. Grips tighter than the 3-jaw on the same material but can also use internal supports for delicate objects, but the minimum grip depth must be respected. The 3-jaw must be put back in when you're done
+|Just general use like the 3-jaw
+|-
+|Using the Tailstock
+|Live and dead centres, drilling centers and using them to steady workpieces, making sure of clearances around the tools and slides when using the tailstock. Use of tailstock allows turning of parts length to up 10x diameter. Dead centres must be lubricated, live centres should not be
+|Expands the range of objects that can be worked
+|-
+|Using taps and Dies
+|Taps - semi-profile and full profile, taper-second-plug types, correct drill sizes, holding in the wrench, using the dead-centre to steady and align, proper lubricant using the gelled or liquid CT-90, chip-breaking pattern on use (1 in, 1/2 out), Care to avoid cross-threading, feeling for proper depth on blind holes, caution about brittleness - your workpeice is lost if you break a tap, cleaning off when done.
+
+Dies - the flush and taper sides, using closed and split dies and the advantages of each, correct rod sizes, holding in the wrench and adjusting split dies. Being even more careful about proper alignment, hard to start sometimes. Holding in the tailstock holder, proper lubrication, chip breaking, cleaning
+|Tapping and threading are pretty common operations but with the brittleness of the tools there's quite a few gotchas people need to be warned about, so it's neither induction nor intermediate
+|-
+|The 3 tool types
+|HSS/Tungsten-Steel tools are robust, easy to use and can be reground indefinitely but are limited by temperature and best used with copious coolant/Lubricant. Brazed carbides can be sharpened to a razor edge and take fine cuts but are the most brittle and although they can be resharpened we can't do it at the lab, they have to be sent away. Cemented carbide insert tools are hard, wear-resistant, usually have a anti-friction coatings, they're less brittle than brazed carbide but still chip easily but paradoxically hate being used too gently. Carbides must never EVER be stopped inside work, and cooling should be flood, or not at all, never intermittent. Using the wall chart to select the proper spindle speed for each tool/material combination
+|Need to know the proper tool for each job
+|-
+|Tool Inspection
+|Checking the tools with magnifying glass and the inspection microscope upstairs, what good and bad looks like on each of the 3 tool types. Recognizing wear and polishing on HSS tools and when it's OK and when the edge had been lost. Looking for wear or more likely chipping on brazed carbide, the procedure for getting them re-ground if they need it. Inspecting inserts, recognizing the colour change where the coating has been worn off, looking for chips on the edge and working out if they're going to affect your work and if the insert needs changing, looking if the chip-breaker is still OK or is clogged/worn. Letting people know that breakages are inevitable and although we should try to avoid them, but they're not THAT expensive when they happen
+|Bad tools will give bad results!
+|-
+|Changing carbide inserts
+|Where the torx keys and new inserts are kept, releasing the old insert and disposal/Recycling. Thorough cleaning of the insert seat including a solvent wash if needed and cleaning the screw-thread. Examining the holder for condition and damage. Using the supplied bolt, substitutes are NOT allowed, handling the inserts carefully and avoiding being cut by them, inserting in proper orientation, screwing down with a suitable level of force. Checking using the microscope that it's seated properly and ready for use, checking for insert snugness. If you just broke an insert, checking the workpeice for carbide fragments. 
+|At this level we can expect people to change an insert, but not to grind their own tooling 
+|-
+|Tool shapes for various operations
+|The different tools we have focusing on the carbide insert ones, covering Roughing, Finishing, Shoulder, Beveling, Parting, and Boring. Do not including grooving, knurling, threading, or custom profile tools. Describe how they are used and for what operations, cover the effects that support or lack of and size and angle of tip have on strength and depth of cut that can be done.
+|At this level people should be shown how to do a wider range of operations and the tools they require. 
+|-
+|Differences between roughing and finishing
+|Roughing removes bulk material rapidly, for getting parts down to approximate size and shape. Cuts can be large and fast within the capacities of the lathe and tooling. Is usually done with copious coolant and care must be taken not to cause excessive distortion of workpeice or tool, no consideration is given to surface finish
+
+Finishing brings the part to final size and gives a higher surface finish and are done at higher speeds, cuts are smaller although you need to be aware of minimum cut sizes using the carbide insert tools, coolant may or may not be used but cutting fluid should be. Finishing cuts are also used on small workpeices or when the tools are far-extended to reduce cutting forces.
+
+Using the wall chart to pick the proper spindle speed, note that flood coolant increases allowed speed 20%. How chip type changes with speed and DOC, mention how the different types of swarf are formed and how to change from one to another. Reiterate the signs of rubbing and what to do about them.
+|Covering the 2 basic types of cut and when to use them
+|-
+|Using the slide locks
+|Locating each of the slide locks, how you use them when parallel turning and facing to get smoother and more accurate cuts. Using them to avoid accidental moves when working but caution that leaving them on will cause instant damage to lathe if the power-feed on that slide is engaged. 
+|Accurate surfacing
+|-
+|Selecting Feeds and Depth-of-Cut
+|Chip loading and how it affects chip form, Normal depths of cut for HSS/Carbide tooling and typical feed rates that should be used. The values listed here are deliberately conservative and faster material removal rates may well be possible depending on circumstances, as always, listen to the lathe, watch the chips and adjust speeds and feed accordingly.
+
+'''For the carbide insert tooling'''
+
+{| class=&quot;wikitable&quot; border=&quot;1&quot; style=&quot;margin-left: auto; margin-right: auto;&quot;
+|-
+! Material
+! Depth of Cut
+! Feed (mm/rev)
+! Notes
+|-
+|Aluminium (roughing)
+|1mm+
+|0.2mm+
+|Even roughing gives a smooth finish
+|-
+|Aluminium (finishing)
+|0.1mm - 0.5mm
+|0.05mm - 0.10mm
+|Glassy finish
+|-
+|Mild Steel (roughing)
+|0.4mm - 1.0mm
+|0.05mm - 0.20mm
+|Can be a bit rough surface
+|-
+|Mild Steel (finishing)
+|0.1mm - 0.3mm
+|0.03mm - 0.06mm
+|Use facing tool for best result
+|-
+|Stainless Steel (304) (roughing)
+|0.3mm - 0.5mm
+|0.10mm - 0.20mm
+|Produces long ribbon swarf
+|-
+|Stainless Steel (304) (finishing)
+|0.07mm - 0.12mm
+|0.05mm - 0.10mm
+|Can give almost mirror finish
+|}
+|Cutting efficiently without breaking tools!
+|-
+|Using the power feeds
+|How to read the tables on the lathe to work out proper feed rates using the left columns of the bottom table. Changing the gears to select the chosen feed rate should be done while the lathe is not running, if you can't get a gear, go back to a gear you could get, then run the lathe for a few seconds and try again. Verify that the direction of cut lever on the headstock is correctly set. Check which slide is being fed, remembering that the feed rate is halved on the cross-slide. Checking the powerfeed rod is clear of obstructions, checking you can move the tool through the entire intended range of motion without hitting anything. Position the tool well clear of the work and do a test move on the powerfeed to verify that it's moving in the direction and at the speed expected. Position the head at the start of the cut, and touch on using the cross-slide zeroing the dial. Pulling out the main feed wheel to disengage it, and then beginning the cut using the powerfeed, disengaging and finishing the cut using the cross-slide and then re-positioning back to zero for the next cut. 
+|Using the powerfeeds for larger cuts is almost essential but proper settings must be chosen to avoid breaking tools
+|-
+|Taper Turning on top-slide
+|Setting the angles on the slide and locking it down, setting the tool angle to be compatible with that cut direction. Using the cross-slide to advance the taper and how to calculate distances when the move isn't perpendicular to the cut. How tool speeds vary across the travel of a taper, similarly to facing off and hence requiring variation in feed rate. Watching out for clearances and how to deal with if the tool winds up in a position where the cross-slide fails to engage over full range, difficulties using live/dead centers with taper turning. The travel limits on the top-slide, and the possibility of using tail-offset turning for those who want intermediate training. Putting the top-slide back parallel when you're done with the Lathe.
+|Putting tapers on work
+|-
+|Boring
+|Different sized boring tools, different end profiles and the types of hole bottoms they produce. Minimum initial hole sizes for the boring tools and how they rub if it's not met, raising the cut line only if vital. Using the very large MT3-shank drills in the tailstock to opening out the holes large enough. Using milling cutters held in the tailstock to produce a flat-bottomed starting hole. Working out the minimum tool exposure necessary for the job and adjusting the boring bar suitably. Noting the drill depth accurately and touching on to the bottom of the hole. The need for relatively gentle cuts because of the reduced stiffness of the tooling. The use of sharper than usual tooling with more-than-usual rake angle to reduce cutting forces. Using the dials to set the depth and calculating depth using cross-slide for tapered holes.
+|The need to produce holes of odd or very large sizes
+|-
+|Breaking corners
+|Why it's needed - avoiding cuts from sharp work, taking off burred over corners. Using the top-slide to cut tapers, cutting using the side of tools and especially the grooving/beveling carbide insert too while watching the angles that are produced by the 55deg carbide. Note when using the carbides on a parallel motion that the depth of cut increases very rapidly with sideways motion so considerable caution is needed if beveling deeply 
+|Important safety and aesthetic technique
+|-
+|Parting off
+|Using both the carbide insert and the regular blade if we can get a suitable one. The need to ensure very accurate perpendicular tool positioning and precise movement. Parting should be done at 25-50% spindle speed compared to other cuts and with the use of copious cutting lubricant and frequently reapplied. Making sure that minimal tool is exposed on the blade holder, on the carbide holder cover maximum parting depth. Breaking corners during parting and jogging the breaking cutter using top-slide and it's dials to reset position. Methods of catching the parted object, using a magnet, using a drill or rod, using fingers if no other option and watching for heat build-up in that case! Caution for tool chatter. If the parting is done well then re-facing the back of the part may not be needed
+|Parting neatly is needed for work at this level
+|-
+|Turning using indicator dials
+|Touching on and zeroing the indicators, using them to position the tool even when you can't see it, for example when using a boring bar or with heavy coolant. How the main slide looses the zero point on the top-slide whenever use and how to approximately regain it by re-touching on. How the angle of the top-slide changes the X/Y position effects of that dial, the trigonometry to deal with that.
+|Basic use of the dials will have been covered in induction but a deeper understanding will be needed here for boring and once the flood cooling system is installed.
+|-
+|Polishing using emery cloth/paper
+|How to hold it being very aware of the position of the chuck and it's jaws to avoid injury and how it's a lot safer if you're using the collet chuck. Being careful of the paper/cloth getting caught and dragging you in and never using fingers for polishing internal surfaces. Possibility of using a long length of emery cloth in order to get more reaction time if things go wrong Suitable speeds for the work, patterns of movement to get good effects. How to choose suitable grades for the job at hand, changing through finer grades as you progress. Cleaning the work thoroughly when changing grades and making sure to use the bed protector.
+|People are going to do this, so we might as well make it as safe as possible
+|-
+|General oiling
+|Which grade of oil to use ( ISO 68 ) and where on the slideways the oil should be put. Oiling the chuck but keeping the oil off the gripping surfaces, oiling the power-feed and leadscrew.
+|The more people helping with this the better
+|-
+|Refilling apron oil
+|Checking the sight glass for level, where the fill and drain plugs are, using the proper grade of oil (ISO 68) and when to fill it up.
+|With the one-shot in use this will need to be done often 
+|}
+
+=== Intermediate ===
+Requires basic training to be completed first as there's a lot of material to cover on this one so don't want to be going over basics again. People don't have to do the entire intermediate course, individual topics can be done as needed. The content of this course isn't finalised yet so we're not ready to run it as a full course but if you're specifically interested in one topic then contact a training provides who offers intermediate to arrange a short session on that topic. The 2 main modules are estimated to take 3-6 hours each and can be broken up over several days if needed
+
+==== Intermediate module A ==== 
+(All stuff we can do right now)
+
+*Internal and external threadcutting with insert tools including multi-start and worm gears
+*Blind turning on the indicator dials
+*Grooving Internal and External
+*Grinding tools/Profile turning
+*Decoding carbide insert type codes
+*Knurling (calculating diameters for an even knurl)
+*discontinuous turning
+*Altering the change-gears and speed limits (540)
+*very large workpeices, faceplates and speed limits
+*Using the dial indicator to maintain position on complex cuts
+*Calculating feeds&amp;speeds for other materials not on the standard table
+*Cutting standard module worm gears
+*Pressure-plate turning of plastics
+
+==== Intermediate module B ====
+(Some stuff we lack parts for yet)
+
+*Advanced materials - Titanium/Magnesium alloys/HSS
+*Advanced tooling that exists but we don't have, Cubic Boron Nitride, Diamond
+*Tailstock offset turning
+*Offset work mounting
+*Workholding using all chuck types and recovering concentricity
+*Mounting the large toolpost and setting it up
+*non-round work
+*using fixed and travelling steadies
+*turning between centres
+*Cleaning and oiling the lathe including oiling points
+*Changing oil for the lathe
+
+=== Advanced ===
+We welcome suggestions for what should be covered in an advanced course if we're able to run one
+
+
+=== Maintenance ===
+Doesn't cover actually using the lathe at all, covers all the maintenance jobs that lathe might need apart from stuff that requires specialist tooling we don't have or factory assistance
+
+{| class=&quot;wikitable&quot; border=&quot;1&quot;
+|-
+! Topic
+! Detailed contents
+|-
+| &quot;Maintenance in progress&quot; sign
+| Putting the sign on the lathe if you need to leave mid-maintenance
+|-
+| Cleaning
+| General clean-down, all the surfaces that must be done including hidden ones and inside the change-gear case. Use of solvent to clean and possibly at some point if we get some then use of touch-up paint.
+|-
+| Checking tightness
+| Checking the tightness of the various exposed bolts and fasteners including the changegear mountings
+|-
+| Surface oiling
+| Wiping down all surfaces with a thin skim of ISO-68 oil after cleaning, oiling the leadscrews
+|-
+| Checking oil tanks and draining/refilling
+| Location of the sight-glasses, fill point and drain points for all 3 oil tanks, which grade of oil goes in which and how much. Main tank takes 1L of ISO68, screwcutting gearbox takes 0.5L of ISO220, Apron takes 0.3L of ISO68. Disposal of used oil ( How do we handle this? ) 
+|-
+| Oiling points
+| Applying oil using the small red can to all the oiling points listed in the manual, including the ones under the changegear case
+|-
+| Oiling the changegears
+| Opening the case, oiling them, do not bypass safety to run the gears while oiling
+|-
+| Checking and adjusting play in mainslide
+| Measuring the play with the dial-indicator at the 3 relevant positions, how to unlock and adjust the grip clamps, how little they need to be rotated, rechecking with dial gauge, what proper adjustment feels like
+|-
+| Checking and adjusting play in cross-slide
+| Proper points for checking the play, how to release and adjust the wear strips.
+|-
+| Checking and adjusting Backlash in cross-slide
+| How to measure the backlash, and how to release and adjust
+|-
+| Checking and adjusting play in topslide
+| Measuring the play, which grubs screws adjust the wear strips
+|-
+| Checking play in spindle
+| Check only, adjustment is a back-to-factory job!
+|-
+| Cleaning and re-lubing the chucks
+| How to disassemble and clean the 3 and 4 jaw chucks and which parts must and must not be lubricated
+|-
+| Keyless drill chuck
+| Disassemble and clean the keyless Chuck, which parts to oil and which parts must be kept dry
+|-
+| Flood cooling system
+| Once we have it..... How to check the fluid, clean and change if needed
+|-
+| Update Wiki
+| Make entry indicating you've performed maintenance, update status if there's a change
+|}
+
+== Project Sessions ==
+=== Spinning Top ===
+Making a small metal spinning top, counts as induction, takes 2-4 hours depending on skill and prior training, £5 for materials
+More detail coming soon
+
+{| class=&quot;wikitable&quot; border=&quot;1&quot;
+|-
+! Project
+! Picture
+! Training Levels Included
+! Duration
+! Cost
+|-
+| Metal Spinning Top
+| 
+| Induction
+| 2-4 hours
+| £5
+|}
