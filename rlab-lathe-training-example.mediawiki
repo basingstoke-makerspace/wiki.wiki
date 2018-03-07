@@ -2,6 +2,8 @@
 
 
 '''Training course contents - WORK IN PROGRESS'''
+Please note the "WORK IN PROGRESS" that this (as of 7th March 2018) is a copy of the rLab lathe induction and training information and may not be applicable or relevant to the metalwork and woodwork lathes at Basingstoke Makerspace.  
+
 Training plans are being written up/modified at the moment, we've mostly settled on the course contents now and training is still available but contents of courses may change slightly in future. Only induction training is compulsory for using the Lathe. Other training levels are not required even if you want to perform tasks that are covered in them, the only requirement for performing any operation as that you're confident you can do it safely! If you're in any doubt at all contact one of the training providers for help. Beginner training is covered as one module, but you can pick'n'mix from intermediate training if you don't want to do the entire course, just contact a training provider and ask.
 
 
