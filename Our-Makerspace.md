@@ -26,7 +26,5 @@ We currently occupy the rear half of Maritime House, 65, New Rd, Basingstoke RG2
 
 Current members include: 
 
-* [Steve Davidson](https://stevedee.net/) 
-
-Feel free to add your name above (some people may value their privacy)
+* [[Members]]
 
