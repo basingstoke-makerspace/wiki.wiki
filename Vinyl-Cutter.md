@@ -1,4 +1,6 @@
-## Foison C24 Viynl cutter with a 610mm/24Inch cutting width.
+### :bulb: Inductions are available
+
+## Foison C24 Vinyl cutter with a 610mm/24Inch cutting width.
 
 * **Asset Name**:Vinyl Cutter 
 * **Asset Number**:00012 
