@@ -1,4 +1,4 @@
-## :heavy_exclamation_mark: Requires an induction before use
+### :heavy_exclamation_mark: Requires an induction before use
 
 Before using the printers, please ensure you have been tutored in how to operate them. Instruction can be given by [[Ben]] or [[ Eric]] Please contact them directly to arrange training. The instructions here are designed for the reference of trained members to properly maintain the 3D printers.
 
