@@ -19,9 +19,23 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 
 ## Operation of X-Carve
 
-The X-carve comes with easy to use Easel Software, that sets up the machine, allows you to design your item and then sends the required Grbl commands to the arduino to drive the stepper motors. Grbl is free, open source, software for controlling the motion of machines in three orthogonal axes. It has been adapted for projects including laser cutters, hole drillers, graffiti painters and oddball drawing machines.
+The basic process for using the machine is as follows
+1. ### Open Easel to set up the  X-Carve machine 
+2. ### Make your Design
+3. ### Create and check G-code commands to operate the X-Carve
+4. ### Use Easel, G-code sender or bCNC to send your G-code file to the X-carve
+5. ###  Set up material, tools and start position 
+6. ###  Start machining, drawing or laser cut/etching
 
-For more complicated projects, more capable programs are needed for CAD (Computer Aided Design), CAM (Computer Aided Manufacture) and Grbl Sending.  I use Fusion 360 for CAD & CAM. This is a professional package, free to makers, that calculates tool paths and provides a simulation of the machining process. This is useful as it lets errors be detected without wasting material. The open source python program bCNC sends the Grbl to the X-carve, allows the machine to be controlled by touch screen, automates tool changing, allows cameras to be integrated into display and provides real display of tool position and progress.
+**Simple projects** 
+Easel is a web-based program by Inventables  (the makers of the X-Carve) that will Lead you through the entire six stage process.
+
+**More complicated projects**
+
+Easel is used only to set up the machine (stage 1).  
+More capable programs are needed for CAD (Computer Aided Design), CAM (Computer Aided Manufacture) and G-Code creation.  
+I use Fusion 360 for CAD & CAM (stage 2 & 3). This is a professional package, free to makers, that calculates tool paths and provides a simulation of the machining process. This is useful as it lets errors be detected without wasting material. 
+The open source python program bCNC (stage 4,5,6) sends the G-code to the X-carve, allows the machine to be controlled by touch screen, automates tool changing, allows cameras to be integrated into display and provides real display of tool position and progress.
 
 
 
