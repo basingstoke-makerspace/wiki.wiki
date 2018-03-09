@@ -32,9 +32,10 @@ Easel is a web-based program by Inventables  (the makers of the X-Carve) that wi
 **More complicated projects**
 
 Easel is used only to set up the machine (stage 1).  
-More capable programs are needed for CAD (Computer Aided Design), CAM (Computer Aided Manufacture) and G-Code creation.  
-I use Fusion 360 for CAD & CAM (stage 2 & 3). This is a professional package, free to makers, that calculates tool paths and provides a simulation of the machining process. This is useful as it lets errors be detected without wasting material. 
-The open source python program bCNC (stage 4,5,6) sends the G-code to the X-carve, allows the machine to be controlled by touch screen, automates tool changing, allows cameras to be integrated into display and provides real display of tool position and progress.
+
+More capable programs are needed for CAD (Computer Aided Design), CAM (Computer Aided Manufacture) and G-Code creation(stage 2 & 3).  Fusion 360 is a professional package, free to makers, that allows you to design your item, calculate tool paths and provide a simulation of the machining process. This is useful as it lets errors be detected without wasting material. Other programs can also be used to generate the design
+
+The open source python program bCNC (stage 4,5,6)  can send the G-code to the X-carve, allow the machine to be controlled by touch screen, automate tool changing, allow cameras to be integrated into display and provide real display of tool position and progress.
 
 
 
