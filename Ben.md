@@ -5,6 +5,7 @@
 * Robotics
 * Mapping
 * Video
+* VR
 * 3D Printing
 
 ## Currently Maintains
