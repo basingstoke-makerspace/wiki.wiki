@@ -1,1 +1,1 @@
-### :heavy_exclamation_mark: Requires an induction before use
+### :heavy_exclamation_mark: Requires an [[induction | https://www.eventbrite.com/e/laser-cutter-inductions-tickets-43505741845?aff=w]] before use 
