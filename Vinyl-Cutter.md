@@ -1,4 +1,4 @@
-### :bulb: Inductions are available
+### :bulb: Inductions are available (ask [[Ben]])
 
 ## Foison C24 Vinyl cutter with a 610mm/24Inch cutting width.
 
