@@ -1,4 +1,4 @@
-### G-Code commands at the basic language that is used to control milling machines and laser cutters.
+### G-Code commands are the basic language that is used to control milling machines and laser cutters. The Gcode can be created by Easel or Fusio-360.
 
 There are commands to set up the X-Carve:
 
