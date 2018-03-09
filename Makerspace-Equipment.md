@@ -3,7 +3,7 @@
 * [[HPC LS3020 40W Laser Cutter]]
 * [[Lulzbot Taz 4 3D Printer]]
 * [[X-Carve CNC Carving Machine]]
-* [[Vinyl Cutter]]
+* [[Foison C24 Vinyl Cutter]]
 * Smartboard 
 
 
