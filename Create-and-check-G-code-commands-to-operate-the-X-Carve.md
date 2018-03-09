@@ -19,11 +19,11 @@ ctrl-x (reset Grbl)
 
 There are commands to tell the X-Carve how to move to make your item...
 
-	 G0 Rapid Move	
-	 G1 Linear Move
-	 G2, G3 Arc Move
-	 G4 Dwell
-	 G5 Cubic spline
+	G0 Rapid Move	
+	G1 Linear Move
+	G2, G3 Arc Move
+	G4 Dwell
+	G5 Cubic spline
 	G7 Lathe Diameter Mode
 	G8 Lathe Radius Mode
 	G10 L2 Set Coordinate System
@@ -42,9 +42,9 @@ For more information see...
 
 ### Checking Gcode
 
-Check file for g61 and g64
-Make sure probe> tools > prevents M3 commands
-Must not have Must have "G1 F1000" (to set initial speed to 1000 default speed is Zero)
+* Check file for g61 and g64
+* Make sure probe> tools > prevents M3 commands
+* Must not have Must have "G1 F1000" (to set initial speed to 1000 default speed is Zero)
 
 
 
