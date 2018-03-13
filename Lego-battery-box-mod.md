@@ -13,8 +13,8 @@ One day I found an interesting product. A pp3 9V battery with a Li-ion cell insi
 3. The battery will switch off when it runs out of power, so it protects itself from over discharge.
 
 The Lego AAA battery box consists of three main parts. The Lid with the power switch, the outer box, and the battery holder. So the plan is to replace the 6 x AAA holder with a pp3 holder.
-![AAA battery holder](../raw/master/images/LegoBat-Holder1.jpg =256x256)
-![AAA battery holder](../raw/master/images/LegoBat-Holder2.jpg =256x256)
+![AAA battery holder](../raw/master/images/LegoBat-Holder1.jpg) {:height="256px" width="256px"}
+![AAA battery holder](../raw/master/images/LegoBat-Holder2.jpg) {:height="256px" width="256px"}
 
 I bought the battery, and hacked it into the shell of the battery box with lumps of blu-tack and tape to hold it together. With the reduced weight and increased voltage, it worked well. Maybe too well, as the train now derails itself around corners at maximum speed if it is not pulling lots of carriages.
 
