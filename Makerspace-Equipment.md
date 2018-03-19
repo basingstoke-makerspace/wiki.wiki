@@ -1,4 +1,4 @@
-**Specific equipment**
+**Specific items**
 
 * [[HPC LS3020 40W Laser Cutter]]
 * [[Lulzbot Taz 4 3D Printer]]
@@ -10,11 +10,14 @@
 * [[Variable speed Scroll Saw]]
 * [[Sewing Machine]]
 * [[Sony TV]]
+
+**Equipment categories**
+
+* [[Electronic equipment]]
+* [[Computer equipment]]
 * [[General tools]]
 * [[Kitchen equipment]]
-* [[Computer equipment]]
-* [[Electronic equipment]]
-
+* [[Furniture]
 
 
 **Usage guides**
