@@ -18,6 +18,6 @@
 
 * [[Makerspace policies]]
 
-* [[Splash page]]
+* [[Splash]]
 
 * [[Contact details]]
