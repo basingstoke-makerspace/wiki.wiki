@@ -14,7 +14,7 @@
 * [[Kitchen equipment]]
 * [[Computer equipment]]
 * [[Electronic equipment]]
-* Smartboard 
+
 
 
 **Usage guides**
