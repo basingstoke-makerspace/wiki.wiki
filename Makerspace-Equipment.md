@@ -2,15 +2,23 @@
 
 * [[HPC LS3020 40W Laser Cutter]]
 * [[Lulzbot Taz 4 3D Printer]]
+* [[Metal working CNC mill]]
 * [[X-Carve CNC Carving Machine]]
 * [[Foison C24 Vinyl Cutter]]
+* [[Small Metalwork Lathe]]
+* [[Wood Lathe]]
+* [[Variable speed Scroll Saw]]
+* [[Sewing Machine]]
+* [[Sony TV]]
+* [General tools]]
+* [[Kitchen equipment]]
+* [[Computer equipment]]
+* [[Electronic equipment]]
 * Smartboard 
 
 
-**General equipment**
+**Usage guides**
 
-* [[Kitchen equipment]]
-* [[Computer equipment]]
 * [[Personal Protective Equipment Guide]]
 * [[Hand Tools Usage Guide]]
 * [[Powered Hand Tools Usage Guide]]
