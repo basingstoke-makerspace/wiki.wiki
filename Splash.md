@@ -1,3 +1,3 @@
-[[ ](../raw/master/images/bmslogowh.jpg "Home")](Home)
+[[logo](../raw/master/images/bmslogowh.jpg "Home")](Home)
 
 # **Basingstoke Makerspace**
