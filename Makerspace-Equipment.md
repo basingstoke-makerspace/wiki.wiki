@@ -1,3 +1,11 @@
+**Equipment categories**
+
+* [[Electronic equipment]]
+* [[Computer equipment]]
+* [[General tools]]
+* [[Kitchen equipment]]
+* [[Furniture]]
+
 **Specific items**
 
 * [[HPC LS3020 40W Laser Cutter]]
@@ -7,18 +15,10 @@
 * [[Foison C24 Vinyl Cutter]]
 * [[Small Metalwork Lathe]]
 * [[Wood Lathe]]
+* [[Heavy duty Grindstone]]
 * [[Variable speed Scroll Saw]]
 * [[Sewing Machine]]
-* [[Sony TV]]
-
-**Equipment categories**
-
-* [[Electronic equipment]]
-* [[Computer equipment]]
-* [[General tools]]
-* [[Kitchen equipment]]
-* [[Furniture]]
-
+* [[TV Display]]
 
 **Usage guides**
 
