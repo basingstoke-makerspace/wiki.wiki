@@ -17,7 +17,7 @@
 * [[Computer equipment]]
 * [[General tools]]
 * [[Kitchen equipment]]
-* [[Furniture]
+* [[Furniture]]
 
 
 **Usage guides**
