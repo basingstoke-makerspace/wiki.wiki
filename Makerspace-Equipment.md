@@ -10,7 +10,7 @@
 * [[Variable speed Scroll Saw]]
 * [[Sewing Machine]]
 * [[Sony TV]]
-* [General tools]]
+* [[General tools]]
 * [[Kitchen equipment]]
 * [[Computer equipment]]
 * [[Electronic equipment]]
