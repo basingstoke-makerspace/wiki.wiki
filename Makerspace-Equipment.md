@@ -25,7 +25,6 @@ Projector, Dremel, Soldering, Hand tools, Drill press, Band saw, Angle grinder, 
 **Tool register**
 
 |Item|Name| Description|Owner|Status|Pat-test|Usage colour|
-
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |<a href=#T2>T0001|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|Green|
 |<a href=#T2>T0002|Circular saw| Hand held Circular saw|Makerspace |Believed working|yes|Green|
