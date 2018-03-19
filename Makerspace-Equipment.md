@@ -31,7 +31,7 @@
 
 **Wishlist**
 
-Projector, Dremel, Soldering, Hand tools, Drill press, Band saw, Angle grinder, Lathe, Wood Lathe, Milling machine, Textiles, Industrial Sewing Machine, Embroiding Machine.
+Bench Saw, Projector, Dremel, Soldering, Hand tools, Drill press, Band saw, Angle grinder, Student Lathe,  Textiles, Industrial Sewing Machine, Embroiding Machine.
 
 **Tool register**
 
