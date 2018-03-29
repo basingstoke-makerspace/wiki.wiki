@@ -1,5 +1,3 @@
-## Welcome to the [[Basingstoke Makerspace|What is a Makerspace?]] wiki!  (aimed at people who are already members so quick access to info rather than ads to join)
-
 You can click on the makerspace logo in the navigation box at any time to return to this page
 
 * [[New to the Makerspace?]]
