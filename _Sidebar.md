@@ -1,10 +1,8 @@
 [![logo](../raw/master/images/bmslogowh.jpg "Home")](Home)
 
-* [[What to do in an emergency]]
+* [[Our Makerspace]]
 
 * [[New to the Makerspace?]]
-
-* [[Our Makerspace]]
 
 * [[Makerspace Equipment]] 
 
@@ -15,5 +13,7 @@
 * [[Safety Information]]
 
 * [[Makerspace policies]]
+
+* [[What to do in an emergency]]
 
 * [[Contact details]]
