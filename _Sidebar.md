@@ -4,15 +4,13 @@
 
 * [[New to the Makerspace?]]
 
-* [[Makerspace Community]]
-
 * [[Our Makerspace]]
+
+* [[Makerspace Equipment]] 
 
 * [[Events and Talks]]
 
 * [[Activities and Projects]] 
-
-* [[Makerspace Equipment]] 
 
 * [[Safety Information]]
 
