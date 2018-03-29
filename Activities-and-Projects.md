@@ -1,8 +1,8 @@
 * Makerspace Activities
 
+    *  [[Software Activities]]
     *  [[Electronics]]
     *  [[Arduino]] and [[Raspberry Pi]]
-    *  [[Software Activities]]
     *  [[Craft Activities]]
     *  [Cosplay](https://stevedee.net/2017/08/18/cosplay/)
     *  [[Photography]]
