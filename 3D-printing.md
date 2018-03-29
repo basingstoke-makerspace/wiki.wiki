@@ -2,7 +2,7 @@ Needed instruction can be given by Eric and Ben. Please contact them directly to
 
 ## Workflow for 3D printing
 
-* Acquire a 3D model. You can either obtain [3D models from the internet] or [Create your own 3D Models] 
+* Acquire a 3D model. You can either obtain [[3D models from the internet]] or [[Create your own 3D Models]] 
 * Read 3D model into a slicer program that will add support structures for overhangs, then slice the resulting model into layers. For each layer work the slicer will work out where the 3D printer head needs to move and provide instructions to the 3D printer about extrusion temperature and speed, heated bed temperature, layer thickness, etc.  
 * Create G-code in a slicer
 * Send G-code to printer via the  installation of "Octoprint" on the Raspberry Pi
