@@ -5,10 +5,10 @@ We currently occupy the rear half of Maritime House, 65, New Rd, Basingstoke RG2
 We would especially like to thank all that have [[Donated equipment]] to the Makerspace.
 
 * Makerspace Information
+   * [[Members]]
    * [[Makerspace Rules (draft)]]
    * [[New user orientation Package]]
    * [[Logo and stationery]] 
-   * [[Members]]
 * Makerspace Building 
    * [[Card Access]]
    * [[Car Parking]]
