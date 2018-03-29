@@ -2,25 +2,23 @@
 
 You can click on the makerspace logo in the navigation box at any time to return to this page
 
-* [[What to do in an emergency]]
-
-* [[New to the Makerspace?]]
-
 * [[Makerspace Community]]
 
 * [[Our Makerspace]]
-
-* [[Events and Talks]]
-
-* [[Activities and Projects]] 
 
 <a name="bookmark1" ></a>
 
 * [[Makerspace Equipment]] 
 
+* [[Events and Talks]]
+
+* [[Activities and Projects]] 
+
 * [[Safety Information]]
 
 * [[Makerspace policies]]
+
+* [[What to do in an emergency]]
 
 * [[Contact details]] 
 
