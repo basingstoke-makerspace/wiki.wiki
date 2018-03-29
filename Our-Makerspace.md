@@ -8,8 +8,8 @@ We would especially like to thank all that have [[Donated equipment]] to the Mak
 * [[New user orientation Package]]
 * [[Logo and stationery]]
 * Makerspace Building 
-   * Card Access
-   * Car Parking
+   * [[Card Access]]
+   * [[Car Parking]]
    * [[Privacy policy]]
    * [[Access for people with disabilities]]
    * [[Securing the building]]
