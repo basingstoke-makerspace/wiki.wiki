@@ -3,4 +3,4 @@
 * [Specifications](http://hpclaser.co.uk/index.php?main_page=product_info&products_id=92)
 * [[Laser engraver Fire Safety]]
 * [[Operating instructions]]
-* [Manual]{ https://github.com/basingstoke-makerspace/wiki/blob/master/images/3020.pdf]]
+* [Manual](https://github.com/basingstoke-makerspace/wiki/blob/master/images/3020.pdf)
