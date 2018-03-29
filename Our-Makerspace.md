@@ -7,9 +7,9 @@ We would especially like to thank all that have [[Donated equipment]] to the Mak
 * Makerspace Information
    * [[Members]]
    * [[Makerspace Rules (draft)]]
-   * [[New user orientation Package]]
    * [[Logo and stationery]] 
    * [[Makerspace equipment]]
+   * [[New user orientation Package]]
 * Makerspace Building 
    * [[Card Access]]
    * [[Car Parking]]
