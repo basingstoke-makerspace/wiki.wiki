@@ -13,7 +13,7 @@
 
 * Makerspace Group Projects
 
-    *  Electrical installation
+    *  Electrical installation (This is documented on [Kahootz](https://basingstokemakerspace.kahootz.com/connect.ti/workspace/view?objectId=10268752) please ask if you want access )
     *  Card access
     *  Makerspace Documentation (This wiki!)
     *  Outdoor clean-up
@@ -26,6 +26,7 @@
     *  [Cosplay Costume Creation  -  Steve Davidson (Dec 2017)](https://stevedee.net/2017/08/18/cosplay/)
     *  Illuminated Makerspace sign  - Jason Mayo (Jan 2018) 
     *  [[Lego battery box mod]]  - Chris Ward (Feb 2018)
+    *  [[Artificial Intelligence]]  - Kevin Roche (Apr 2018) 
 
 * Suggestions for new Projects
 
