@@ -19,6 +19,10 @@ I am also investigating the possibility of making a computer specifically for th
 * [Build a super fast deep learning machine for under $1,000](https://www.oreilly.com/learning/build-a-super-fast-deep-learning-machine-for-under-1000)
 * [Choosing Components for a Personal Deep Learning Machine](https://medium.com/mlreview/choosing-components-for-personal-deep-learning-machine-56bae813e34a)
 
+One thing I read in the [Build a super fast deep learning machine...](https://www.oreilly.com/learning/build-a-super-fast-deep-learning-machine-for-under-1000) article is the details on the GPU needed... 
+
+    "the most important attribute to look at for deep learning is the available RAM on the card. If TensorFlow can’t fit the model and the current batch of training data into the GPU’s RAM it will fail over to the CPU—making the GPU pointless"
+
 I will post more as I learn more about the subject.
     
 
