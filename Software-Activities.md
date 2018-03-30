@@ -100,8 +100,6 @@ The aim of this page is to provide links to software that is best (in terms of c
 
 <tr>
 
-<td></td>
-
 <td>
 
 *   [Photoshop-6](http://www.adobe.com/uk/products/photoshopfamily.html)
@@ -178,8 +176,6 @@ The aim of this page is to provide links to software that is best (in terms of c
 <tbody>
 
 <tr>
-
-<td></td>
 
 <td>
 
