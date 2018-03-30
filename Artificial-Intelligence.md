@@ -21,7 +21,7 @@ I am also investigating the possibility of making a computer specifically for th
 
 One thing I read in the [Build a super fast deep learning machine...](https://www.oreilly.com/learning/build-a-super-fast-deep-learning-machine-for-under-1000) article is the details on the GPU needed... 
 
-    "the most important attribute to look at for deep learning is the available RAM on the card. If TensorFlow can’t fit the model and the current batch of training data into the GPU’s RAM it will fail over to the CPU—making the GPU pointless"
+"the most important attribute to look at for deep learning is the available RAM on the card. If TensorFlow can’t fit the model and the current batch of training data into the GPU’s RAM it will fail over to the CPU—making the GPU pointless"
 
 This seems to be a good card to ensure a lot of GPU memory: [GIGABYTE GeForce GTX 1070 WINDFORCE 2X OC 8GB GDDR5](https://www.novatech.co.uk/products/gigabyte-geforce-gtx-1070-windforce-2x-oc-8gb-gddr5-graphics-card/gv-n1070wf2oc-8gd.html)
 
