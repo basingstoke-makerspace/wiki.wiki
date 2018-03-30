@@ -25,6 +25,8 @@ One thing I read in the [Build a super fast deep learning machine...](https://ww
 
 This seems to be a good card to ensure a lot of GPU memory: [GIGABYTE GeForce GTX 1070 WINDFORCE 2X OC 8GB GDDR5](https://www.novatech.co.uk/products/gigabyte-geforce-gtx-1070-windforce-2x-oc-8gb-gddr5-graphics-card/gv-n1070wf2oc-8gd.html)
 
+Of course it would be great to have [one of these](https://www.youtube.com/watch?v=1BZXJ6Hy_po) but at $69,000 its a bit beyond my budget.
+
 I will post more as I learn more about the subject.
     
 
