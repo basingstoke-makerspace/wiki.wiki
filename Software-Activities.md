@@ -1,5 +1,38 @@
 The aim of this page is to provide links to software that is best (in terms of cost and usability) i.e. software that members regularly use and would recommend to others.
 
+# 3D Printing
+
+<table>
+
+<tbody>
+
+<tr>
+
+
+
+<td>
+
+*   [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
+*   [Slic3r](http://slic3r.org/)
+*   [3D Slicer](https://www.slicer.org/)
+*   [Octoprint](https://octoprint.org/)
+
+</td>
+
+<td>
+
+* 3D printer Gcode generator 
+* 3D printer Gcode generator 
+* Slicer for 3D medical files
+* clout interface for 3D printer
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
 # CNC relevant
 
 <table>
@@ -290,40 +323,6 @@ The aim of this page is to provide links to software that is best (in terms of c
 * Natural language processing 
 * Physics generator 
 * Neural nets for time series data
-
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-# 3D Printing
-
-<table>
-
-<tbody>
-
-<tr>
-
-
-
-<td>
-
-*   [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
-*   [Slic3r](http://slic3r.org/)
-*   [3D Slicer](https://www.slicer.org/)
-*   [Octoprint](https://octoprint.org/)
-
-</td>
-
-<td>
-
-* 3D printer Gcode generator 
-* 3D printer Gcode generator 
-* Slicer for 3D medical files
-* clout interface for 3D printer
 
 </td>
 
