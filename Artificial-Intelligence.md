@@ -27,6 +27,7 @@ One type of AI called a Recurrent Neural Network is of particular interest. In o
 I am also investigating the possibility of making a computer specifically for this project:
 * [Build a super fast deep learning machine for under $1,000](https://www.oreilly.com/learning/build-a-super-fast-deep-learning-machine-for-under-1000)
 * [Choosing Components for a Personal Deep Learning Machine](https://medium.com/mlreview/choosing-components-for-personal-deep-learning-machine-56bae813e34a)
+* [Which GPU(s) to Get for Deep Learning](http://timdettmers.com/2017/04/09/which-gpu-for-deep-learning/)
 
 One thing I read in the [Build a super fast deep learning machine...](https://www.oreilly.com/learning/build-a-super-fast-deep-learning-machine-for-under-1000) article is the details on the GPU needed... 
 
