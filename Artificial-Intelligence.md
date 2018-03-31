@@ -2,18 +2,21 @@ I am planning to do some practical research into Artificial Intelligence (AI) an
 
 A few years ago now I took the [Stanford University Machine Learning course](https://www.coursera.org/learn/machine-learning) which was one of the first to be offered on Coursera. In the course assignments I was able to program some simple AI examples to such as handwritten number recognition which whetted my appetite to do more. I was also able to make use of what I learned in a mapping application and in support of a project to recognise possible fraudulent transactions at the company I worked for at the time.
 
-I am particularly interested in investigating two aspects of machine learning.
-* Ability to recognise the content on images.
-* Ability to write sentences based on a corpus of writing.
-These both seem to be possible using a type of AI called a Recurrent Neural Network.
+I am particularly interested in investigating some aspects of machine learning.
+* Recognise the content of images.
+* Manipulate images such as could be done in Photoshop. 
+* Write sentences based on a corpus of writing.
+These all seem to be possible using AI. 
 
-In order to investigate this area of AI I have begun by reading published articles about the subject.
+One type of AI called a Recurrent Neural Network is of particular interest. In order to investigate this area of AI I have begun by reading published articles about the subject.
 * [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/) by [Andrej Karpathy](http://karpathy.github.io/)
 * Recurrent Neural Networks Tutorial
     * [Part 1 – Introduction to RNNs](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
     * [Part 2 – Implementing a RNN with Python, Numpy and Theano](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-2-implementing-a-language-model-rnn-with-python-numpy-and-theano/)
     * [Part 3 – Backpropagation Through Time and Vanishing Gradients](http://www.wildml.com/2015/10/recurrent-neural-networks-tutorial-part-3-backpropagation-through-time-and-vanishing-gradients/)
     * [Part 4 – Implementing a GRU/LSTM RNN with Python and Theano](http://www.wildml.com/2015/10/recurrent-neural-network-tutorial-part-4-implementing-a-grulstm-rnn-with-python-and-theano/)
+
+As for image manipulation the possibilities are shown [here by Kyle McDonald.](http://www.kylemcdonald.net/stylestudies/)
 
 I am also investigating the possibility of making a computer specifically for this project:
 * [Build a super fast deep learning machine for under $1,000](https://www.oreilly.com/learning/build-a-super-fast-deep-learning-machine-for-under-1000)
