@@ -1,3 +1,4 @@
+# The Background to the project
 I am planning to do some practical research into Artificial Intelligence (AI) and build and AI machine to test some ideas.
 
 A few years ago now I took the [Stanford University Machine Learning course](https://www.coursera.org/learn/machine-learning) which was one of the first to be offered on Coursera. In the course assignments I was able to program some simple AI examples to such as handwritten number recognition which whetted my appetite to do more. I was also able to make use of what I learned in a mapping application and in support of a project to recognise possible fraudulent transactions at the company I worked for at the time.
@@ -8,6 +9,7 @@ I am particularly interested in investigating some aspects of machine learning.
 * Write sentences based on a corpus of writing.
 These all seem to be possible using AI. 
 
+# Research areas
 One type of AI called a Recurrent Neural Network is of particular interest. In order to investigate this area of AI I have begun by reading published articles about the subject.
 * [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/) by [Andrej Karpathy](http://karpathy.github.io/)
 * Recurrent Neural Networks Tutorial
@@ -16,8 +18,12 @@ One type of AI called a Recurrent Neural Network is of particular interest. In o
     * [Part 3 – Backpropagation Through Time and Vanishing Gradients](http://www.wildml.com/2015/10/recurrent-neural-networks-tutorial-part-3-backpropagation-through-time-and-vanishing-gradients/)
     * [Part 4 – Implementing a GRU/LSTM RNN with Python and Theano](http://www.wildml.com/2015/10/recurrent-neural-network-tutorial-part-4-implementing-a-grulstm-rnn-with-python-and-theano/)
 
-As for image manipulation the possibilities are shown [here by Kyle McDonald.](http://www.kylemcdonald.net/stylestudies/)
+* Image manipulation:
+    * Some possibilities are shown [here by Kyle McDonald.](http://www.kylemcdonald.net/stylestudies/)
+    * This article on [generating a style transfer animation](https://gist.github.com/genekogan/d61c8010d470e1dbe15d)
+    * An implementation of [neural style in TensorFlow](https://github.com/anishathalye/neural-style)
 
+# AI Hardware
 I am also investigating the possibility of making a computer specifically for this project:
 * [Build a super fast deep learning machine for under $1,000](https://www.oreilly.com/learning/build-a-super-fast-deep-learning-machine-for-under-1000)
 * [Choosing Components for a Personal Deep Learning Machine](https://medium.com/mlreview/choosing-components-for-personal-deep-learning-machine-56bae813e34a)
