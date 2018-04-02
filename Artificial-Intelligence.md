@@ -37,7 +37,7 @@ This seems to be a good card to ensure a lot of GPU memory: [GIGABYTE GeForce GT
 
 Of course it would be great to have [one of these](https://www.youtube.com/watch?v=1BZXJ6Hy_po) but at $69,000 its a bit beyond my budget.
 
-#Courses
+# Courses
 There are a number of courses available for those that prefer that way of study:
 * [Stanford University Machine Learning course](https://www.coursera.org/learn/machine-learning)
 * [Deep Learning Fundamentals](https://cognitiveclass.ai/courses/introduction-deep-learning/)
