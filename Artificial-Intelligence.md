@@ -35,12 +35,15 @@ One thing I read in the [Build a super fast deep learning machine...](https://ww
 
 This seems to be a good card to ensure a lot of GPU memory: [GIGABYTE GeForce GTX 1070 WINDFORCE 2X OC 8GB GDDR5](https://www.novatech.co.uk/products/gigabyte-geforce-gtx-1070-windforce-2x-oc-8gb-gddr5-graphics-card/gv-n1070wf2oc-8gd.html)
 
+Of course it would be great to have [one of these](https://www.youtube.com/watch?v=1BZXJ6Hy_po) but at $69,000 its a bit beyond my budget.
+
 #Courses
 There are a number of courses available for those that prefer that way of study:
 * [Stanford University Machine Learning course](https://www.coursera.org/learn/machine-learning)
+* [Deep Learning Fundamentals](https://cognitiveclass.ai/courses/introduction-deep-learning/)
+* [Machine Learning with Python](https://cognitiveclass.ai/courses/machine-learning-with-python/)
 * [Deep Learning with TensorFlow](https://cognitiveclass.ai/courses/deep-learning-tensorflow/) comes with a free IBM Cloud account for trying out your own AI.
-
-Of course it would be great to have [one of these](https://www.youtube.com/watch?v=1BZXJ6Hy_po) but at $69,000 its a bit beyond my budget.
+* [Accelerating Deep Learning with GPU](https://cognitiveclass.ai/courses/accelerating-deep-learning-gpu/)
 
 I will post more as I learn more about the subject.
     
