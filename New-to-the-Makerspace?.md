@@ -2,7 +2,7 @@ This wiki is the first place to look if you need any information about [[Our Mak
 
 The Maker community, particularly [RLab](http://rlab.org.uk/) and [NADHack](https://www.facebook.com/newburyhackspace/) as well as [Men's sheds](http://basingstokeshed.org.uk/), and other supportive groups such as [DeskLodge](http://desklodge.com/), [Cafe Scientifique Basingstoke](http://www.cafesci-basingstoke.org.uk/), [Basingstoke Tech Scene](https://www.facebook.com/basingstokegeeks/), and the [Hampshire skeptics](http://www.hampshireskeptics.org/?page_id=325) have been generous in their support for Basingstoke Makerspace. 
 
-Support has come in many forms from [[Donated equipment]], to advice on everything from grant application and finances, even to the loan of a Daleks. Indeed many of the pages of this wiki show remarkable similarity to those of nearby makerspaces. We hope in the near future as we become established to play our part and repay some of our debt to the wider community.
+Support has come in many forms from [[Donated equipment]], to advice on everything from grant application and finances, even to the loan of a Dalek. Indeed many of the pages of this wiki show remarkable similarity to those of nearby makerspaces. We hope in the near future as we become established to play our part and repay some of our debt to the wider community.
 
 ## The wider community
 
