@@ -1,16 +1,16 @@
 You can click on the makerspace logo in the navigation box at any time to return to this page
 
-* [[New to the Makerspace?]]
-
 * [[Our Makerspace]]
+
+* [[New to the Makerspace?]]
 
 <a name="bookmark1" ></a>
 
 * [[Makerspace Equipment]] 
 
-* [[Events and Talks]]
-
 * [[Activities and Projects]] 
+
+* [[Events and Talks]]
 
 * [[Safety Information]]
 
