@@ -44,7 +44,7 @@
 
 * [Cosplay Costume Creation        - Steve Davidson (Dec 2017)](https://stevedee.net/2017/08/18/cosplay/)
 
-
+* [[Project suggestions...]]
 
 </td></tr></tbody></table> 
 
