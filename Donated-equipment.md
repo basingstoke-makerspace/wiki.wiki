@@ -1,11 +1,15 @@
-# We would like to thank the following **donors of equipment** (We are just generating this page if you have donated or loaned and are not on this list please contact Steve Davidson)
+We are just generating this page if you have donated or loaned and are not on this list please contact Steve Davidson
 
+We would like to thank the following **donors of equipment** 
+
+* Landlord - Lighting
+* Top of town - Internet Connection
 * Desk lodge  - Desks, chairs, wood
 * Axminster tools - Wood turning tools
 * R-Lab  - Laser Cutter plus much more
 * Wood and Douglas - Large amount of electronic equipment
 
-# We would like to thank the following who have **loaned** equipment:
+We would also like to thank the following who have **loaned** equipment:
 
 * Steve Davidson - X-Carve, Sony TV, projector, soldering iron
 * Eric Rowen - Wood Lathe, Desktop Metal lathe, Metal milling machine
