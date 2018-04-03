@@ -22,22 +22,6 @@
 
 * [[Turning]]
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
 
 </td><td>
 
@@ -51,7 +35,23 @@
 
 * [[Illuminated Makerspace sign]]  - Jason Mayo (Jan 2018)
 
-* [Self Balancing Robot            - Steve Davidson (Jan 2018) ](https://stevedee.net/2017/08/11/self-balancing-robot/)
+* [Self Balancing Robot            - Steve Davidson (Jan 2018) ](https://stevedee.net/2017/08/11/self-balancing-robot/)*  
+
+*  
+
+*  
+
+*  
+
+*  
+
+*  
+
+*  
+
+*  
+
+
 
 * [Cosplay Costume Creation        - Steve Davidson (Dec 2017)](https://stevedee.net/2017/08/18/cosplay/)
 
@@ -59,43 +59,29 @@
 
 * Wet Darkroom / Latex preparation area
 
-[Laser cut models](http://vectorcdr.com/en/laser-cut-models/page/7)
+* [Laser cut models](http://vectorcdr.com/en/laser-cut-models/page/7)
 
-[Plywood safe](http://cartonus.com/safe-of-plywood/)
+* [Plywood safe](http://cartonus.com/safe-of-plywood/)
 
-[Griffin](http://www.makecnc.com/the-griffin.php)
+* [Griffin](http://www.makecnc.com/the-griffin.php)
 
-[Laser cut display gears](http://www.instructables.com/id/Laser-Cut-Display-Gears/)
+* [Laser cut display gears](http://www.instructables.com/id/Laser-Cut-Display-Gears/)
 
-[Tree of Life](https://www.etsy.com/uk/listing/535236414/large-tree-of-life-wall-art-vector-model)
+* [Tree of Life](https://www.etsy.com/uk/listing/535236414/large-tree-of-life-wall-art-vector-model)
 
-[Wood and leather bag](https://www.inventables.com/projects/wood-and-leather-bag)
+* [Wood and leather bag](https://www.inventables.com/projects/wood-and-leather-bag)
 
-[Wooden lamp](https://www.inventables.com/projects/lamp)
+* [Wooden lamp](https://www.inventables.com/projects/lamp)
 
-[Simple step stool](https://www.inventables.com/projects/simple-step-stool#bill-of-materials)
+* [Simple step stool](https://www.inventables.com/projects/simple-step-stool#bill-of-materials)
 
-[I-phone amplifier](https://www.inventables.com/projects/make-a-passive-amplifier-for-your-iphone)
+* [I-phone amplifier](https://www.inventables.com/projects/make-a-passive-amplifier-for-your-iphone)
 
-[Laptop stand](https://www.inventables.com/projects/gorgeous-laptop-stand#instructions)
+* [Laptop stand](https://www.inventables.com/projects/gorgeous-laptop-stand#instructions)
 
-[Inlay sign](https://www.inventables.com/projects/be-curious)
+* [Inlay sign](https://www.inventables.com/projects/be-curious)
 
-[Easter card](http://digitalartbydani.blogspot.co.uk/2014/04/happy-easter-to-all.html)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* [Easter card](http://digitalartbydani.blogspot.co.uk/2014/04/happy-easter-to-all.html)
 
 </td></tr></tbody></table> 
 
