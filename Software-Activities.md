@@ -2,37 +2,21 @@ The aim of this page is to provide links to software that is best (in terms of c
 
 # 3D Printing
 
-<table>
-
-<tbody>
-
-<tr>
-
-
-
-<td>
+<table><tbody><tr><td>
 
 *   [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
 *   [Slic3r](http://slic3r.org/)
 *   [3D Slicer](https://www.slicer.org/)
 *   [Octoprint](https://octoprint.org/)
 
-</td>
-
-<td>
+</td><td>
 
 * 3D printer Gcode generator 
 * 3D printer Gcode generator 
 * Slicer for 3D medical files
 * clout interface for 3D printer
 
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
+</td></tr></tbody></table>
 
 # CNC relevant
 
