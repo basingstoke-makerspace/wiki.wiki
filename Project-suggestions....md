@@ -1,4 +1,4 @@
-**Suggestions for new Projects**
+**Here are a few suggestions for things that could be made in the makerspace**:
 
 * Wet Darkroom / Latex preparation area
 
@@ -7,8 +7,6 @@
 * [Plywood safe](http://cartonus.com/safe-of-plywood/)
 
 * [Griffin](http://www.makecnc.com/the-griffin.php)
-
-Here are a few suggestions for things that could be made on the makerspace:
 
 * [Laser cut display gears](http://www.instructables.com/id/Laser-Cut-Display-Gears/)
 
