@@ -28,6 +28,8 @@
 
 * [[Artificial Intelligence]]      - Kevin Roche (Apr 2018)
 
+* [[3D Card]]                       - Steve D & Steve H (Apr 2018)
+
 * [[Lego battery box mod]]         - Chris Ward (Feb 2018)
 
 * [[Illuminated Makerspace sign]]  - Jason Mayo (Jan 2018)
