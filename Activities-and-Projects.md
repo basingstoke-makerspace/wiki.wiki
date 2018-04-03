@@ -24,17 +24,23 @@
 
 </td><td>
 
-Member Projects
+**Member Projects**
 
-[Self Balancing Robot            - Steve Davidson (Jan 2018) ](https://stevedee.net/2017/08/11/self-balancing-robot/)
+* [[Artificial Intelligence]]      - Kevin Roche (Apr 2018)
 
-[Cosplay Costume Creation        - Steve Davidson (Dec 2017)](https://stevedee.net/2017/08/18/cosplay/)
+* [[Lego battery box mod]]         - Chris Ward (Feb 2018)
 
-[[Illuminated Makerspace sign]]  - Jason Mayo (Jan 2018) 
+* [[Illuminated Makerspace sign]]  - Jason Mayo (Jan 2018)
 
-[[Lego battery box mod]]         - Chris Ward (Feb 2018)
+* [Self Balancing Robot            - Steve Davidson (Jan 2018) ](https://stevedee.net/2017/08/11/self-balancing-robot/)
 
-[[Artificial Intelligence]]      - Kevin Roche (Apr 2018)
+* [Cosplay Costume Creation        - Steve Davidson (Dec 2017)](https://stevedee.net/2017/08/18/cosplay/)
+
+ 
+
+
+
+
 
 </td></tr></tbody></table> 
 
