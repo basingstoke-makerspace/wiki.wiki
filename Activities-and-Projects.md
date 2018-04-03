@@ -22,6 +22,23 @@
 
 * [[Turning]]
 
+*  
+
+*  
+
+*  
+
+*  
+
+*  
+
+*  
+
+*  
+
+
+
+
 
 </td><td>
 
@@ -36,21 +53,6 @@
 * [[Illuminated Makerspace sign]]  - Jason Mayo (Jan 2018)
 
 * [Self Balancing Robot            - Steve Davidson (Jan 2018) ](https://stevedee.net/2017/08/11/self-balancing-robot/)*  
-
-*  
-
-*  
-
-*  
-
-*  
-
-*  
-
-*  
-
-*  
-
 
 
 * [Cosplay Costume Creation        - Steve Davidson (Dec 2017)](https://stevedee.net/2017/08/18/cosplay/)
