@@ -4,7 +4,7 @@
 
 * [[Software Activities]]
 
-* [[Laser cutting]]
+* [[Laser cutter]]
 
 * [[Electronics]]
 
