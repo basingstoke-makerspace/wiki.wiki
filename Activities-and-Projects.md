@@ -4,8 +4,8 @@
 
 <table><tbody><tr><td>
 
-    *  [[Software Activities]]
-    *  [[Electronics]]
+[[Software Activities]]
+[[Electronics]]
     *  [[Arduino]] and [[Raspberry Pi]]
     *  [[Craft Activities]]
     *  [Cosplay](https://stevedee.net/2017/08/18/cosplay/)
