@@ -11,15 +11,6 @@
     *  [[Turning]]
     *  [[Laser cutting]]
 
-* Makerspace Group Projects
-
-    *  Electrical installation (This is documented on [Kahootz](https://basingstokemakerspace.kahootz.com/connect.ti/workspace/view?objectId=10268752) please ask if you want access )
-    *  Card access
-    *  Makerspace Documentation (This wiki!)
-    *  Outdoor clean-up
-    *  Defining locations for different activities
-    *  Broadband supplier and wired vs WiFi policy within the space
-
 * Member Projects
 
     *  [Self Balancing Robot  - Steve Davidson (Jan 2018) ](https://stevedee.net/2017/08/11/self-balancing-robot/)
@@ -33,5 +24,15 @@
     *  Photographic studio
     *  Wet Darkroom
     *  Latex preparation area
+
+ Makerspace Group Projects
+
+    *  Electrical installation (This is documented on [Kahootz](https://basingstokemakerspace.kahootz.com/connect.ti/workspace/view?objectId=10268752) please ask if you want access )
+    *  Card access
+    *  Makerspace Documentation (This wiki!)
+    *  Outdoor clean-up
+    *  Defining locations for different activities
+    *  Broadband supplier and wired vs WiFi policy within the space
+
 
 
