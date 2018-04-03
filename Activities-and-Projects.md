@@ -42,13 +42,22 @@
 
 
 
+
+
+
+
+
+
+
+
+
 </td></tr></tbody></table> 
 
-* Suggestions for new Projects
+**Suggestions for new Projects**
 
-Photographic studio
-Wet Darkroom
-Latex preparation area
+* Photographic studio
+* Wet Darkroom
+* Latex preparation area
 
 
 
