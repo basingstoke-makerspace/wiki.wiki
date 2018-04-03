@@ -1,8 +1,10 @@
-* Makerspace Activities                        Member Projects
-
 <table><tbody><tr><td>
 
+* Makerspace Activities
+
 [[Software Activities]]
+
+[[Laser cutting]]
 
 [[Electronics]]
 
@@ -20,9 +22,9 @@
 
 [[Turning]]
 
-[[Laser cutting]]
-
 </td><td>
+
+Member Projects
 
 [Self Balancing Robot            - Steve Davidson (Jan 2018) ](https://stevedee.net/2017/08/11/self-balancing-robot/)
 
