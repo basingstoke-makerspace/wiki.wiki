@@ -13,8 +13,8 @@ We would also like to thank the following who have **loaned** equipment:
 
 * **Steve Davidson** - X-Carve, Sony TV, projector, soldering iron, mitre saw, Linux computer 
 * **Eric Rowen** - Wood Lathe, Desktop Metal lathe, Metal milling machine, desktop grindstone
-* **Nigel** -  Bookshelves
-* **Kevin** - Photographic studio, UV light
+* **Nigel Barrie** -  Bookshelves
+* **Kevin Roche** - Photographic studio, UV light
 * **Chris Ward**  - Laser printer, Linux Box, Home made air conditioner
 * **Alex Salmon** - Tools and Toolbox, wood, Computer
 * **Mike Rodgers**  -  Benchtop Jig Saw
