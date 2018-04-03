@@ -1,26 +1,26 @@
 <table><tbody><tr><td>
 
-* Makerspace Activities
+**Makerspace Activities**
 
-[[Software Activities]]
+* [[Software Activities]]
 
-[[Laser cutting]]
+* [[Laser cutting]]
 
-[[Electronics]]
+* [[Electronics]]
 
-[[Arduino]] and [[Raspberry Pi]]
+* [[Arduino]] and [[Raspberry Pi]]
 
-[[Craft Activities]]
+* [[Craft Activities]]
 
-[Cosplay](https://stevedee.net/2017/08/18/cosplay/)
+* [Cosplay](https://stevedee.net/2017/08/18/cosplay/)
 
-[[Photography]]
+* [[Photography]]
 
-[[3D printing]]
+* [[3D printing]]
 
-[[Milling]] 
+* [[Milling]] 
 
-[[Turning]]
+* [[Turning]]
 
 </td><td>
 
