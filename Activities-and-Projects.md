@@ -22,6 +22,23 @@
 
 * [[Turning]]
 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
 </td><td>
 
 **Member Projects**
@@ -42,11 +59,11 @@
 
 * Wet Darkroom / Latex preparation area
 
-http://vectorcdr.com/en/laser-cut-models/page/7
+[Laser cut models](http://vectorcdr.com/en/laser-cut-models/page/7)
 
-http://cartonus.com/safe-of-plywood/
+[Plywood safe](http://cartonus.com/safe-of-plywood/)
 
-http://www.makecnc.com/the-griffin.php
+[Griffin](http://www.makecnc.com/the-griffin.php)
 
 [Laser cut display gears](http://www.instructables.com/id/Laser-Cut-Display-Gears/)
 
