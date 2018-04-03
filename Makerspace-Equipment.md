@@ -8,7 +8,7 @@
 
 **Specific items**
 
-* [[HPC LS3020 40W Laser Cutter]]
+* [[Laser Cutter]]
 * [[Lulzbot Taz 4 3D Printer]]
 * [[Metal working CNC mill]]
 * [[X-Carve CNC Carving Machine]]
