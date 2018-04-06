@@ -7,8 +7,7 @@ Join us and see our [[Activities and Projects]] and new [[Project Suggestions...
 We would especially like to thank all that have [[Donated equipment]] to the Makerspace.
 
 * Makerspace Information
-   * [Company house information](https://beta.companieshouse.gov.uk/company/10742431)
-   * [Article of Incorporation](https://github.com/basingstoke-makerspace/wiki/blob/master/images/application-pdf.pdf)
+   * [Company house information](https://beta.companieshouse.gov.uk//application-pdf.pdf)company/10742431)
    * [[Article of incorporation]]
    * [[Members]]
    * [[Makerspace Rules (draft)]]
