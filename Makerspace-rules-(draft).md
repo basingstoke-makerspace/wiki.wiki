@@ -27,8 +27,6 @@ You should strive to do things which make the environment better for others, if 
 
 ### Behaviour
 
-* Do not attempt to force your interpretation of these Rules onto another Member (Rule 1).
-* [[https://en.wikipedia.org/wiki/Rules Lawyering]] is inappropriate and against the community spirit of the Hackspace (Rule 1, Rule 3).
 * People cannot and should not be hacked emotionally, mentally or physically (Rule 4).  Anything that makes people feel worse about themselves or their environment around them must be avoided.  The following items are examples of unacceptable behaviours:
     * Manipulation
     * Bullying
