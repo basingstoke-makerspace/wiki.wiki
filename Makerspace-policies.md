@@ -18,7 +18,6 @@
     * [[Become a Member]]
     * [[Makerspace rules (draft)]]
     * [[Makerspace user agreement]]
-    * [[Basingstoke Makerspace Orientation Package]]
     * [[Privacy policy]]
     * [[Membership storage]]
     * [[Brochure for prospective members]]
