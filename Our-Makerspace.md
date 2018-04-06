@@ -8,13 +8,13 @@ We would especially like to thank all that have [[Donated equipment]] to the Mak
 
 * Makerspace Information
    * [[Aims and Objectives]]
-   * [Company house information](https://beta.companieshouse.gov.uk//application-pdf.pdf)
-   * [[Article of incorporation]]
    * [[Members]]
    * [[Makerspace Rules (draft)]]
    * [[Logo and stationery]] 
    * [[Makerspace equipment]]
    * [[New user orientation Package]]
+   * [[Article of incorporation]]
+   * [Company house information](https://beta.companieshouse.gov.uk//application-pdf.pdf)
 * Makerspace Building 
    * [[Card Access]]
    * [[Car Parking]]
