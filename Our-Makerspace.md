@@ -7,7 +7,7 @@ Join us and see our [[Activities and Projects]] and new [[Project Suggestions...
 We would especially like to thank all that have [[Donated equipment]] to the Makerspace.
 
 * Makerspace Information
-   * [[Objectives of the makers[ace]]
+   * [[Aims and Objectives]]
    * [Company house information](https://beta.companieshouse.gov.uk//application-pdf.pdf)
    * [[Article of incorporation]]
    * [[Members]]
