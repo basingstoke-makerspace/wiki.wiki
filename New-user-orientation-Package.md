@@ -14,11 +14,19 @@ https://mail.google.com/mail/u/0/?tab=wm#inbox/1625e3fc9ab99478
 
 ### Our history:
 
-Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by  Nigel, Eric, Kevin and Ben in April 2016.
+Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by  Nigel, Eric, Kevin and Ben in April 2016. 
+
+The initial idea was to create a makerspace, similar to R-Lab in Reading and NADHack in Newbury, that would;  
+promote and encouraging technical, scientific, creative and artistic skills through collaboration and education.
+provide and maintain shared community workspace and equipment in Basingstoke and the surrounding areas.
+
+Early meetings in pubs soon lead to regular meetings in a classroom at the Four Corner's School. The sense of community  grew rapidly at the Four Corners with regular talks on topics such as robotics, building yurts and the internet of things.     
  
+
+
 ### Governance:
 
-Three of our members are directors of a limited company  - Basingstoke Makerspace Ltd - that has been set up solely to provide us with sufficient legal identity to pay the rates, energy bills (which you can imagine are quite large), and buy things such as insurance
+Four of our members are directors of a limited company - Basingstoke Makerspace Ltd - that has been set up solely to provide us with sufficient legal identity to pay the rates, energy bills (which you can imagine are quite large), and buy things such as insurance.
 
 * Our current directors are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] [point to photo board]
 
@@ -35,8 +43,7 @@ Three of our members are directors of a limited company  - Basingstoke Makerspac
 * It is important that you clean up after yourself, ideally leaving your workspace in a better condition than you found it
 * If you do not clean up after yourself, other members will call you out on it – and you should do the same
 * Cleanliness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a hazard – a fire hazard and a slip hazard
-
-So play your part in keeping the place clean
+* So play your part in keeping the place clean
 
 Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills
 Our members are drawn from a wide range of backgrounds – engineers, designers, IT specialists, teachers – and as a group we are incredibly knowledgeable
