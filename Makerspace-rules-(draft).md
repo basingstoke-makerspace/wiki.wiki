@@ -5,8 +5,6 @@
 
 ## Rules
 
-Contravention of these rules will likely result in you being asked to leave the space.  In some cases, at the discretion of the Directors, this will be permanent.
-
  * <div id="Rule 1"> Rule 1 - Be safe </div>
  * <div id="Rule 2"> Rule 2 - Be nice to people </div> 
  * <div id="Rule 3"> Rule 3 - Enjoy yourself </div>
