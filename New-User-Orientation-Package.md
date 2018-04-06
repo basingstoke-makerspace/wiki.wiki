@@ -22,11 +22,9 @@ provide and maintain shared community workspace and equipment in Basingstoke and
 
 Early meetings in pubs soon lead to regular meetings in a classroom at the Four Corner's School. The sense of community  grew rapidly at the Four Corners with regular talks on topics such as robotics, building yurts and the internet of things.     
  
-
-
 ### Governance:
 
-Four of our members are directors of a limited company - Basingstoke Makerspace Ltd - that has been set up solely to provide us with sufficient legal identity to pay the rates, energy bills (which you can imagine are quite large), and buy things such as insurance.
+Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal identity to pay the rates, energy bills (which you can imagine are quite large), and buy things such as insurance.
 
 * Our current directors are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] [point to photo board]
 
