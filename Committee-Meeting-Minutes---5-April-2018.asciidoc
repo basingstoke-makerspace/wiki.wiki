@@ -18,12 +18,21 @@ Note: Currently this is an incomplete draft
 1. Members Tools Labeling
 1. Press release to tell people we exist
 1. Written Health and Safety Policy
-1.Formal Safety Training
+1. Formal Safety Training
 1. Appointment of New Directors, AGM + Elections
 1. Electricity Bill 
 1. AOB
 
 ## Minutes
+
+### Membership Update
+We now have X members. Ben will copy the membership list to Kahootz each month. __Action BN__
+It was felt that the lack of access because of not having the electronic door locks was stopping people from joining.
+__Action BN__
+
+### Finance Update
+__TBD__ 
+Accounts need to be prepared for the AGM. __Action KR__
 
 ### Outside Groups or Non Member Visitors
 Only 1 meeting for free as an introduction
@@ -31,15 +40,15 @@ Subsequent meetings as members either per person as temporary members or regular
 Need to keep a list of people who have attended and paid for the visit.
 To avoid any danger of people getting stuck behind the bar, Eric will permanently close the door to the back room.
 
-We need an induction for all members.
+We need an induction to include Heath and Safety and Makerspace Rules for all members.
 
-Alex asked if we should have an Associate Rate for people who don’t use the tools. Eg the board games group.
+Alex asked if we should have an Associate Rate for people who don’t use the tools. Eg the board games group. We discussed but did not agree a reduced rate. 
 
 What should the policy be on Guests? Do we allow guests or not?
-Members should be allowed to bring one guest.
+It was agreed that Members should be allowed to bring in one guest but they should not be able to use equipment unless they have been through the induction. 
 
 ### Insurance
-Eric will investigate the excess on the policy and how it works, Is it per item or per theft/accident. The Asset list is being made on the Kahootz database by Steve Davidson. We will decide how much to insure once the asset list is complete.
+Eric will investigate the excess on the policy and how it works, Is it per item or per theft/accident. The Asset list is being made on the Kahootz database by Steve Davidson. We will decide how much to insure once the asset list is complete. __Action ER__
 
 ### Tool Details
 The list of equipment and will include QR codes that point to the wiki instructions for each piece of equipment.
@@ -52,33 +61,36 @@ These will be kept near the machine.
 ### Members Tools Labelling
 Need to have labels that say if member’s tools can be used by anyone or not. Assumption should probably be not.
 Member’s tools must also be in the Kahootz a database so that we can return them when we move out of the building.
+__Action SD__
 
 ### Health and Safety Policy & Makerspace Rules
 We need to have an agreed written Health and Safety policy & Rules.
-Eric will read through what is currently on the wiki and check it is valid.
-We need to go through line by line one evening.
+Eric will read through what is currently on the wiki and check it is valid. __Action Eric__
+We need to go through line by line one evening. __Action Everyone__
 
 ### Makerspace Rules.
 All committee members should try to read the rules on the wiki and make comments.
-Also Code of Conduct, Diversity, Abuse Policy.
+Also Code of Conduct, Diversity, Abuse Policy. __Action Everyone__
 
 ### Safety Training
 We also need to edit the induction script which came from RLab.
 We should include this in our Policy Discussion.
-We should have a date for the meeting.
-Steve and Eric will organise the meeting, everyone else should read the policy on the wiki beforehand.
+__Date for the meeting ?__
+Steve and Eric will organise the meeting, everyone else should read the policy on the wiki beforehand. __Action SD ER__
 
-### AGM
-12 April Ask for nominatins
-17 April Nominations Close
-19 April Nominations Notice
-3 May AGM 7:30
-#### Agenda
-Accounts
+### Appointment of New Directors, AGM + Elections
+Fololowing the end of the company year we are due to have an AGM, we must give 2 weeks notice, we need to ask for director nominations and give time to respond. 26th April is end of the company year. Timetable was agreed as follows:
+* 12 April Notice to Members asking for nominations
+* 17 April Nominations Close
+* 19 April AGM and Nominations Notice to Members
+* 3 May AGM 7:30pm
+
+#### AGM Proposed Agenda
+Draft Accounts
 Election
 Communal Project
-Draft Accounts need to be prepared.
-26th April is end of company year.
+Draft Accounts need to be prepared. __Action KR__
+
 
 ### Electricity and Water Bills
 We should pay 50% of the standing charge.
@@ -89,8 +101,11 @@ Water charges are Based on Area.
 ### Exhibitions and Events
 NEC Maker Exhibition - May
 EMF camp - August
-Fire Extinguishers
+
+### Fire Extinguishers
 We need to replace or update the fire extinguishers.
+
+### Makerspace Shared project
 Should we have a Makerspace Shared project?
 Ask for ideas on a Tuesday evening.
 We should arrange a 5 min presentation.
