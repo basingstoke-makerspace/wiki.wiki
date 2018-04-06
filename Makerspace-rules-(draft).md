@@ -16,9 +16,14 @@
 ## Interpretation
 This section comprises some example rules/interpretations/extrapolations of the rules above.
 
+## Safety
+
+   * Safety is YOUR responsibility.  Junior members under your care are YOUR responsibility 
+   * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications (Rule 2,4).
+
 ### Be Nice to People
 
-Rule 4, Rule 5 and Rule 6 can be summarised as "Be Nice to People".  You should strive to do things which make the environment better for others, if you've done something (or failed to do something) in a community space which leaves others with a 'burden' (physical or mental) then you're not complying with the intent of the rules.
+You should strive to do things which make the environment better for others, if you've done something (or failed to do something) in a community space which leaves others with a 'burden' (physical or mental) then you're not complying with the intent of the rules.
 
 ### Behaviour
 
@@ -51,10 +56,7 @@ Rule 4, Rule 5 and Rule 6 can be summarised as "Be Nice to People".  You should 
    * Report broken/lost/missing tools and arrange their repair or replenishment (Rules 5,6,7).
    * Do all you can to avoid anything that may upset the neighbours of the makerspace (Rule 4).  
 
-## Safety
 
-   * Safety is YOUR responsibility.  Junior members under your care are YOUR responsibility (Rule 2,6).
-   * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications (Rule 2,4).
 
 ## Tools and Equipment
 
