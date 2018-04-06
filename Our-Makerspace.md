@@ -1,6 +1,6 @@
-The Basingstoke Makerspace project was started by [[Ben]], [[Eric]], [[Kevin]] and [[Nigel]] in late 2016. They are directors of the [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) that runs the makerspace. 
+Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by its directors [[Ben]], [[Eric]], [[Kevin]] and [[Nigel]] in April 2016. 
 
-We currently occupy the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW.  The front of the building is occupied by [Julian House charity for the homeless.](https://www.julianhouse.org.uk/).
+The makerspace occupies the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW.  The front of the building is occupied by [Julian House charity for the homeless.](https://www.julianhouse.org.uk/).
 
 Join us and see our [[Activities and Projects]] and new [[Project Suggestions...]] .
 
