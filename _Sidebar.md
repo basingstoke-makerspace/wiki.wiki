@@ -2,8 +2,6 @@
 
 * [[Our Makerspace]]
 
-* [[New to the Makerspace?]]
-
 * [[Makerspace Equipment]] 
 
 * [[Events and Talks]]
