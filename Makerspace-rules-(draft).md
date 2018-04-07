@@ -10,15 +10,15 @@
  * <div id="Rule 3"> Rule 3 - Enjoy yourself </div>
  * <div id="Rule 4"> Rule 4 - Contribute to the objectives of the Makerspace </div>
  * <div id="Rule 5"> Rule 5 - Do not place an unwelcome burden of any kind on any individual or organisation, </div>
- * <div id="Rule 6"> Rule 6 - Leave the Hackspace and its occupants in a better situation than you found them.
- * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members have the final decision on all issues.
+ * <div id="Rule 6"> Rule 6 - Leave the Hackspace and its occupants in a better situation than you found them. </div>
+ * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members have the final decision on all issues.</div>
 
 
 
 ### Safety
 
    * Safety is YOUR responsibility.  Junior members under your care are YOUR responsibility 
-   * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications (Rule 1).
+   * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications.
 
 ### Be Nice to People
 
