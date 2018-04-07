@@ -1,3 +1,5 @@
+<table><tbody><tr><td>
+
 **Equipment categories**
 
 * [[Electronic equipment]]
@@ -6,6 +8,19 @@
 * [[Kitchen equipment]]
 * [[Furniture]]
 
+**Usage guides**
+
+* [[Personal Protective Equipment Guide]]
+* [[Hand Tools Usage Guide]]
+* [[Powered Hand Tools Usage Guide]]
+* [[Woodworking Machines Usage Guide]]
+* [[Metalworking Machines Usage Guide]]
+
+
+
+
+
+</td><td>
 **Specific items**
 
 * [[Laser Cutter]]
@@ -20,13 +35,10 @@
 * [[Sewing Machine]]
 * [[TV Display]]
 
-**Usage guides**
 
-* [[Personal Protective Equipment Guide]]
-* [[Hand Tools Usage Guide]]
-* [[Powered Hand Tools Usage Guide]]
-* [[Woodworking Machines Usage Guide]]
-* [[Metalworking Machines Usage Guide]]
+</td></tr></tbody></table> 
+
+
 
 
 **Wishlist**
