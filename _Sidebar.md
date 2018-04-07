@@ -12,4 +12,6 @@
 
 * [[Makerspace policies]]
 
+* [[Committee Meetings]]
+
 * [[Contact details]]
