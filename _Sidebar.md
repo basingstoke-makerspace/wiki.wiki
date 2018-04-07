@@ -4,9 +4,9 @@
 
 * [[Makerspace Equipment]] 
 
-* [[Events and Talks]]
+* [[Activities and Projects]]
 
-* [[Activities and Projects]] 
+* [[Events and Talks]] 
 
 * [[Safety Information]]
 
