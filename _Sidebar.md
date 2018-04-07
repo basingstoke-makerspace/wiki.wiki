@@ -8,8 +8,6 @@
 
 * [[Events and Talks]] 
 
-* [[Safety Information]]
-
 * [[Makerspace policies]]
 
 * [[Committee Meetings]]
