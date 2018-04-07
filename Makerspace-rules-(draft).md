@@ -13,10 +13,9 @@
  * <div id="Rule 6"> Rule 6 - Leave the Hackspace and its occupants in a better situation than you found them.
  * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members have the final decision on all issues.
 
-## Interpretation
-This section comprises some example rules/interpretations/extrapolations of the rules above.
 
-## Safety
+
+### Safety
 
    * Safety is YOUR responsibility.  Junior members under your care are YOUR responsibility 
    * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications (Rule 1).
