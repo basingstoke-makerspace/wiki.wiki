@@ -12,6 +12,4 @@
 
 * [[Makerspace policies]]
 
-* [[What to do in an emergency]]
-
 * [[Contact details]]
