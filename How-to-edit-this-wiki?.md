@@ -13,11 +13,9 @@ Currently speak to Ben for a login. We are looking at ways to simplify this.
 
 The following table and included lists are written in html:
 
-<Center>
-
 <table><tbody><tr><td>
 
-Column 1
+<h4>Column 1</h4>
 <ul>
 <li>One
 <li>Two
@@ -25,7 +23,7 @@ Column 1
 
 </td><td>
 
-<center>Column 2 </Center>
+<H4>Column 2 </h4>
 <ol>
 <li>list item A
 <li>list item B 
@@ -33,7 +31,6 @@ Column 1
 </ol>
 </td></tr></tbody></table>
 
-</Center>
 
 * To find out more remember you can edit to see the source or go to https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
