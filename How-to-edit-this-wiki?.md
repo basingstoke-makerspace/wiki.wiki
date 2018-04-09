@@ -23,7 +23,7 @@ Column 1
 
 </td><td>
 
-Column 2
+<center>Column 2 </Center>
 <ol>
 <li>list item A
 <li>list item B 
