@@ -11,19 +11,24 @@ Currently speak to Ben for a login. We are looking at ways to simplify this.
 * Do not forget to click "Save page"  at bottom when you have finished.
 * The basic mark-up can include html: 
 
-This table and included list is written in html
+The following table and included lists are written in html:
 
 <table><tbody><tr><td>
+
+Column 1
 <ul>
 <li>One
 <li>Two
 </ul>
+
 </td><td>
-<ul>
-<li>list item 1
-<li>list item 2 
-<li>list item 3
-</ul>
+
+Column 2
+<ol>
+<li>list item A
+<li>list item B 
+<li>list item C
+</ol>
 </td></tr></tbody></table>
 
 * To find out more remember you can edit to see the source or go to https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
