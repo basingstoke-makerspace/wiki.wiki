@@ -1,4 +1,4 @@
-* **The Association** means Basingstoke Makerspace.
+### ### * **The Association** means Basingstoke Makerspace.
 * **Address** means a postal address or, for the purposes of electronic communication, a fax number, an e-mail or postal address or a telephone number for receiving text messages in each case registered with the association
 * **The Articles** means these articles of association
 * **Clear days** in relation to the period of a notice means a period excluding: the day when the notice is given or deemed to be given; and the day for which it is given or on which it is to take effect.
@@ -61,80 +61,95 @@ The subscribers to the memorandum are the first members of the association. Memb
 ### Classes of Membership
 
 The directors may establish classes of membership with different rights and obligations and shall record the rights and obligations in the register of members.
-The directors may not directly or indirectly alter the rights or obligations attached to a class of membership. The rights attached to a class of membership may only be varied if:
-three-quarters of the members of that class consent in writing to the variation; or
-•	a special resolution is passed at a separate general meeting of the members of that class agreeing to the variation.
+The directors may not directly or indirectly alter the rights or obligations attached to a class of membership. 
+
+The rights attached to a class of membership may only be varied if:
+* three-quarters of the members of that class consent in writing to the variation; or
+* a special resolution is passed at a separate general meeting of the members of that class agreeing to the variation.
+
 The provisions in the articles about general meetings shall apply to any meeting relating to the variation of the rights of any class of members.
 
+### Termination of Membership
 
-Termination of Membership
 Membership is terminated if:
+* the member dies or, if it is an organisation, ceases to exist;
+* the member resigns by written notice to the association unless, after the resignation, there would be fewer than three members; any sum due from the member to the association is not paid in full within two weeks of it falling due;
+* the member is removed from membership by a resolution of the directors that it is in the best interests of the association that his or her or its membership is terminated.
 
-the member dies or, if it is an organisation, ceases to exist;
-the member resigns by written notice to the association unless, after the resignation, there would be fewer than three members;
- 
-Articles of Association of Basingstoke Makerspace  ·
-any sum due from the member to the association is not paid in full within two weeks of it falling due;
-the llJember is removed from membership by a resolution of the directors that it is in the best interests of the associati()n that h is or her or its membership is terminated. A resolution to remove a member from
-membersh ip may only be passed if:
-•	the member has been given at least twenty-one days' notice i n writing of the meeting of the d irectors at which the resolution will be proposed and the reasons why it is to be proposed;
-•	the member or, at the option of the member, the member's representative (who need not be a member of the association) has been allowed to make representations to the meeting.
+A resolution to remove a member from membership may only be passed if:
+* the member has been given at least twenty-one days' notice in writing of the meeting of the directors at which the resolution will be proposed and the reasons why it is to be proposed;
+* the member or, at the option of the member, the member's representative (who need not be a member of the association) has been allowed to make representations to the meeting.
 
-General Meetings
+### General Meetings
+
 The Board may convene a General Meeting whenever they think fit.
+
 General Meetings shall also be convened on such requisition, or in default may be convened by such requisitionists, as provided by section 304 of the Companies Act 2006.
 
-Notice of General Meetings
-The minimull] periods of notice required to hold a general meeting of the association are:
-twenty-one clea r days for an annual general meeting or a general meeting called for the passing of a special resolution;
+### Notice of General Meetings
+
+The minimum periods of notice required to hold a general meeting of the association are:
+twenty-one clear days for an annual general meeting or a general meeting called for the passing of a special resolution;
 fourteen clear days for all other general meetings.
+
 A general meeting may be called by shorter notice if it is so agreed by a majority in number of members having a right to attend and vote at the meeting, being a majority who together hold not less than 90 percent of the total voting rights.
-The notice must specify the date time and place of the meeting and the general nature of the business to be transacted. If the meeting is to be an annual general meeting, the notice must say so. The notice must also contain a statement setting out the right of members to appoint a proxy under section 324 of the Companies Act 2006 and Proxy Notices.
-The notice must be given to al l the members and to the directors and auditors.
-The proceedings at a meeting shall not be inval idated because a person who was entitled to receive notice of the meeting did not receive it because of an accidental omission by the association.
 
-Proceedings at General Meetings
-Quorate meetings
+The notice must specify the date time and place of the meeting and the general nature of the business to be transacted. 
+
+If the meeting is to be an annual general meeting, the notice must say so. The notice must also contain a statement setting out the right of members to appoint a proxy under section 324 of the Companies Act 2006 and Proxy Notices.
+The notice must be given to all the members and to the directors and auditors.
+
+The proceedings at a meeting shall not be invalidated because a person who was entitled to receive notice of the meeting did not receive it because of an accidental omission by the association.
+
+### Proceedings at General Meetings
+
+**Quorate meetings**
+
 No business shall be transacted at any general meeting unless a quorum is present.
-A quorum is l O members, or half of the current membership, wh ichever is smaller. The members shall be present in person or by proxy and entitled to vote upon the business to be conducted at the meeting.
+
+A quorum is lO members, or half of the current membership, whichever is smaller. The members shall be present in person or by proxy and entitled to vote upon the business to be conducted at the meeting.
+
 The authorised representative of a member organisation shall be counted in the quorum.
-Non-q uorate meetings
 
+**Non-quorate meetings**
  
-If:
+If: a quorum is not present within half an hour from the time appointed for the meeting; or during a meeting a quorum ceases to be present; the meeting shall be adjourned to such time and place as the directors shall determine.
  
+The directors must reconvene the meeting and must give at least seven clear days' notice of the reconvened meeting stating the date, time and place of the meeting.
 
-a quorum is not present within half an hour from the time appointed for the meeting; or
-during a meeting a quorum ceases to be present; the meeting shall be adjourned to such time and place as the directors shall determine.
- 
-The d irectors must reconvene the meeting and must give at least seven clear days' notice of the reconvened meeting stating the date, time and place of the meeting.
 lf no quorum is present at the reconvened meeting with in fifteen minutes of the time specified for the start of the meeting the members present in person or by proxy at that time shall constitute the quorum for that meeting.
-Chair person
+
+### Chair person
+
 General meetings shall be chaired by the person who has been appointed to chair meetings of the directors.
 If there is no such person or he or she is not present within fifteen minutes of the time appointed for the meeting a director nominated  by the directors shall chair the meeting.
+
 If there is only one director present and willing to act, he or she shall chair the meeting.
+
 lf no director is present and willing to chair the meeting within fifteen minutes after the time appointed for holding it, the members present in person or by proxy and entitled to vote must choose one of their number to chair the meeting.
  
-
 ### Reconvened and adjourned meetings
 
 * The members present in person or by proxy at a meeting may resolve by ordinary resolution that the meeting shall be adjourned.
 * The person who is chairing the meeting must decide the date, time and place at which the meeting is to be reconvened unless those details are specified in the resolution.
 * No business shall be conducted at a reconvened meeting unless it could properly have been conducted at the meeting had the adjournment not taken place.
 * If a meeting is adjourned by a resolution of the members for more than seven days, at least seven clear days' notice shall be given of the reconvened meeting stating the date, time and place of the meeting.
-* Voting
-* Any vote at a meeting shall be decided by a show of hands unless before, or on the declaration of the result of, the show of hands a poll is demanded:
+
+### Voting
+
+* Any vote at a meeting shall be decided by a show of hands unless before, or on the declaration of the result of, the show of hands **a poll is demanded**:
 * by the person chairing the meeting; or
 * by at least two members present in person or by proxy and having the right to vote at the
 * meeting; or
 * by a member or members present in person or by proxy representing not less than one-tenth of the total voting rights of all the members having the right to vote at the meeting.
 * The declaration by the person who is chairing the meeting of the result of a vote shall be conclusive unless a poll is demanded.
-* The result of the vote must be recorded in the minutes of the association but the number or proportion of votes cast need not be recorded.
+
+The result of the vote must be recorded in the minutes of the association but the number or proportion of votes cast need not be recorded.
 * A demand for a poll may be withdrawn, before the poll is taken, but only with the consent of the person who is chairing the meeting.
 * lf the demand for a poll is withdrawn the demand shall not invalidate the result of a show of hands declared before the demand was made.
 * A poll must be taken as the person who is chairing the meeting directs, who may appoint scrutineers (who need not be members) and who may fix a time and place for declaring the results of the poll.
 * The result of the poll shall be deemed to be the resolution of the meeting at which the poll is demanded.
-* A poll demanded on the election of a person to chair a meeting or on a question of adjoumment must be taken immediately.
+* A poll demanded on the election of a person to chair a meeting or on a question of adjournment must be taken immediately.
 * A poll demanded on any other question must be taken either immediately or at such time and place as the person who is chairing the meeting directs.
 * The poll must be taken within thirty days after it has been demanded.
 * If the poll is not taken immediately at least seven clear days' notice shall be given specifying the time and place at which the poll is to be taken.
@@ -155,10 +170,13 @@ allowing the person appointed under it as a proxy discretion as to how to vote o
 
 ### Delivery of Proxy Notices
 
-1. A person who is entitled to attend, speak or vote (either on a show of hands or on a poll) at a general meeting remains so entitled in respect of that meeting or any adjournment of it, even though a valid proxy notice has been delivered to the association by or on behalf of that person.
-1. An appointment under a proxy notice may be revoked by delivering to the association a notice in writing given by or on behalfof the person by whom or on whose behalf the proxy notice was given.
-1. A notice revoking a proxy appointment only takes effect if it is delivered before the start of the meeting or adjourned meeting to which it relates
-1. If a proxy notice is not executed by the person appointing the proxy, it must be accompan ied by written evidence of the authority of the person who executed it to execute it on the appointor's behalf.
+A person who is entitled to attend, speak or vote (either on a show of hands or on a poll) at a general meeting remains so entitled in respect of that meeting or any adjournment of it, even though a valid proxy notice has been delivered to the association by or on behalf of that person.
+
+An appointment under a proxy notice may be revoked by delivering to the association a notice in writing given by or on behalf of the person by whom or on whose behalf the proxy notice was given.
+
+A notice revoking a proxy appointment only takes effect if it is delivered before the start of the meeting or adjourned meeting to which it relates
+
+If a proxy notice is not executed by the person appointing the proxy, it must be accompanied by written evidence of the authority of the person who executed it to execute it on the appointor's behalf.
 
 ### Written Resolutions
 
@@ -172,47 +190,54 @@ A resolution in writing agreed by a simple majority (or in the case of a special
 ### Votes of Members
 
 Any objection to the qualification of any voter must be raised at the meeting at which the vote is tendered and the decision of the person who is chairing the meeting shall be final.
+
 Any organisation that is a member of the association may nominate any person to act as its representative at any meeting of the association.
+
 The organisation must give written  notice to the association of the name of its representative. The representative shall not be entitled to represent the organisation at any meeting unless the notice has been received by the association. The representative may continue to represent the organisation until written notice to the contrary is received by the association.
-Any notice given to the association will be conclusive evidence that the representative  is entitled to represent the organ isation or that his or her authority has been revoked. The association shall not be required to consider whether the representative  has been properly appointed by the organisation.
+
+Any notice given to the association will be conclusive evidence that the representative is entitled to represent the organisation or that his or her authority has been revoked. The association shall not be required to consider whether the representative  has been properly appointed by the organisation.
 
 Directors
 
-A director must be a natural person aged 16 years or older. No one may be appointed a director if he or she would be disqualified fi"om acting under the provisions of Disqualification and Removal of Directors.
-The number of directors shall be not less than three, nor more than n ine.
+A director must be a natural person aged 16 years or older. No one may be appointed a director if he or she would be disqualified from acting under the provisions of Disqualification and Removal of Directors.
+
+The number of directors shall be not less than three, nor more than nine.
+
 The first directors shall be those persons notified to Companies House as the first directors of the association.
 A director may not appoint an alternate director or anyone to act on his or her behalf at meetings of the directors.
 
-Powers of Directors
-The directors shall manage the business of the association and may exercise all the powers of the association unless they are subject to any restrictions imposed by the Com pan ies Acts, the articles or any special resolution.
-No alteration of the articles or any special resol ution shall have retrospective effect to invalidate any prior act of the d irectors.
- 
-Articles of Association of Basingstoke Makerspace
+### Powers of Directors
+
+The directors shall manage the business of the association and may exercise all the powers of the association unless they are subject to any restrictions imposed by the Companies Acts, the articles or any special resolution.
+No alteration of the articles or any special resolution shall have retrospective effect to invalidate any prior act of the directors.
+
 Any meeting of directors at which a quorum is present at the time the relevant decision is made may exercise all the powers exercisable by the directors.
 
-Retirement of Directors
+### Retirement of Directors
+
 At the first annual general meeting all the directors must retire from office unless by the close of the meeting the members have failed to elect sufficient directors to hold a quorate meeting of the directors. At each subsequent annual general meeting one-third of the directors or, if their number is not three or a multiple of three, the number nearest to one­ third, must retire from office. If there is only one director he or she must retire.
+
 The directors to retire by rotation shall be those who have been longest in office since their last appointment. If any directors became or were appointed directors on the same day those to retire shall (unless they otherwise agree among themselves) be determined by lot.
+
 lf a director is required to retire at an annual general meeting by a provision of the articles the retirement shall take effect upon the conclusion of the meeting.
 
-Appointment of Directors
-The association may by ordinary resolution:
-appoint a person who is willing to act to be a director; and
-•	determine the rotation in which any additional directors are to retire.
-No person other than a director retiring by rotation may be appointed a director at any general meeting unless: he or she is recommended for re-election by the d irectors; or
-•	not less than fomteen nor more than thirty-five clear days before the date of the
-meeting, the association is given a notice that:
-is signed by a member entitled to vote at the meeting;
-states the member's intention to propose the appointment of a person as a
-director;
-contains the details that, if the person were to be appointed, the association would have to file at Companies House; and
-is signed by the person who is to be proposed to show his or her willingness to be appointed.
-All members who are entitled to receive notice of a general meeting must be given not less than seven nor more than twenty-eight clear days' notice of any resolution to be put to the meeting to appoint a director other than a director who is to retire by rotation.
+### Appointment of Directors
 
+The association may by ordinary resolution:
+
+* appoint a person who is willing to act to be a director; and
+* determine the rotation in which any additional directors are to retire.
+
+No person other than a director retiring by rotation may be appointed a director at any general meeting unless: he or she is recommended for re-election by the directors; or not less than fourteen nor more than thirty-five clear days before the date of the meeting, the association is given a notice that: 
+* is signed by a member entitled to vote at the meeting;
+* states the member's intention to propose the appointment of a person as a director;
+* contains the details that, if the person were to be appointed, the association would have to file at Companies House; and is signed by the person who is to be proposed to show his or her willingness to be appointed.
+
+* All members who are entitled to receive notice of a general meeting must be given not less than seven nor more than twenty-eight clear days' notice of any resolution to be put to the meeting to appoint a director other than a director who is to retire by rotation.
 * The directors may appoint a person who is willing to act to be a director.
 * A director appointed by a resolution of the other directors must retire at the next annual general meeting and must not be taken into account in determining the directors who are to retire by rotation.
-The appointment of a director, whether by the association in general meeting or by the other directors, must not cause the number of directors to exceed any number fixed as the maximum number of directors.
-All acts done by a director shall, even if it is afterwards discovered that there was a defect in their appointment or that they were disqualified from holding office or had vacated office, be as valid as if such person had been duly appointed and was qualified and had continued to be a director.
+* The appointment of a director, whether by the association in general meeting or by the other directors, must not cause the number of directors to exceed any number fixed as the maximum number of directors.
+* All acts done by a director shall, even if it is afterwards discovered that there was a defect in their appointment or that they were disqualified from holding office or had vacated office, be as valid as if such person had been duly appointed and was qualified and had continued to be a director.
 
 ### Disqualification and Removal of Directors
 
@@ -231,7 +256,8 @@ All directors' decisions must be made in one of these two ways, and a decision m
 A proposal will be passed only if a majority of the directors accept that proposal. A written resolution may be passed if:
 the text of the resolution is circulated to all directors in writing; and the requisite number of directors have given to all the other directors in writing their agreement to the text of the resolution.
 
-A Governance System must:
+**A Governance System must:**
+
 * permit any director to submit a proposal that is then available for viewing (on presentation of suitable credentials) by all directors and any member of the Association;
 * after a proposal has been created, send it promptly to each director's email address;
 maintain one or more rules as to the period ("the voting period") within which any proposal must be accepted or rejected, which may vary from proposal to proposal;
@@ -244,19 +270,24 @@ Any proposal that has been recorded as passed by a Governance System shall be tr
 
 ### Meetings
 
-Where on any particular occasion more than 2 directors, in the course of their office as directors, discuss the affairs of the Company by any means, whether in person or otherwise, a minute shall be made and recorded indicating:
+Where on any particular occasion more than two directors, in the course of their office as directors, discuss the affairs of the Company by any means, whether in person or otherwise, a minute shall be made and recorded indicating:
 when the discussion took place;
 the identities of the directors involved; and the substance of the discussion.
-Minutes of directors meetings:
+
+### Minutes of directors meetings:
+
 may be held in electronic form, including using a Governance System;
 must be held for ten years from the date of the discussion in accordance with section 248 of the Companies Act 2006.
 
 ### Delegation
 
 The directors may delegate any of their powers or functions to a con1mittee of two or more directors but the terms of any delegation must be recorded in the minute book.
-The directors may impose conditions when delegating, including but not limited to the conditions that: the relevant powers are to be exercised exclusively by the committee to whom they delegate;
+
+* The directors may impose conditions when delegating, including but not limited to the conditions that: the relevant powers are to be exercised exclusively by the committee to whom they delegate;
 no expenditure may be incurred on behalf of the association except in accordance with a budget previously agreed with the directors.
-The directors may revoke or alter a delegation.
+
+* The directors may revoke or alter a delegation.
+
 All acts and proceedings of any committees must be fully and promptly responded to the directors.
  
 ###Declaration of Directors' Interests
@@ -267,6 +298,7 @@ transaction or arrangement with the association or in any transaction or arrange
 ### Conflicts of Interests
 
 If a conflict of interests arises for a director because of a duty of loyalty owed to another organisation or person and the council is not authorised  by virtue of any other provision in the articles, the unconflicted  directors may authorise such a conflict of interests where the following conditions apply:
+
 * the conflicted director is absent from the part of the meeting at which there is discussion of any arrangement or transaction affecting that other organisation or person;
 * the conflicted director does not vote on any such matter and is not to be counted when considering whether a quorum of directors is present at the meeting; and
 * the unconflicted directors consider it is in the interests of the association to authorise the conflict of interests in the circumstances applying.
@@ -283,11 +315,11 @@ Subject to Void Directors' Decisions, all acts done by a meeting of directors, o
 
 ### Void Directors' Decisions
 
-Validity of Directors' decisions does not permit a director to keep any benefit that may be conferred upon hin1 or her by a resolution of the directors or of a committee of directors if, but for Validity of Director. ·Decisions, the resolution would have been void, or if the director has not complied with article Declaration of Directors' Interests.
+Validity of Directors' decisions does not permit a director to keep any benefit that may be conferred upon him or her by a resolution of the directors or of a committee of directors if, but for Validity of Director. ·Decisions, the resolution would have been void, or if the director has not complied with article Declaration of Directors' Interests.
 
 ### Minutes
 
-The directors must keep minutes of all: appointments of officers made by the directors; proceedings  at meetings of the association; meetings of the directors and committees of directors including: the names of the directors present at the meeting; the decisions made at the meetings; and where appropriate the reasons for the decisions.
+The directors must keep minutes of all: appointments of officers made by the directors; proceedings at meetings of the association; meetings of the directors and committees of directors including: the names of the directors present at the meeting; the decisions made at the meetings; and where appropriate the reasons for the decisions.
 
 ### Accounts
 The directors must prepare for each financial year accounts as required by the Companies Acts. The accounts must be prepared to show a true and fair view and follow accounting standards issued or adopted by the Accounting Standards Board or its successors and adhere to the recommendations of applicable Statements of Recommended Practice.
@@ -295,36 +327,50 @@ The directors must keep accounting records as required by the Companies Acts.
 
 ### Means of Communication to be Used
 
-* Subject to the articles, anything sent or supplied by or to the association under the articles may be sent or
-* supplied in any way in which the Companies Act 2006 provides for documents or information which are authorised or required by any provision of that Act to be sent or suppl.ied by or to the association.
-* Subject to the articles, any notice or document to be sent or supplied to a director in connection with the taking of decisions by directors may also be sent or supplied by the means by which that director has asked to be sent or supplied with such notices or documents for the ti n1e being.
-* Any notice to be given to or by any person pursuant to the articles: must be in writing; or
-* must be given in electronic form.
-* The association may give any notice to a member either: personally; or
-* by sending it by post in a prepaid envelope addressed to the member at his or her address; or by leaving it at the address of the member; or
-* by giving it in electronic form to the me1nber's address; or
-* by placing the notice on a website and providing the person with a notification in writing or in electronic form of the presence of the notice on the website. The notification must state that it concerns a notice of a company meeting and must specify the place date and time of the meeting.
+Subject to the articles, anything sent or supplied by or to the association under the articles may be sent or
+supplied in any way in which the Companies Act 2006 provides for documents or information which are authorised or required by any provision of that Act to be sent or supplied by or to the association.
+
+Subject to the articles, any notice or document to be sent or supplied to a director in connection with the taking of decisions by directors may also be sent or supplied by the means by which that director has asked to be sent or supplied with such notices or documents for the time being.
+
+Any notice to be given to or by any person pursuant to the articles must be in writing; or must be given in electronic form.
+
+The association may give any notice to a member either: 
+
+* personally; or 
+* by sending it by post in a prepaid envelope addressed to the member at his or her address; or 
+* by leaving it at the address of the member; or by giving it in electronic form to the member's address; or 
+* by placing the notice on a website and providing the person with a notification in writing or in electronic form of the presence of the notice on the website. 
+
+The notification must state that it concerns a notice of a company meeting and must specify the place date and time of the meeting.
+
 * A member who does not register an add with the association or who registers only a postal address that is not within the United Kingdom shall not be entitled to receive any notice from the association.
 * A member present in person at any meeting of the association shall be deemed to have received notice of the meeting and of the purposes for which it was called.
 * Proof that an envelope containing a notice was properly addressed, prepaid and posted shall be conclusive evidence that the notice was given.
 * Proof that an electronic form of notice was given sha11 be conclusive where the company can demonstrate that it was accepted by an electronic mail host for that address.
-* In accordance with section I 147 of the Companies Act 2006, notice shall be deemed to be given: 48 hours after the envelope containing it was posted; or in the case of an electronic form of communication, 48 hours after it was sent.
+
+In accordance with section I 147 of the Companies Act 2006, notice shall be deemed to be given: 48 hours after the envelope containing it was posted; or in the case of an electronic form of communication, 48 hours after it was sent.
 
 ### Directors Indemnity
 
- The association may indemnify any director against any liability incurred by hi m or her or it in that capacity, to the extent permitted by sections 232 to 234 of the Companies Act 2006.
+ The association may indemnify any director against any liability incurred by him or her or it in that capacity, to the extent permitted by sections 232 to 234 of the Companies Act 2006.
+
 In this article a "relevant director" means any director or former director of the association.
 
 ### Rules
 
-The directors may from time to time make such reasonable and proper rules or bye laws as they may deem necessary or expedient for the proper conduct and management of the association.
-The bye laws may regulate the following matters but are not restricted to them:
-the admission of members of the association (including the admission of organisations to membership) and the rights and privileges of such members, and the entrance fees, subscriptions and other fees or payments to be made by members;
-the conduct of members of the association in relation to one another and to the association's employees and volunteers;
-the setting aside of the whole or any part or parts of the association's premises at any particular time or tin1es or for any particular purpose or purposes;
-the procedure at general meetings and meetings of the directors in so far as such procedure is not regulated by the Companies Acts or by the articles;
-generally, all such matters as are commonly the subject matter of company rules. The association in general meeting has the power to alter, add to or repeal the rules or bye laws.
-The directors must adopt such n1eans as they think sufficient to bring the rules and bye laws to the notice of members of the association.
+The directors may from time to time make such reasonable and proper rules or bye laws as they may deem necessary or expedient for the proper conduct and management of the association. The bye laws may regulate the following matters but are not restricted to them:
+
+* the admission of members of the association (including the admission of organisations to membership) and 
+* the rights and privileges of such members, and the entrance fees, subscriptions and other fees or payments to be made by members;
+* the conduct of members of the association in relation to one another and to the association's employees and volunteers;
+* the setting aside of the whole or any part or parts of the association's premises at any particular time or times or for any particular purpose or purposes;
+* the procedure at general meetings and meetings of the directors in so far as such procedure is not regulated by the Companies Acts or by the articles;
+* generally, all such matters as are commonly the subject matter of company rules. 
+
+The association in general meeting has the power to alter, add to or repeal the rules or bye laws.
+
+The directors must adopt such means as they think sufficient to bring the rules and bye laws to the notice of members of the association.
+
 The rules or bye laws shall be binding on all members of the association. No rule or bye law shall be inconsistent with, or shall affect or repeal anything contained in, the articles.
  
 ### Disputes
@@ -334,11 +380,13 @@ If a dispute arises between members of the company about the validity or proprie
 ### Dissolution
 
 The members of the association may at any time before, and in expectation of, its dissolution resolve that any net assets of the association after all its debts and liabilities have been paid, or provision has been made for them, shall on or before the dissolution of the association be applied or transferred in any of the following ways:
-directly for the Objectives; or
-by transfer to any association for purposes similar to the Objectives; or
-to any association for use for particular purposes that fall within the Objectives.
+* directly for the Objectives; or
+* by transfer to any association for purposes similar to the Objectives; or
+* to any association for use for particular purposes that fall within the Objectives.
+
 Subject to any such resolution of the members of the association, the directors of the association may at any time before and in expectation of its dissolution resolve that any net assets of the association after all its debts and liabilities have been paid, or provision made for them, shall on or before dissolution of the association be applied or transferred:
-directly for the Objec1ives; or
-by transfer to any association for purposes similar to the Objeclives; or
-to any association for use for particular purposes that fall within the Objectives.
-In no circumstances shall the net assets of the association be paid to or distributed an1ong the members of the association (except to a member that is itself a association) and if no resolution in accordance with Dissolution is passed by the members or the directors the net assets of the association shall be applied for charitable purposes as directed by the Court or the C
+* directly for the Objectives; or
+* by transfer to any association for purposes similar to the Objectives; or
+* to any association for use for particular purposes that fall within the Objectives.
+
+In no circumstances shall the net assets of the association be paid to or distributed among the members of the association (except to a member that is itself a association) and if no resolution in accordance with Dissolution is passed by the members or the directors the net assets of the association shall be applied for charitable purposes as directed by the Court 
