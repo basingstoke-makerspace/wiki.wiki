@@ -12,7 +12,7 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Makerspace policies]]
 
-* [[Committee Meetings]]
+* [[Management Documents]]
 
 * [[Contact details]] 
 
