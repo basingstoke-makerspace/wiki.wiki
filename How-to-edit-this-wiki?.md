@@ -19,6 +19,7 @@ The following table and included lists are written in html:
 <ul>
 <li>One
 <li>Two
+<li>Three
 </ul>
 
 </td><td>
