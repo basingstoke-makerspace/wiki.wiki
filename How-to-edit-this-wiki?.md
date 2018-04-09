@@ -9,32 +9,21 @@ Currently speak to Ben for a login. We are looking at ways to simplify this.
 * Be sure to set edit mode to Markdown 
 * Click edit to top right of  any page or section and start making changes.
 * Do not forget to click "Save page"  at bottom when you have finished.
- 
-
-<table><tbody><tr><td>
 * The basic mark-up can include html: 
-<ul>
-<li>list item 1
-<li>list item 2 
-<li>list item 3
-</ul>
-</td><td>
-
-<pre>
 
 This table and included list is written in html
 
-<pre>
 <table><tbody><tr><td>
 <ul>
 <li>One
 <li>Two
 </ul>
 </td><td>
-second column...
-</td></tr></tbody></table>
-</pre>
-
+<ul>
+<li>list item 1
+<li>list item 2 
+<li>list item 3
+</ul>
 </td></tr></tbody></table>
 
 * To find out more remember you can edit to see the source or go to https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
