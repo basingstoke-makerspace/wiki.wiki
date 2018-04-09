@@ -14,22 +14,25 @@ Currently speak to Ben for a login. We are looking at ways to simplify this.
 <table><tbody><tr><td>
 * The basic mark-up can include html: 
 <ul>
-<li>`# headings`
-<li>`* list items` 
-<li> `[[page links]]`
+<li>list item 1
+<li>list item 2 
+<li>list item 3
 </ul>
 </td><td>
 
-`This table and included list is written in html`
-`<table><tbody><tr><td>`
-`The basic mark-up can include html:<ul>`
-`<li># headings`
-`<li>* list items`
-`<li> [[page links]]`
-`</ul>`
-`</td><td>`
-`second column...`
-`</td></tr></tbody></table>`
+<pre>
+This table and included list is written in html
+<table><tbody><tr><td>
+The basic mark-up can include html:<ul>
+<li>list item 1
+<li>list item 2 
+<li>list item 3
+</ul>
+</td><td>
+second column...
+</td></tr></tbody></table>
+</pre>
+
 </td></tr></tbody></table>
 
 * To find out more remember you can edit to see the source or go to https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
