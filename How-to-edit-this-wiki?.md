@@ -4,13 +4,20 @@ Any Makerspace member is welcome to edit the wiki to update information or use i
 ## Get a login
 Currently speak to Ben for a login. We are looking at ways to simplify this.
 
-## Start Editing
+## Create a new page.
+
+There are several ways to start a new page: 
+*  Link to it from another page and start editing
+*  Search for it
+*  Type it into the URL
+
+## Edit new or existing page 
 
 * Be sure to set "edit mode" to "Markdown" 
 * Click "edit" to top right of  any page or section and start making changes.
 * Do not forget to click "Save Page"  at bottom when you have finished.
-* The mark-up can include (very basic) html: 
 
+### You can use (very basic) html: 
 The following table and included lists are written in html:
 
 <table><tbody><tr><td>
@@ -32,16 +39,6 @@ The following table and included lists are written in html:
 </ol>
 </td></tr></tbody></table>
 
-
-* To find out more remember you can edit to see the source or go to https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
-
-## Create a new page.
-
-There are several ways to start a new page: 
-*  Link to it from another page and start editing
-*  Search for it
-*  Type it into the URL
-
 ## Tips
 
 * Save early and often. Don't worry about incomplete pages or changes. A skeleton of info can always be filled out later.
@@ -52,5 +49,5 @@ There are several ways to start a new page:
 ## Further Info
 
 * See https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet for more help
-
-* Ask on  [[Google group|https://groups.google.com/forum/#!forum/bsk-makerspace]],  for more help or feature requests
+* To find out more remember you can edit to see the source or go to https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+* Ask on  [[Google group|https://groups.google.com/forum/#!forum/bsk-makerspace]], for more help or feature requests
