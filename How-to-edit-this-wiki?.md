@@ -9,7 +9,7 @@ Currently speak to Ben for a login. We are looking at ways to simplify this.
 * Be sure to set "edit mode" to "Markdown" 
 * Click "edit" to top right of  any page or section and start making changes.
 * Do not forget to click "Save Page"  at bottom when you have finished.
-* The basic mark-up can include html: 
+* The mark-up can include (very basic) html: 
 
 The following table and included lists are written in html:
 
