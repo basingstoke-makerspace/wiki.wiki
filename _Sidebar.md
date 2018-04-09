@@ -10,6 +10,6 @@
 
 * [[Makerspace policies]]
 
-* [[Committee Meetings]]
+* [[Management Documents]]
 
 * [[Contact details]]
