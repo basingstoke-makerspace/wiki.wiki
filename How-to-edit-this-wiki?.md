@@ -28,8 +28,9 @@ Currently speak to Ben for a login. We are looking at ways to simplify this.
 `<li> [[page links]]`
 `</ul>`
 `</td><td>`
-     `second column...`
+`second column...`
 `</td></tr></tbody></table>`
+</td></tr></tbody></table>
 
 * To find out more remember you can edit to see the source or go to https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
