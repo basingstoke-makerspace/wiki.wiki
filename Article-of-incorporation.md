@@ -1,4 +1,4 @@
-### ### * **The Association** means Basingstoke Makerspace.
+* **The Association** means Basingstoke Makerspace.
 * **Address** means a postal address or, for the purposes of electronic communication, a fax number, an e-mail or postal address or a telephone number for receiving text messages in each case registered with the association
 * **The Articles** means these articles of association
 * **Clear days** in relation to the period of a notice means a period excluding: the day when the notice is given or deemed to be given; and the day for which it is given or on which it is to take effect.
