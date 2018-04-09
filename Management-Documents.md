@@ -1,6 +1,9 @@
-Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by its directors [[Ben]], [[Eric]], [[Kevin]] and [[Nigel]] in April 2016.
-   * [[Article of incorporation]]
-   * [Company house information](https://beta.companieshouse.gov.uk//application-pdf.pdf)
+Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) 
+
+Directors from in April 2016 are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] 
+* [[Article of incorporation]]
+* [Company house information](https://beta.companieshouse.gov.uk//application-pdf.pdf)
+* The directors must keep a register of names and addresses of the members. This is stored on Kahootz.
 
 ### Objectives
 
