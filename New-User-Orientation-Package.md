@@ -14,6 +14,8 @@ From the start the idea was to create a makerspace, similar to R-Lab in Reading 
 
 Early meetings in pubs soon lead to regular meetings in a classroom at the Four Corner's School. The sense of community  grew rapidly at the Four Corners with regular talks on topics such as robotics, building yurts and the internet of things.
 
+The makerspace occupies the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW.  The front of the building is occupied by [Julian House charity for the homeless.](https://www.julianhouse.org.uk/).
+
 ### The makerspace wiki
 
 The wiki is the first place to look if you need any information about [[Our Makerspace]] or the wider [[Makerspace Community]] . The [[Home]] page can be reached by clicking on the Makerspace icon to the right of any page. Look at our [[Activities and Projects]] and new [[Project Suggestions...]] to see the sort of things we can do. You can help by adding to these pages (see [[How to edit this wiki?]] ). Social media links other than this wiki can be found on the [[Contact details]] page.
@@ -50,6 +52,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
  * <div id="Rule 5"> Rule 5 - Do not place an unwelcome burden of any kind on any individual or organisation, </div>
  * <div id="Rule 6"> Rule 6 - Leave the Hackspace and its occupants in a better situation than you found them. </div>
  * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members have the final decision on all issues.</div>
+
 ### Safety
 
    * Safety is YOUR responsibility.  Junior members under your care are YOUR responsibility 
@@ -70,7 +73,10 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 * Cleanliness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a hazard – a fire hazard and a slip hazard
 * So play your part in keeping the place clean
 
-Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills
+### Be Nice to People
+
+You should strive to do things which make the environment better for others.Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills
+
 Our members are drawn from a wide range of backgrounds – engineers, designers, IT specialists, teachers – and as a group we are incredibly knowledgeable
 
 As a member you will learn a lot, please play your part in sharing what you learn with other members - the community is ‘buzziest’ when people are giving workshops / sharing tools.
@@ -78,31 +84,14 @@ As a member you will learn a lot, please play your part in sharing what you lear
 A lot of the communication between the group happens on our Google Groups mailing list [provide link if necessary].
 It is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
 
-### Be Nice to People
+### Basingstoke Makerspace
 
-You should strive to do things which make the environment better for others.
-
-
-
-## The workspace
-
-Everything you do in the space should be done in a manner to allow everyone else to continue using the space, for example:
-   * If using consumable items ensure that replenishment is occurring.
-   * If you break something fix it or engage someone else to help you fix it.
-   * Clear space as soon as you have finished using it.
-   * Remove your projects when leaving the space .
-   * Return tools to the correct location as soon as you have finished using them.
-   * Report broken/lost/missing tools and arrange their repair or replenishment.
-   * Do all you can to avoid anything that may upset the neighbours of the makerspace.
-   * Leave the space cleaner and better organised than you found it.  
-
-## Tools and Equipment
+ ## Tools and Equipment
 
    * Do not borrow tools/equipment or otherwise remove them from the premises.
    * Do not abuse tools/equipment for purposes which they were not designed for.  Hack your projects, not the tools.
    * Return all tools/equipment to the correct location, noting if anything is lost, broken or missing.
    * If you do not know how to use a piece of equipment safely: Ask for assistance.
-
 
 ###  Diversity
 
