@@ -1,24 +1,16 @@
-### Induction Script Copied from rLab 
+## ##Induction tour script
 
-This is the "Induction Script" copied verbatim from rLab a hackspace in Reading established eight years ago, a space that now has nearly two hundred members. 
-
-This is copied here to be edited suitable for Basingstoke Makerspace.  Our space is different both physically and in its contents and is also new, other than that the general principles should be the same.
-
-I am taking it that "New user orientation package" = what both rLab and ourselves call an "Induction", an introduction to what a makerspace is and how this specific makerspace operates.  
-
-If the text has been edited and you want to refer to the original it is found here...
-https://mail.google.com/mail/u/0/?tab=wm#inbox/1625e3fc9ab99478
+This "Induction Script" is based on the one used by  rLab, a hackspace in Reading, an introduction for new users that describes how the makerspace operates.  The original text has been edited to be relevant to our space, the original can be found [here](https://mail.google.com/mail/u/0/?tab=wm#inbox/1625e3fc9ab99478) ...
 
 ***
-##Induction tour script
 
 ### Our history:
 
 Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by  Nigel, Eric, Kevin and Ben in April 2016. 
 
 From the start the idea was to create a makerspace, similar to R-Lab in Reading and NADHack in Newbury, that would;  
-promote and encouraging technical, scientific, creative and artistic skills through collaboration and education.
-provide and maintain shared community workspace and equipment in Basingstoke and the surrounding areas.
+* Promote and encouraging technical, scientific, creative and artistic skills through collaboration and education.
+* Provide and maintain shared community workspace and equipment in Basingstoke and the surrounding areas.
 
 Early meetings in pubs soon lead to regular meetings in a classroom at the Four Corner's School. The sense of community  grew rapidly at the Four Corners with regular talks on topics such as robotics, building yurts and the internet of things.     
  
@@ -36,8 +28,8 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 ### Playing your part
 
-*  We do not employ anybody. The directors do not take any money out of the business.
-*  We do not, for instance, employ cleaners.
+* We do not employ anybody. The directors do not take any money out of the business.
+* We do not, for instance, employ cleaners.
 * It is important that you clean up after yourself, ideally leaving your workspace in a better condition than you found it
 * If you do not clean up after yourself, other members will call you out on it – and you should do the same
 * Cleanliness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a hazard – a fire hazard and a slip hazard
@@ -94,16 +86,47 @@ I will now take you on a brief tour of the space and point out some of the hazar
 
 ** At building front door**
 We share the front door with a charity for the homeless. Note sign on charity door (made by our vinyl cutter).
+Members have 24 hour / seven day access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety. Keeping yourself safe, will be a an ongoing theme during the tour.
 
-** At building front door**
-Describe the operation of the card access system. [Demonstrate]
+We have an open night every Tuesday, most Thursdays there will be talks or demonstrations for members only.
 
-** At building front door**
+On this tour we will often reference the wiki, which a good place to look for information on any aspect of the maker space. ([https://github.com/basingstoke-makerspace/wiki/wiki/](https://github.com/basingstoke-makerspace/wiki/wiki/) )
 
+Describe the operation of the external card access system. [Demonstrate]
+
+** At internal door**
+
+Point out the shared toilets.
+Point out the Makerspace sign made by one of our members using Laser cutter and 3D printer 
+Describe the operation of the internal card access system. [Demonstrate]
+
+**Inside internal door**
+
+Member notice board with member pictures (see wiki [[Privacy]])
+Point out emergency lights. The two fire exits are the door you have just entered and the door beyond the bar to the left. Light switch locations are just round the left corner of the wall. Kitchen lights can be reached from the front left of the bar, the bar lights are switched from the front right of the bar.
+
+Fire extinguisher location are on the floor near the light switch and underneath the laser cutter (CO2).
+The first aid box is in the centre of the bar.
+
+The key for the cupboard with the electricity meters and fuses, is the key with a large metal plate hanging on the bar. 
 [Demonstrate fire alarm]
- 
 
-**In workshop, in tool storage area**
+**General Makerspace area**
+
+The space is essentially one room. The bar area at one end and the stage area at the other.
+On the opposite wall is the laser cutter, 3D printers, lathes and tools. The stage is set up as a photographic studio. To the right of the stage is a storage area for member equipment, book shelf etc. the near wall is set up for electronics, Arduino and Raspberry Pi projects. The conference table and chairs occupy the carpeted area and the open area in front of the stage is used as a general workspace with mobile workbenches. The area in front of the conference table includes a Linux internet machine, Sony TV and table with promotional items. A clock can be found above the bar.
+
+**Internet access **
+We have a network with internet access available by wifi, wired connections are available behind the bar, an in the centre of both long walls.  The wifi password (also used for Linux computer's password) can be found on the whiteboard in the electronics section. 
+
+**Kitchen area**
+Please keep clean. There is a kettle in the kitchen and at the end of the bar. Please do not leave milk or food overnight in the makerspace, place it in cupboards or in the fridge. 
+
+**Behind Bar area**
+This is the area that we store equipment donated for the use of any member. Please ask before removing any thing from the makerspace. A green maker on tools or materials indicates makerspace owned tools for general use. All instruments have asset numbers and more information can be obtained by using a phone to access the QR code. 
+The yellow door to the region behind the bar must be kept locked. This space is prohibited as there is no exit in the event of a fire.   
+
+**Left of stage area, (wood lathe, tools and milling area)**
 
 To your left there are a wide variety of tools, typically things that you might have at home or be able to buy at a DIY store
 
@@ -113,11 +136,7 @@ Please make sure you know how to use them
 
 Ahead of you, are the more exotic tools – things like thicknessers, belt-sanders, welding equipment, wood-turning equipment and a wide range of different ways of removing digits
 
-If you do not know how to use them, we have members that can show you how, including Ian, who used to be a CDT teacher
-
-In the cupboard by the door, there is first aid equipment [open door and show them]
-
-Please do not stack things in front of the first aid cupboard
+If you do not know how to use them, we have members that can show you how.
 
 On the back of the door, there are eye-baths in case you get something in your eye
 
@@ -139,8 +158,8 @@ If you bring some chemicals in, please ensure that they are added to the registe
 
 If you are ensure how to use a chemical, read the label and research on the internet – it will tell you what precautions you need to take
 
-·      We are not licensed to store toxins or explosive pre-cursors – this includes chemicals such as higher concentrations of hydrogen peroxide. Please do not bring such chemicals into the space
-Top tip – when you open the cupboard, step back for a moment to let the fumes escape, else you will get a face full of esthers 
+ We are not licensed to store toxins or explosive pre-cursors – this includes chemicals such as higher concentrations of hydrogen peroxide. Please do not bring such chemicals into the space
+
 
 **In workshop, by lathe**
 
@@ -170,32 +189,7 @@ Here is the fire exit  - please keep the space in front of it clear
 
 ·      Behind the sign there is barbed wire. If the sign is missing, there is a risk that you might get caught on it, so take a sharp left if you have to flee the building
 
- 
-
-**In workshop, by stairs**
-
-·      Here is the welding equipment and brazing hearth, along with a bottle of gas
-
-·      If you are unfamiliar of the risks associated with using them, then again, we can provide training
-
-·      Please keep the space at the bottom of the stairs clear of objects
-
- 
-
-### ### In workshop, in loading bay
-
-Here is the tablesaw – another powerful and high precision piece of equipment. It has three-phase power [point to power socket]
-
-The hazard here is pretty clear – it has a large spinning blade in the top.
-
-It has dust extraction fitted, which will collect much of the dust the you will create - please use it
-
-Again, we ask that you do not use the tablesaw unless you have had a familiarisation session 
-
-The distribution units are here on the wall. If you trip the power, you will have to reset with the key. 
-
-Also, here is the light switch for the loading bay, next to the e-stop 
 
 And then finally, on the wall there is the Thien Separator – which you can use to hoover up the dust that you make. There also blue Nilfisk vacuums around [find one] – they are very good at sucking up dust as well. Please clear up all of the dust that you make before you leave.
 
- 
+ ****
