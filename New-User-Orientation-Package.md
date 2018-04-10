@@ -53,7 +53,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 ### Membership
 
    * Membership gives you access to the space 24/7.
-   * We have an open night every Tuesday, most Thursdays there will be talks or demonstrations for members only.
+   * We have an open night every Tuesday, most Thursdays there will be talks or demonstrations for members only. Nost weekends will find members using the makerspace.
    * Safety is YOUR responsibility.  Visitors under your care are YOUR responsibility 
    * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications. 
    * Contribute what you can to the space and no more.  Do not commit finances, time or equipment you cannot afford 
@@ -74,14 +74,11 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 * We do not employ anybody, for instance, we do not employ cleaners, so play your part in keeping the place clean
 * It is important that you clean up after yourself, ideally leaving your workspace in a better condition than you found it
-* If you do not clean up after yourself, other members will call you out on it – and you should do the same
 * Cleanliness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a fire hazard and a slip hazard
 
 ### Be Nice to People
 
-* You should strive to do things which make the environment better for others. Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills
-
-* Our members are drawn from a wide range of backgrounds – engineers, designers, IT specialists, teachers – and as a group we are incredibly knowledgeable
+* You should strive to do things which make the environment better for others. Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills.
 
 * As a member you will learn a lot, please play your part in sharing what you learn with other members - the community is ‘buzziest’ when people are giving workshops / sharing tools.
 
@@ -93,7 +90,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
  * We cannot take responsibility for things that you bring with you into the space
 
-To date we have been very fortunate – and so far have not had any thieves within the group, but one day it may happen. We have CCTV, with footage stored securely Please take care of your possessions while you are here .There are some guidelines on bringing things into the space on the wiki – please read them
+To date we have been very fortunate – and so far have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here .There are some guidelines on bringing things into the space on the wiki – please read them
 
 ### Health and Safety
 
@@ -105,19 +102,14 @@ To date we have been very fortunate – and so far have not had any thieves with
 
    * Do not borrow tools/equipment or otherwise remove them from the premises.
    * Do not abuse tools/equipment for purposes which they were not designed for.  Hack your projects, not the tools.
-   * Return all tools/equipment to the correct location, noting if anything is lost, broken or missing.
-   * If you do not know how to use a piece of equipment safely: Ask for assistance.
-   * Do not use a tool unless you are confident that you know, not just how to turn it on and off, but also how it might fail. 
-   * Best advice is to stay mindful – ‘in the moment’ – when you are using power tools If you are at all uncertain, stop
-   * Do not use a tool that could hospitalise you whilst you are here on your own
-   * We have a wide range of tools, including some that could seriously harm you
-   * Make sure there is someone in the building to hear your screams and call an ambulance if necessary
+   * If you do not know how to use a piece of equipment safely: Ask for assistance. 
+   * Best advice is to stay mindful when you are using power tools. If you are at all uncertain, stop
+   * Do not use a tool that could hospitalise you whilst you are here on your own.
    * The same thing applies to working with mains electricity
    * Be aware of the impact that your work may be having on other members
    * If you think you might be endangering them  – stop.
-   * If you feel endangered by someone else’s work, ask them to stop and have a discussion about how you might adjust your work to remove the danger
-   * Be civil and find a compromise
-   * Wear PPE - We have plenty of PPE on the shelves near the stage and there is absolutely no excuse for not using it. We have gloves, aprons, glasses, masks, ear defenders – all there for your use Bring your own if you prefer But wear appropriate safety equipment for your activity If you see another member not using PPE, feel free to interrupt them (safely) and urge them to wear the appropriate gear
+   * If you feel endangered by someone else’s work, ask them to stop, be civil and find a compromise
+   * Wear PPE - We have plenty of PPE on the shelves near the stage and there is absolutely no excuse for not using it.  Bring your own if you prefer But wear appropriate safety equipment for your activity If you see another member not using PPE, feel free to interrupt them (safely) and urge them to wear the appropriate gear
 
 ***
 
@@ -126,10 +118,10 @@ To date we have been very fortunate – and so far have not had any thieves with
 I will now take you on a brief tour of the space and point out some of the hazards. Please note that this is not an exhaustive list of ways in which you can hurt yourself, but rather the aim is to raise your awareness of the hazards from Day 1.
 
 ### At building front door
-We share the front door with a charity for the homeless. Note sign on charity door (made by our vinyl cutter).
-Members have 24 hour / seven day access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety.
 
+We share the front door with a charity for the homeless. (Note sign on charity door made by our vinyl cutter).
 
+Members have 24/7 access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety.
 
 On this tour we will often reference the wiki, which a good place to look for information on any aspect of the maker space. ([https://github.com/basingstoke-makerspace/wiki/wiki/](https://github.com/basingstoke-makerspace/wiki/wiki/) )
 
@@ -138,13 +130,15 @@ Describe the operation of the external card access system. [Demonstrate]
 ### At internal door
 
 Point out the shared toilets.
+Point out electricity cupboard, for access in the event that a fuse trips out.
 Point out the Makerspace sign made by one of our members using Laser cutter and 3D printer 
+
 Describe the operation of the internal card access system. [Demonstrate]
 
 ### Inside internal door
 
 Member notice board with member pictures (see wiki [[Privacy]])
-Point out emergency lights. The two fire exits are the door you have just entered and the door beyond the bar to the left. Light switch locations are just round the left corner of the wall. Kitchen lights can be reached from the front left of the bar, the bar lights are switched from the front right of the bar.
+Point out emergency lights. The two fire exits are the door you have just entered and the door beyond the bar to the left. Light switch locations are just round the left corner of the wall as you enter. Kitchen lights can be reached from the front left of the bar, the bar lights are switched from the front right of the bar.
 
 Fire extinguisher location are on the floor near the light switch and underneath the laser cutter (CO2).
 The first aid box is in the centre of the bar.
