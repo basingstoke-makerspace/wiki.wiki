@@ -21,4 +21,4 @@ The objectives of the association are:
 
 ### Committee meetings.
 
-* [[Committee Meeting Minutes 5 April 2018]]
+* [[Committee-Meeting-Minutes---5-April-2018]]
