@@ -1,1 +1,1 @@
-![RRed kettle ](https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG)
+![Red kettle ](https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3281.JPG)
