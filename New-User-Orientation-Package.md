@@ -55,8 +55,6 @@ Your first post will be moderated by one of the directors – after which you wi
 
 ###  Diversity
 
- 
-
 We are a diverse group – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. Full stop.
 
 There is a safeguarding policy on our wiki.
@@ -65,7 +63,7 @@ There is a safeguarding policy on our wiki.
 
  * We cannot take responsibility for things that you bring with you into the space
 
-To date we have been very fortunate – we have had almost two hundred people as members, and so far have not had any thieves within the group, but one day it may happen .#We have CCTV, with footage stored securely Please take care of your possessions while you are here .There are some guidelines on bringing things into the space on the wiki – please read them
+To date we have been very fortunate – and so far have not had any thieves within the group, but one day it may happen. We have CCTV, with footage stored securely Please take care of your possessions while you are here .There are some guidelines on bringing things into the space on the wiki – please read them
 
 ### Health and Safety
 
@@ -74,6 +72,7 @@ To date we have been very fortunate – we have had almost two hundred people as
 * We have some insurance, which fortunately has not been tested, and we hope it never will. However, if there was a serious incident here, it is likely that we would have to close the space down, and all of the effort that has been put into making this happen so far would be lost. Taking responsibility for your Health and Safety while you are here means the following:
 
 * Do not use a tool unless you are confident that you know, not just how to turn it on and off, but also how it might fail. The example that I normally use is an angle-grinder – any monkey can pick up an angle grinder and turn it on, but is the guard in the right place? Is the disk fitted correctly? (remember these are shared tools) What would happen if it broke? Are you standing safely? If you are cutting metal, where are you spraying sparks? Onto wood-dust? Onto another member?
+
 * Best advice is to stay mindful – ‘in the moment’ – when you are using power tools If you are at all uncertain, stop
 * Do not use a tool that could hospitalise you whilst you are here on your own
 * We have a wide range of tools, including some that could seriously harm you
@@ -85,7 +84,7 @@ To date we have been very fortunate – we have had almost two hundred people as
 * Be civil and find a compromise
 * Wear PPE
 
- We have plenty of PPE downstairs and there is absolutely no excuse for not using it. We have gloves, aprons, glasses, masks, ear defenders – all there for your use Bring your own if you prefer But wear appropriate safety equipment for your activity
+ We have plenty of PPE on the shelves near the stage and there is absolutely no excuse for not using it. We have gloves, aprons, glasses, masks, ear defenders – all there for your use Bring your own if you prefer But wear appropriate safety equipment for your activity
 
 If you see another member not using PPE, feel free to interrupt them (safely) and urge them to wear the appropriate gear
 
@@ -93,11 +92,13 @@ If you see another member not using PPE, feel free to interrupt them (safely) an
 
 I will now take you on a brief tour of the space and point out some of the hazards. Please note that this is not an exhaustive list of ways in which you can hurt yourself, but rather the aim is to raise your awareness of the hazards from Day 1.
 
-[Point out fire extinguishers as you conduct tour]
+** At building front door**
+We share the front door with a charity for the homeless. Note sign on charity door (made by our vinyl cutter).
 
-** At front door**
+** At building front door**
+Describe the operation of the card access system. [Demonstrate]
 
-To open the front door, press the red button. [Demonstrate]
+** At building front door**
 
 [Demonstrate fire alarm]
  
