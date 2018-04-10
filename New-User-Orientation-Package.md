@@ -12,9 +12,31 @@ From the start the idea was to create a makerspace, similar to R-Lab in Reading 
 * Promote and encouraging technical, scientific, creative and artistic skills through collaboration and education.
 * Provide and maintain shared community workspace and equipment in Basingstoke and the surrounding areas.
 
-Early meetings in pubs soon lead to regular meetings in a classroom at the Four Corner's School. The sense of community  grew rapidly at the Four Corners with regular talks on topics such as robotics, building yurts and the internet of things.     
+Early meetings in pubs soon lead to regular meetings in a classroom at the Four Corner's School. The sense of community  grew rapidly at the Four Corners with regular talks on topics such as robotics, building yurts and the internet of things.
+
+### The makerspace wiki
+
+The wiki is the first place to look if you need any information about [[Our Makerspace]] or the wider [[Makerspace Community]] . The [[Home]] page can be reached by clicking on the Makerspace icon to the right of any page. Look at our [[Activities and Projects]] and new [[Project Suggestions...]] to see the sort of things we can do. You can help by adding to these pages (see [[How to edit this wiki?]] ). Social media links other than this wiki can be found on the [[Contact details]] page.
+
+### The wider maker community
+
+Support for our makerspace has come in many forms from [[Donated equipment]], to advice on everything from grant application and finances, even to the loan of a Dalek. 
+
+* [RLab - Reading Hackspace](http://rlab.org.uk/)
+* [NADHack - Newbury Makerspace](https://www.facebook.com/newburyhackspace/)
+* [DeskLodge](http://desklodge.com/)
+* [Oxford Hackspace](https://oxhack.org/) 
+* [SoMakeIt - Southampton](https://www.somakeit.org.uk/) 
+* [Swindon Makerspace](https://www.swindon-makerspace.org/)
+
+### Info on makerspaces
+
+* [Makerspaces in England](https://www.gov.uk/government/publications/libraries-and-makerspaces/libraries-and-makerspaces)
+* [Data on UK makerspaces](https://www.nesta.org.uk/uk-makerspaces-data)
+* [Hackspace foundation](https://www.hackspace.org.uk/)
+* [Makerspace UK](http://www.makerspace-uk.co.uk/)
  
-### Governance:
+### Makerspace Governance:
 
 Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal identity to pay the rates, energy bills (which you can imagine are quite large), and buy things such as insurance.
 
@@ -42,14 +64,10 @@ As a member you will learn a lot, please play your part in sharing what you lear
 
 A lot of the communication between the group happens on our Google Groups mailing list [provide link if necessary].
 It is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
- 
-Your first post will be moderated by one of the directors – after which you will be able to post freely.
 
 ###  Diversity
 
-We are a diverse group – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. Full stop.
-
-There is a safeguarding policy on our wiki.
+We are a diverse group – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. Full stop.  There is a safeguarding policy on our wiki.
 
 ###  Your possessions
 
