@@ -18,7 +18,7 @@ The objectives of the association are:
 
 
 </td><td>
-    ### Committee meetings.
+
 
 * [[Committee-Meeting-Minutes---5-April-2018]]
 </td></tr></tbody></table>
