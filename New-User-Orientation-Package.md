@@ -40,13 +40,26 @@ Support for our makerspace has come in many forms from [[Donated equipment]], to
 
 Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal identity to pay the rates, energy bills (which you can imagine are quite large), and buy things such as insurance.
 
-* Our current directors are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] [point to photo board]
+* Our current directors are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] 
+## Rules
 
-* Members often describe our governance arrangements as getting things done by people on the basis of consensus
+ * <div id="Rule 1"> Rule 1 - Be safe </div>
+ * <div id="Rule 2"> Rule 2 - Be nice to people </div> 
+ * <div id="Rule 3"> Rule 3 - Enjoy yourself </div>
+ * <div id="Rule 4"> Rule 4 - Contribute to the objectives of the Makerspace </div>
+ * <div id="Rule 5"> Rule 5 - Do not place an unwelcome burden of any kind on any individual or organisation, </div>
+ * <div id="Rule 6"> Rule 6 - Leave the Hackspace and its occupants in a better situation than you found them. </div>
+ * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members have the final decision on all issues.</div>
+### Safety
 
-* This is important – we are obviously happy to be financially self-sufficient, but we only achieved this position though the hard work of members
+   * Safety is YOUR responsibility.  Junior members under your care are YOUR responsibility 
+   * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications.
 
-* Put simply – this place would not exist without the invested effort by members over the years 
+## Membership
+
+   * Contribute what you can to the space and no more.  Do not commit finances, time or equipment you cannot afford 
+   * Do not oblige other members to over commit.
+   * If you wish to cancell your membership please ensure that the Directors understand your reason for leaving so that the workspaces can be made better for all. 
 
 ### Playing your part
 
@@ -64,6 +77,32 @@ As a member you will learn a lot, please play your part in sharing what you lear
 
 A lot of the communication between the group happens on our Google Groups mailing list [provide link if necessary].
 It is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
+
+### Be Nice to People
+
+You should strive to do things which make the environment better for others.
+
+
+
+## The workspace
+
+Everything you do in the space should be done in a manner to allow everyone else to continue using the space, for example:
+   * If using consumable items ensure that replenishment is occurring.
+   * If you break something fix it or engage someone else to help you fix it.
+   * Clear space as soon as you have finished using it.
+   * Remove your projects when leaving the space .
+   * Return tools to the correct location as soon as you have finished using them.
+   * Report broken/lost/missing tools and arrange their repair or replenishment.
+   * Do all you can to avoid anything that may upset the neighbours of the makerspace.
+   * Leave the space cleaner and better organised than you found it.  
+
+## Tools and Equipment
+
+   * Do not borrow tools/equipment or otherwise remove them from the premises.
+   * Do not abuse tools/equipment for purposes which they were not designed for.  Hack your projects, not the tools.
+   * Return all tools/equipment to the correct location, noting if anything is lost, broken or missing.
+   * If you do not know how to use a piece of equipment safely: Ask for assistance.
+
 
 ###  Diversity
 
