@@ -12,17 +12,17 @@
 
 ### Operating Instructions
 
-Turn on key on control panel
-Check both water pumps are working
-Check air pumps are working
-Wait 2 minutes before use - if temperature exceeds 250 degrees switch off
-Switch on laptop
-put start time in notebook
-Password is same as wifi
-Open Newly Draw to cut or engrave
-Read in DXF file ( use inkscape to convert SVG to DXF)
-Make sure scale is correct (units mm)
-Default corner top right
-SCAN Scan setting none=Outline, unidirectional mode= fill, bidirectional mode = fill
+* Turn on key on control panel
+* Check both water pumps are working
+* Check air pumps are working
+* Wait 2 minutes before use - if temperature exceeds 250 degrees switch off
+* Switch on laptop
+* put start time in notebook
+* Password is same as wifi
+* Open Newly Draw to cut or engrave
+* Read in DXF file ( use inkscape to convert SVG to DXF)
+* Make sure scale is correct (units m
+* Default corner top right
+* SCAN Scan setting none=Outline, unidirectional mode= fill, bidirectional mode = fill
 
 
