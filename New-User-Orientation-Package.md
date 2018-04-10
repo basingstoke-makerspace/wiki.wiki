@@ -61,7 +61,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 ### Safety
 
-   * Safety is YOUR responsibility.  Junior members under your care are YOUR responsibility 
+   * Safety is YOUR responsibility.  Visitors under your care are YOUR responsibility 
    * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications.
 
 ## Membership
@@ -91,8 +91,6 @@ A lot of the communication between the group happens on our Google Groups mailin
 It is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
 
 ### Basingstoke Makerspace
-
- ## Tools and Equipment
 
    * Do not borrow tools/equipment or otherwise remove them from the premises.
    * Do not abuse tools/equipment for purposes which they were not designed for.  Hack your projects, not the tools.
@@ -163,7 +161,7 @@ The first aid box is in the centre of the bar.
 The key for the cupboard with the electricity meters and fuses, is the key with a large metal plate hanging on the bar. 
 [Demonstrate fire alarm]
 
-### General Makerspace area
+### General Overview of Makerspace
 
 The space is essentially one room. The bar area at one end and the stage area at the other.
 On the opposite wall is the laser cutter, 3D printers, lathes and tools. The stage is set up as a photographic studio. To the right of the stage is a storage area for member equipment, book shelf etc. the near wall is set up for electronics, Arduino and Raspberry Pi projects. The conference table and chairs occupy the carpeted area and the open area in front of the stage is used as a general workspace with mobile workbenches. The area in front of the conference table includes a Linux internet machine, Sony TV and table with promotional items. A clock can be found above the bar.
