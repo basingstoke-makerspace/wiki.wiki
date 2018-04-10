@@ -72,12 +72,10 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 ### Playing your part
 
-* We do not employ anybody. 
-* We do not, for instance, employ cleaners.
+* We do not employ anybody, for instance, we do not employ cleaners, so play your part in keeping the place clean
 * It is important that you clean up after yourself, ideally leaving your workspace in a better condition than you found it
 * If you do not clean up after yourself, other members will call you out on it – and you should do the same
-* Cleanliness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a hazard – a fire hazard and a slip hazard
-* So play your part in keeping the place clean
+* Cleanliness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a fire hazard and a slip hazard
 
 ### Be Nice to People
 
