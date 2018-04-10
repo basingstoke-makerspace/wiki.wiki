@@ -42,39 +42,37 @@ Support for our makerspace has come in many forms from [[Donated equipment]], to
 
 Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal identity to pay the rates, energy bills (which you can imagine are quite large), and buy things such as insurance.
  
-* **Directors** from in April 2016 are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] 
-* **Person appointed to chair** meetings of the directors: [[Nigel]] ?
+* **Directors** from April 2016 are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] 
+* **Person appointed to chair** meetings of the directors: [[Nigel]] 
 * **[[Article of incorporation]]**
 * **[Company house information](https://beta.companieshouse.gov.uk//application-pdf.pdf)**
-* **The Governance System** used is this section of the wiki, with documents and all management decisions are archived on Kahootz
-* **The register of names and addresses** of the members is stored on Kahootz.
+* **The Governance System** used is the makerspace wiki, documents and all management decisions are archived on Kahootz
+* **The register of names and addresses** of the members is stored on Kahootz accessible by directors only.
+* **The directors** do not take any money out of the business.
 
+### Membership
 
-
-### Safety
-
+   * Membership gives you access to the space 24/7.
+   * We have an open night every Tuesday, most Thursdays there will be talks or demonstrations for members only.
    * Safety is YOUR responsibility.  Visitors under your care are YOUR responsibility 
-   * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications.
-
-## Membership
-
+   * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications. 
    * Contribute what you can to the space and no more.  Do not commit finances, time or equipment you cannot afford 
    * Do not oblige other members to over commit.
-   * If you wish to cancell your membership please ensure that the Directors understand your reason for leaving so that the workspaces can be made better for all. 
+   * If you wish to cancel your membership please ensure that the Directors understand your reason for leaving so that the workspaces can be made better for all. 
 
-## Membership Rules
+### Membership Rules
 
  * <div id="Rule 1"> Rule 1 - Be safe </div>
  * <div id="Rule 2"> Rule 2 - Be nice to people </div> 
  * <div id="Rule 3"> Rule 3 - Enjoy yourself </div>
  * <div id="Rule 4"> Rule 4 - Contribute to the objectives of the Makerspace </div>
  * <div id="Rule 5"> Rule 5 - Do not place an unwelcome burden of any kind on any individual or organisation, </div>
- * <div id="Rule 6"> Rule 6 - Leave the Hackspace and its occupants in a better situation than you found them. </div>
+ * <div id="Rule 6"> Rule 6 - Leave the Makerspace and its occupants in a better situation than you found them. </div>
  * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members have the final decision on all issues.</div>
 
 ### Playing your part
 
-* We do not employ anybody. The directors do not take any money out of the business.
+* We do not employ anybody. 
 * We do not, for instance, employ cleaners.
 * It is important that you clean up after yourself, ideally leaving your workspace in a better condition than you found it
 * If you do not clean up after yourself, other members will call you out on it – and you should do the same
@@ -83,18 +81,15 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 ### Be Nice to People
 
-* You should strive to do things which make the environment better for others.Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills
+* You should strive to do things which make the environment better for others. Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills
 
 * Our members are drawn from a wide range of backgrounds – engineers, designers, IT specialists, teachers – and as a group we are incredibly knowledgeable
 
 * As a member you will learn a lot, please play your part in sharing what you learn with other members - the community is ‘buzziest’ when people are giving workshops / sharing tools.
 
-* A lot of the communication between the group happens on our Google Groups mailing list [provide link if necessary].
-* It is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
+* A lot of the communication between the group happens on our Google Groups mailing list, (see [[Contact details]] wiki page for social media access). The google group is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
 
-###  Diversity
-
-We are a diverse group – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. Full stop.  There is a safeguarding policy on our wiki.
+* The makerspace is a diverse group of individuals – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. Full stop.  There is a safeguarding policy on our wiki.
 
 ###  Your possessions
 
@@ -104,7 +99,7 @@ To date we have been very fortunate – and so far have not had any thieves with
 
 ### Health and Safety
 
-* The most important point that I’ll make during this whole induction is this – you are responsible for your own health and safety whilst you are here at the space
+* The most important point in this whole induction is this – you are responsible for your own health and safety whilst you are here at the space
 
 * We have some insurance, which fortunately has not been tested, and we hope it never will. However, if there was a serious incident here, it is likely that we would have to close the space down, and all of the effort that has been put into making this happen so far would be lost. Taking responsibility for your Health and Safety while you are here is essential for the continuation of the makerspace.
 
@@ -114,9 +109,7 @@ To date we have been very fortunate – and so far have not had any thieves with
    * Do not abuse tools/equipment for purposes which they were not designed for.  Hack your projects, not the tools.
    * Return all tools/equipment to the correct location, noting if anything is lost, broken or missing.
    * If you do not know how to use a piece of equipment safely: Ask for assistance.
-
-   * Do not use a tool unless you are confident that you know, not just how to turn it on and off, but also how it might fail. The example that I normally use is an angle-grinder – any monkey can pick up an angle grinder and turn it on, but is the guard in the right place? Is the disk fitted correctly? (remember these are shared tools) What would happen if it broke? Are you standing safely? If you are cutting metal, where are you spraying sparks? Onto wood-dust? Onto another member?
-
+   * Do not use a tool unless you are confident that you know, not just how to turn it on and off, but also how it might fail. 
    * Best advice is to stay mindful – ‘in the moment’ – when you are using power tools If you are at all uncertain, stop
    * Do not use a tool that could hospitalise you whilst you are here on your own
    * We have a wide range of tools, including some that could seriously harm you
@@ -128,9 +121,7 @@ To date we have been very fortunate – and so far have not had any thieves with
    * Be civil and find a compromise
    * Wear PPE - We have plenty of PPE on the shelves near the stage and there is absolutely no excuse for not using it. We have gloves, aprons, glasses, masks, ear defenders – all there for your use Bring your own if you prefer But wear appropriate safety equipment for your activity If you see another member not using PPE, feel free to interrupt them (safely) and urge them to wear the appropriate gear
 
-
 ***
-
 
 ### Health and Safety tour
 
@@ -138,9 +129,9 @@ I will now take you on a brief tour of the space and point out some of the hazar
 
 ### At building front door
 We share the front door with a charity for the homeless. Note sign on charity door (made by our vinyl cutter).
-Members have 24 hour / seven day access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety. Keeping yourself safe, this will be  an ongoing theme during the tour.
+Members have 24 hour / seven day access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety.
 
-We have an open night every Tuesday, most Thursdays there will be talks or demonstrations for members only.
+
 
 On this tour we will often reference the wiki, which a good place to look for information on any aspect of the maker space. ([https://github.com/basingstoke-makerspace/wiki/wiki/](https://github.com/basingstoke-makerspace/wiki/wiki/) )
 
