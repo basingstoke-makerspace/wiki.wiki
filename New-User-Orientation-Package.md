@@ -1,4 +1,4 @@
-## ##Induction tour script
+##Induction tour script
 
 This "Induction Script" is based on the one used by  rLab, a hackspace in Reading, an introduction for new users that describes how the makerspace operates.  The original text has been edited to be relevant to our space, the original can be found [here](https://mail.google.com/mail/u/0/?tab=wm#inbox/1625e3fc9ab99478) ...
 
@@ -84,7 +84,7 @@ If you see another member not using PPE, feel free to interrupt them (safely) an
 
 I will now take you on a brief tour of the space and point out some of the hazards. Please note that this is not an exhaustive list of ways in which you can hurt yourself, but rather the aim is to raise your awareness of the hazards from Day 1.
 
-** At building front door**
+### At building front door
 We share the front door with a charity for the homeless. Note sign on charity door (made by our vinyl cutter).
 Members have 24 hour / seven day access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety. Keeping yourself safe, will be a an ongoing theme during the tour.
 
@@ -94,13 +94,13 @@ On this tour we will often reference the wiki, which a good place to look for in
 
 Describe the operation of the external card access system. [Demonstrate]
 
-** At internal door**
+### At internal door
 
 Point out the shared toilets.
 Point out the Makerspace sign made by one of our members using Laser cutter and 3D printer 
 Describe the operation of the internal card access system. [Demonstrate]
 
-**Inside internal door**
+### Inside internal door
 
 Member notice board with member pictures (see wiki [[Privacy]])
 Point out emergency lights. The two fire exits are the door you have just entered and the door beyond the bar to the left. Light switch locations are just round the left corner of the wall. Kitchen lights can be reached from the front left of the bar, the bar lights are switched from the front right of the bar.
@@ -111,30 +111,28 @@ The first aid box is in the centre of the bar.
 The key for the cupboard with the electricity meters and fuses, is the key with a large metal plate hanging on the bar. 
 [Demonstrate fire alarm]
 
-**General Makerspace area**
+### General Makerspace area
 
 The space is essentially one room. The bar area at one end and the stage area at the other.
 On the opposite wall is the laser cutter, 3D printers, lathes and tools. The stage is set up as a photographic studio. To the right of the stage is a storage area for member equipment, book shelf etc. the near wall is set up for electronics, Arduino and Raspberry Pi projects. The conference table and chairs occupy the carpeted area and the open area in front of the stage is used as a general workspace with mobile workbenches. The area in front of the conference table includes a Linux internet machine, Sony TV and table with promotional items. A clock can be found above the bar.
 
-**Internet access **
+### Internet access
 We have a network with internet access available by wifi, wired connections are available behind the bar, an in the centre of both long walls.  The wifi password (also used for Linux computer's password) can be found on the whiteboard in the electronics section. 
 
-**Kitchen area**
+### Kitchen area
 Please keep clean. There is a kettle in the kitchen and at the end of the bar. Please do not leave milk or food overnight in the makerspace, place it in cupboards or in the fridge. 
 
-**Behind Bar area**
+### Behind Bar area
 This is the area that we store equipment donated for the use of any member. Please ask before removing any thing from the makerspace. A green maker on tools or materials indicates makerspace owned tools for general use. All instruments have asset numbers and more information can be obtained by using a phone to access the QR code. 
 The yellow door to the region behind the bar must be kept locked. This space is prohibited as there is no exit in the event of a fire.   
 
-**Left of stage area, (wood lathe, tools and milling area)**
+### Left of stage area, (wood lathe, tools and milling area)
 
-To your left there are a wide variety of tools, typically things that you might have at home or be able to buy at a DIY store
-
-They are smaller than some of the other tools, yet still pose a hazard
+To your left there are a wide variety of tools, typically things that you might have at home or be able to buy at a DIY store They are smaller than some of the other tools, yet still pose a hazard
 
 Please make sure you know how to use them
 
-Ahead of you, are the more exotic tools – things like thicknessers, belt-sanders, welding equipment, wood-turning equipment and a wide range of different ways of removing digits
+There are also  more exotic tools – things like milling machines, wood-turning equipment and a wide range of different ways of removing digits
 
 If you do not know how to use them, we have members that can show you how.
 
@@ -190,6 +188,6 @@ Here is the fire exit  - please keep the space in front of it clear
 ·      Behind the sign there is barbed wire. If the sign is missing, there is a risk that you might get caught on it, so take a sharp left if you have to flee the building
 
 
-And then finally, on the wall there is the Thien Separator – which you can use to hoover up the dust that you make. There also blue Nilfisk vacuums around [find one] – they are very good at sucking up dust as well. Please clear up all of the dust that you make before you leave.
+And then finally, on the wall there is the various vacuum cleanerss around the space – which you can use to hoover up the dust that you make.  Please clear up all of the dust that you make before you leave.
 
  ****
