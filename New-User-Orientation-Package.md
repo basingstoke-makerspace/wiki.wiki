@@ -41,9 +41,15 @@ Support for our makerspace has come in many forms from [[Donated equipment]], to
 ### Makerspace Governance:
 
 Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal identity to pay the rates, energy bills (which you can imagine are quite large), and buy things such as insurance.
+ 
+* **Directors** from in April 2016 are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] 
+* **Person appointed to chair** meetings of the directors: [[Nigel]] ?
+* **[[Article of incorporation]]**
+* **[Company house information](https://beta.companieshouse.gov.uk//application-pdf.pdf)**
+* **The Governance System** used is this section of the wiki, with documents and all management decisions are archived on Kahootz
+* **The register of names and addresses** of the members is stored on Kahootz.
 
-* Our current directors are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] 
-## Rules
+## Membership Rules
 
  * <div id="Rule 1"> Rule 1 - Be safe </div>
  * <div id="Rule 2"> Rule 2 - Be nice to people </div> 
