@@ -1,6 +1,6 @@
-##Induction tour script
+### Induction tour script
 
-This "Induction Script" is based on the one used by  rLab, a hackspace in Reading, an introduction for new users that describes how the makerspace operates.  The original text has been edited to be relevant to our space, the original can be found [here](https://mail.google.com/mail/u/0/?tab=wm#inbox/1625e3fc9ab99478) ...
+This "Induction Script" is based on the one used by  rLab, a hackspace in Reading, an introduction for new users that describes how the makerspace operates.  The original text is currently being edited to be relevant to our space, the original can be found [here](https://mail.google.com/mail/u/0/?tab=wm#inbox/1625e3fc9ab99478) ...
 
 ***
 
