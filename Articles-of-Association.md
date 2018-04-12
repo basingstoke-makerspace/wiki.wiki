@@ -1,3 +1,5 @@
+**Note** This is an easy to read OCR version of the Articles. if you want to look at the original follow [this link](https://beta.companieshouse.gov.uk/company/10742431/filing-history) to download the incorporation pdf directly from Companies House  
+
 * **The Association** means Basingstoke Makerspace.
 * **Address** means a postal address or, for the purposes of electronic communication, a fax number, an e-mail or postal address or a telephone number for receiving text messages in each case registered with the association
 * **The Articles** means these articles of association
@@ -107,7 +109,7 @@ The proceedings at a meeting shall not be invalidated because a person who was e
 
 No business shall be transacted at any general meeting unless a quorum is present.
 
-A quorum is lO members, or half of the current membership, whichever is smaller. The members shall be present in person or by proxy and entitled to vote upon the business to be conducted at the meeting.
+A quorum is 10 members, or half of the current membership, whichever is smaller. The members shall be present in person or by proxy and entitled to vote upon the business to be conducted at the meeting.
 
 The authorised representative of a member organisation shall be counted in the quorum.
 
