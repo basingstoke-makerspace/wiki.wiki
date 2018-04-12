@@ -72,7 +72,7 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 * The machine can generate toxic dust
 * This machine can produce laser radiation
 
-## Six steps to operate the X-Carve
+## Six steps to operate the X-Carve - Simple method
 
 1. Open Easel to set up the X-Carve 
 2. Create your Design 
@@ -81,10 +81,11 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 5. Set up material, tools and start position 
 6. Start machining, drawing or laser cut/etching
 
-**Simple projects** 
+ 
 * Easel is a web-based program by Inventables  (the makers of the X-Carve) that will Lead you through the entire six stage process.
 
-**More complicated projects**
+
+## Six steps to operate the X-Carve - Method for more complex projects
 
 * Stage 1   Set up the machine 
 Easel or the bCNC G-code sender is used  to set up the machine 
