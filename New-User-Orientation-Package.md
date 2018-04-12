@@ -122,17 +122,21 @@ To protect personal equipment mark it with GREEN/YELLOW tape. Plastic containers
 
 ***
 
-### Health and Safety tour
+### Health and Safety Tour
 
 I will now take you on a brief tour of the space and point out some of the hazards. Please note that this is not an exhaustive list of ways in which you can hurt yourself, but rather the aim is to raise your awareness of the hazards from Day 1.
 
 ### At building front door
 
-We share the front door with a charity for the homeless. (Note sign on charity door made by our vinyl cutter).
+We share the front door with a charity for the homeless. (Note sign on charity door made by our vinyl cutter). It is likely that you may get homeless people at the front door. Do not let anybody asking for the charity into the makerspace.
 
-Members have 24/7 access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety.
+If there are no staff available at the charity, explain that the staff are often not available and that the walk in sessions are Monday and Wednesday See times on poster visible from outside the building. If their need is urgent point out the telephone number for the charity in red pen visible from the outside of the building. 
+
+Members have 24/7 access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety. Take reasonable precautions such as telling somebody that you will be working alone. 
 
 On this tour we will often reference the wiki, which a good place to look for information on any aspect of the maker space. ([https://github.com/basingstoke-makerspace/wiki/wiki/](https://github.com/basingstoke-makerspace/wiki/wiki/) )
+
+To the right is the locked cupboard that contains the electricity meter and resettable electronic fuses.
 
 Describe the operation of the external card access system. [Demonstrate]
 
@@ -146,22 +150,22 @@ Describe the operation of the internal card access system. [Demonstrate]
 
 ### Inside internal door
 
-Member notice board with member pictures (see wiki [[Privacy]])
-
 The two emergency fire exits are the door you have just entered and the door beyond the bar to the left. Light switch locations are just round the left corner of the wall as you enter. Point out emergency lights.
-
 Kitchen lights can be reached from the front left of the bar, the bar lights are switched from the front right of the bar.
 
 Two water-based fire extinguishers (not for use on electrical fires) are located on the floor near the light switch and a (CO2) fire extinguisher can be found opposite next to the laser cutter 
 
 A first aid box is in the centre of the bar. There are plasters, bandages etc. – all the things that you would expect.
 
-The key for the cupboard with the electricity meters and fuses, is the key with a large metal plate hanging on the bar. 
+The key for the cupboard with the electricity meters and fuses, is the key with a large metal plate hanging on the bar.
+
+The Member notice board with member pictures (see wiki [[Privacy]]) can be seen on the wall next to the door to the kitchen
 
 ### General Overview of Makerspace
 
 The space is essentially one room. The bar area at one end and the stage area at the other.
 On the opposite wall is the laser cutter, 3D printers, lathes and tools. The stage is set up as a photographic studio. To the right of the stage is a storage area for member equipment, book shelf etc. the near wall is set up for electronics, Arduino and Raspberry Pi projects. The conference table and chairs occupy the carpeted area and the open area in front of the stage is used as a general workspace with mobile workbenches. The area in front of the conference table includes a Linux internet machine, Sony TV and table with promotional items. A clock can be found above the bar.
+
 
 ### Internet access
 
@@ -177,31 +181,23 @@ This is the area that we store equipment donated for the use of any member. Plea
 
 The yellow door to the region behind the bar must be kept locked. This space is prohibited as there is no exit in the event of a fire.   
 
-### Long wall to the left of the stage (laser cutter, 3D printers Vinyl cutter,  and X-Carve)
+### Long wall to the left of the stage (laser cutter, 3D printers, Vinyl cutter and X-Carve)
 
+This is a metal lathe. There is an emergency stop button. We ask members not to use it unless they have had a familiarisation session (ask Eric) and demonstrated their competence. In general, we can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine   
 
-This is a metal lathe. There is an emergency stop button. We ask members not to use it unless they have had a familiarisation session (ask Eric) and demonstrated their competence.
-
-We can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine   
-
-Here, to the left of the lathe, is the PPE equipment [point] If the PPE equipment is not immediately obvious check the bookshelf opposite – do not use the lathe without PPE.
+In the area of the lathe, is the PPE equipment [point] If the PPE equipment is not immediately obvious check the bookshelf opposite – do not use the lathe without PPE.
  
 ### Left of stage area, (wood lathe, tools and milling area)
 
 You can find more information on all makerspace equipment by looking on the wiki or by using the QR code on your phone.
 
-**Laser cutter**
+**Wood Lathe**
 
-**3D printers**
+**Tools**
 
-**Vinyl Cutter**
+**Milling machine**
 
-**X-Carve**
 
-**Desktop lathe**
-To your left there are a wide variety of tools, typically things that you might have at home or be able to buy at a DIY store They are smaller than some of the other tools, yet still pose a hazard. Please make sure you know how to use them
-
-There are also  more exotic tools – things like milling machines, wood-turning equipment and a wide range of different ways of removing digits. If you do not know how to use them, we have members that can show you how. 
 
 ### Stage area (photography area)
 
@@ -215,27 +211,24 @@ This area has two work benches. Tools are stored at both sides of the stage. Ple
 
 This is a storage area for ladders and other tall items. You can store personal equipment in the cupboards to the right of the stage. (remember mark with GREEN/YELLOW tape and your name).
 
-
 WE do not currently have a chemical store – any strong acids, strong alcohols (not for drinking) and solvents must be stored in clear view on the top shelf of left book case. Everything must be  (a) clearly labelled, and (b) recorded on the chemical register on the wiki. This is so that if there was ever a fire, we would be able to tell the fire brigade exactly what is in the cupboard so that they could take precautions. If you bring some chemicals in, please ensure that they are added to the register
 
-If you are ensure how to use a chemical, read the label and research on the internet – it will tell you what precautions you need to take. We are not licensed to store toxins or explosive pre-cursors – this includes chemicals such as higher concentrations of hydrogen peroxide. Please do not bring such chemicals into the space
+If you are ensure how to use a chemical, read the label and research on the internet – it will tell you what precautions you need to take. We are not licensed to store toxins or explosive pre-cursors – this includes chemicals such as higher concentrations of hydrogen peroxide. Please do not bring such chemicals into the space.
+
+You are welcome to borrow any of the books in the bookshelf. Please remember to return them when you have finished
+
+### Electronics area on long wall to right of stage.
+
+The electronics area is set up to work on electronics , arduino and Raspberry Pi projects. If you need help as for it or look on the wiki or follow the QR code with your phone.
+
+There is a network connection if required
 
 
  
 
-In workshop, at fire exit
 
-Here is the fire exit  - please keep the space in front of it clear
+And then finally,  there are various vacuum cleaners around the space – which you can use to hoover up any dust that you make.  Please clear up all of the dust that you make before you leave.
 
-[demonstrate opening]
-
-·      The fire escape route is round the back of the building, and round the side
-
-·      Please keep the escape route clear of objects
-
-·      Behind the sign there is barbed wire. If the sign is missing, there is a risk that you might get caught on it, so take a sharp left if you have to flee the building
-
-
-And then finally, on the wall there is the various vacuum cleanerss around the space – which you can use to hoover up the dust that you make.  Please clear up all of the dust that you make before you leave.
+Any Questions?
 
  ****
