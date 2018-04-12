@@ -83,26 +83,26 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 6. Start machining, drawing or laser cut/etching
 
  
-* [Easel](https://www.inventables.com/technologies/easel) (Free)*   [Fusion 360](http://stevedee.net/neat-software/fusion-360/)  is a web-based program by Inventables  (the makers of the X-Carve) that will Lead you through the entire six stage process.
+* [Easel](https://www.inventables.com/technologies/easel) is a web-based program by Inventables  (the makers of the X-Carve) that will lead you through the entire six stage process.
 
 
 ## Six steps to operate the X-Carve - Method for more complex projects
 
 * Stage 1   Set up the machine 
 
-[Easel](https://www.inventables.com/technologies/easel) (Free)*   [Fusion 360](http://stevedee.net/neat-software/fusion-360/)  or the bCNC G-code sender is used  to set up the machine 
+[Easel](https://www.inventables.com/technologies/easel)  or the bCNC G-code sender is used  to set up the machine 
 
 * Stage 2 Create your design. 
 
-CAD (Computer Aided Design) software such as  [Fusion 360](http://stevedee.net/neat-software/fusion-360/) or [OpenSCAD](http://www.openscad.org/) is used to create the design or other software such as [Fusion 360](http://stevedee.net/neat-software/fusion-360/) or [OpenSCAD](http://www.openscad.org/) can be used to create your design. Alternately programs such as Fingermaker can make dovetail box designs. Programs such as Inkscape, PicEngrave and Potrace can convert images to STL designs.
+Designs can be downloaded from the internet as STL designs or created using (Computer Aided Design) software such as  [Fusion 360](http://stevedee.net/neat-software/fusion-360/) or [OpenSCAD](http://www.openscad.org/). Other software such as Fingermaker can make dovetail box designs. Programs such as Inkscape, PicEngrave and Potrace can convert images to STL designs.
 
 * Stage 3 Create your Gcode 
 
-Programs such as [Fusion 360](http://stevedee.net/neat-software/fusion-360/) and OpenScad will do the CAM stage (Computer Aided Manufacture) i.e. calculate tool paths and provide a simulation of the machining process. This is useful as it lets errors be detected without wasting material. They will also generate the Gcode to send to the X-Carve . The other programs above produce output in STL form that can be converted to G-code in [Easel](https://www.inventables.com/technologies/easel) (Free)*   [Fusion 360](http://stevedee.net/neat-software/fusion-360/)  or Fusion 360
+Programs such as [Fusion 360](http://stevedee.net/neat-software/fusion-360/) and OpenScad will do the CAM stage (Computer Aided Manufacture) i.e. calculate tool paths and provide a simulation of the machining process. This is useful as it lets errors be detected without wasting material. They will also generate the Gcode to send to the X-Carve . The other programs above produce output in STL form that can be converted to G-code in [Easel](https://www.inventables.com/technologies/easel) or [Fusion 360](http://stevedee.net/neat-software/fusion-360/) 
 
-* Stage 4 Use [Easel](https://www.inventables.com/technologies/easel) (Free)*   [Fusion 360](http://stevedee.net/neat-software/fusion-360/) , G-code sender or bCNC to send your G-code file to the X-carve 
+* Stage 4 Use [Easel](https://www.inventables.com/technologies/easel) or [Fusion 360](http://stevedee.net/neat-software/fusion-360/) , G-code sender or bCNC to send your G-code file to the X-carve 
 
-The open source python program bCNC  can send the G-code to the X-carve, allow the machine to be controlled by touch screen, automate tool changing, allow cameras to be integrated into display and provide real display of tool position and progress.
+The open source python program bCNC sends the G-code to the X-carve, but also allows the machine to be controlled by touch screen, automate tool changing, allow cameras to be integrated into display and provide real display of tool position and progress.
 
 * Stage 5 Set up material, tools and start position 
 
