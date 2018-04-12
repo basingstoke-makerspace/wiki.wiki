@@ -80,27 +80,29 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 ### Playing your part
 
-* We do not employ anybody, for instance, we do not employ cleaners, so play your part in keeping the place clean
-* It is important that you clean up after yourself, ideally leaving your workspace in a better condition than you found it
-* Cleanliness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a fire hazard and a slip hazard
+We do not employ anybody, for instance, we do not employ cleaners, so play your part in keeping the place clean.
+
+Cleanliness and tidiness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a fire hazard and a slip hazard.
+
+Think about the person who has to clean up at the end of the night please wash up any cups or plates you use. Also make sure that any food or drink that will go off is returned to the fridge or thrown away.
 
 ### Be Nice to People
 
-* You should strive to do things which make the environment better for others. Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills.
+Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills.
 
-* As a member you will learn a lot, please play your part in sharing what you learn with other members - the community is ‘buzziest’ when people are giving workshops / sharing tools.
+As a member you will learn a lot, please play your part in sharing what you learn with other members - the community is ‘buzziest’ when people are giving workshops / sharing tools.
 
-* A lot of the communication between the group happens on our Google Groups mailing list, (see [[Contact details]] wiki page for social media access). The google group is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
+A lot of the communication between the group happens on our Google Groups mailing list, (see [[Contact details]] wiki page for social media access). The google group is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
 
-* The makerspace is a diverse group of individuals – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. Full stop.  There is a safeguarding policy on our wiki.
+The makerspace is a diverse group of individuals – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. There is a safeguarding policy on our wiki.
 
 ###  Your possessions
 
- * We cannot take responsibility for things that you bring with you into the space
+We cannot take responsibility for things that you bring with you into the space. To date we have been very fortunate and so far have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here. 
 
-To date we have been very fortunate – and so far have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here. A convention for tools in the maker space is to use GREEN tape for tools owned by the maker space and GREEN/YELLOW tape for privately owned tools. Similarly materials that are marked with a GREEN tape can be used without asking. Materials with GREEN/YELLOW tape have been bought by individual members and should not be used without asking. 
+A convention for tools in the maker space is to use GREEN tape for tools owned by the maker space and GREEN/YELLOW tape for privately owned tools. Similarly materials that are marked with a GREEN tape can be used without asking. Materials with GREEN/YELLOW tape have been bought by individual members and should not be used without asking. 
 
-To protect personal equipment place mark with GREEN/YELLOW tape. Plastic containers should be marked with the name of the owner. 
+To protect personal equipment mark it with GREEN/YELLOW tape. Plastic containers should be also marked with the name of the owner. 
 
 ### Health and Safety
 
@@ -111,15 +113,12 @@ To protect personal equipment place mark with GREEN/YELLOW tape. Plastic contain
 ### Tools and equipment
 
    * Do not borrow tools/equipment or otherwise remove them from the premises.
-   * Do not abuse tools/equipment for purposes which they were not designed for.  Hack your projects, not the tools.
+   * Do not abuse tools/equipment for purposes which they were not designed for. 
    * If you do not know how to use a piece of equipment safely: Ask for assistance. 
    * Best advice is to stay mindful when you are using power tools. If you are at all uncertain, stop
-   * Do not use a tool that could hospitalise you whilst you are here on your own.
-   * The same thing applies to working with mains electricity
    * Be aware of the impact that your work may be having on other members
-   * If you think you might be endangering them  – stop.
-   * If you feel endangered by someone else’s work, ask them to stop, be civil and find a compromise
-   * Wear PPE - We have plenty of PPE on the shelves near the stage and there is absolutely no excuse for not using it.  Bring your own if you prefer But wear appropriate safety equipment for your activity If you see another member not using PPE, feel free to interrupt them (safely) and urge them to wear the appropriate gear
+   * If you feel endangered by someone else’s work, ask them to stop, be civil and find a compromise.
+   * Wear PPE - We have plenty of PPE on the shelves near the stage and there is absolutely no excuse for not using it.  Bring your own if you prefer But wear appropriate safety equipment for your activity.
 
 ***
 
@@ -148,13 +147,16 @@ Describe the operation of the internal card access system. [Demonstrate]
 ### Inside internal door
 
 Member notice board with member pictures (see wiki [[Privacy]])
-Point out emergency lights. The two fire exits are the door you have just entered and the door beyond the bar to the left. Light switch locations are just round the left corner of the wall as you enter. Kitchen lights can be reached from the front left of the bar, the bar lights are switched from the front right of the bar.
 
-Fire extinguisher location are on the floor near the light switch and underneath the laser cutter (CO2).
-The first aid box is in the centre of the bar.
+The two emergency fire exits are the door you have just entered and the door beyond the bar to the left. Light switch locations are just round the left corner of the wall as you enter. Point out emergency lights.
+
+Kitchen lights can be reached from the front left of the bar, the bar lights are switched from the front right of the bar.
+
+Two water-based fire extinguishers (not for use on electrical fires) are located on the floor near the light switch and a (CO2) fire extinguisher can be found opposite next to the laser cutter 
+
+A first aid box is in the centre of the bar. There are plasters, bandages etc. – all the things that you would expect.
 
 The key for the cupboard with the electricity meters and fuses, is the key with a large metal plate hanging on the bar. 
-[Demonstrate fire alarm]
 
 ### General Overview of Makerspace
 
@@ -163,66 +165,63 @@ On the opposite wall is the laser cutter, 3D printers, lathes and tools. The sta
 
 ### Internet access
 
-We have a network with internet access available by wifi, wired connections are available behind the bar, an in the centre of both long walls.  The wifi password (also used for Linux computer's password) can be found on the whiteboard in the electronics section. 
+We have a network with internet access available by wifi, with wired connections available behind the bar, an in the centre of both long walls.  The wifi password (also used for Linux computer's password) can be found on the whiteboard in the electronics section. 
 
 ### Kitchen area
 
-Please keep clean. There is a kettle in the kitchen and at the end of the bar. Please do not leave milk or food overnight in the makerspace, place it in cupboards or in the fridge. 
+Please keep clean. There is a kettle in the kitchen and at the end of the bar. Please do not leave milk or food overnight in the makerspace, place it in cupboards or in the fridge. There is no hot water available in the makerspace, boil a kettle if you need hot water.
 
 ### Behind Bar area
 
-This is the area that we store equipment donated for the use of any member. Please ask before removing any thing from the makerspace. A green maker on tools or materials indicates makerspace owned tools for general use. All instruments have asset numbers and more information can be obtained by using a phone to access the QR code. 
+This is the area that we store equipment donated for the use of any member. Please ask before removing any thing from the makerspace. A green maker on tools or materials indicates makerspace owned tools for general use. All instruments have asset numbers and more information can be obtained by using a phone to access the QR code. Wood with GREEN markers can be used for any project without asking. GREEN/YELLOW marking means that material is owned by an individual member.
+
 The yellow door to the region behind the bar must be kept locked. This space is prohibited as there is no exit in the event of a fire.   
 
+### Long wall to the left of the stage (laser cutter, 3D printers Vinyl cutter,  and X-Carve)
+
+
+This is a metal lathe. There is an emergency stop button. We ask members not to use it unless they have had a familiarisation session (ask Eric) and demonstrated their competence.
+
+We can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine   
+
+Here, to the left of the lathe, is the PPE equipment [point] If the PPE equipment is not immediately obvious check the bookshelf opposite – do not use the lathe without PPE.
+ 
 ### Left of stage area, (wood lathe, tools and milling area)
 
+You can find more information on all makerspace equipment by looking on the wiki or by using the QR code on your phone.
 
-To your left there are a wide variety of tools, typically things that you might have at home or be able to buy at a DIY store They are smaller than some of the other tools, yet still pose a hazard
+**Laser cutter**
 
-Please make sure you know how to use them
+**3D printers**
 
-There are also  more exotic tools – things like milling machines, wood-turning equipment and a wide range of different ways of removing digits
+**Vinyl Cutter**
 
-If you do not know how to use them, we have members that can show you how.
+**X-Carve**
 
-On the back of the door, there are eye-baths in case you get something in your eye
+**Desktop lathe**
+To your left there are a wide variety of tools, typically things that you might have at home or be able to buy at a DIY store They are smaller than some of the other tools, yet still pose a hazard. Please make sure you know how to use them
 
-There is a bleeding control kit – we have a member that is also a paramedic, who will be happy to give you advanced first aid training if you would like
+There are also  more exotic tools – things like milling machines, wood-turning equipment and a wide range of different ways of removing digits. If you do not know how to use them, we have members that can show you how. 
 
-On the top shelf, there are cold-presses in case you take a knock
+### Stage area (photography area)
 
-In the pouch, there are plasters, bandages etc – all the things that you would expect to see in a first aid kit 
+This is an area for photography with changeable backdrops and pull down paper backdrop. 
 
-**In workshop, by chemical store**
+### Central space (general work area)
 
-Here is the chemical store – it contains strong acids, strong alcohols (not for drinking) and solvents
+This area has two work benches. Tools are stored at both sides of the stage. Please clean up after you have used the general work area.
 
-Everything in the cupboard is (a) labelled, and (b) recorded on a register
+### To the right of the stage (User storage, bookshelves)
 
-This is so that if there was ever a fire, we would be able to tell the fire brigade exactly what is in the cupboard so that they could take precautions
-
-If you bring some chemicals in, please ensure that they are added to the register
-
-If you are ensure how to use a chemical, read the label and research on the internet – it will tell you what precautions you need to take
-
- We are not licensed to store toxins or explosive pre-cursors – this includes chemicals such as higher concentrations of hydrogen peroxide. Please do not bring such chemicals into the space
+This is a storage area for ladders and other tall items. You can store personal equipment in the cupboards to the right of the stage. (remember mark with GREEN/YELLOW tape and your name).
 
 
-**In workshop, by lathe**
+WE do not currently have a chemical store – any strong acids, strong alcohols (not for drinking) and solvents must be stored in clear view on the top shelf of left book case. Everything must be  (a) clearly labelled, and (b) recorded on the chemical register on the wiki. This is so that if there was ever a fire, we would be able to tell the fire brigade exactly what is in the cupboard so that they could take precautions. If you bring some chemicals in, please ensure that they are added to the register
 
-This is the metal lathe. It has three-phase power, and is a powerful high-precision machine
+If you are ensure how to use a chemical, read the label and research on the internet – it will tell you what precautions you need to take. We are not licensed to store toxins or explosive pre-cursors – this includes chemicals such as higher concentrations of hydrogen peroxide. Please do not bring such chemicals into the space
 
-[Point at and explain the yellow signs above the lathe]
-
-There is an emergency stop button
-
-We ask members not to use it unless they have had a familiarisation session and demonstrated their competence
-
-We can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine
 
  
-
-Here, to the left of the lathe, is the PPE equipment [point] – use it 
 
 In workshop, at fire exit
 
