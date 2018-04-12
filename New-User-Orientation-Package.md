@@ -23,11 +23,11 @@ The wiki is the first place to look if you need any information about [[Our Make
 ### Contact us 
 * Google group: [[https://groups.google.com/forum/#!forum/bsk-makerspace]], free for anyone to join.
 
-*  Website :  [[http://www.basingstokemakerspace.org.uk]] 
-*     Wiki :  [[https://github.com/basingstoke-makerspace/wiki/wiki]]
+* Website  :  [[http://www.basingstokemakerspace.org.uk]] 
+* Wiki     :  [[https://github.com/basingstoke-makerspace/wiki/wiki]]
 * Facebook :  [[https://www.facebook.com/BasingstokeMakerspace]]
-*  Twitter :  [[https://twitter.com/BSK_Makerspace/]]
-*  Meetup  :  [[https://www.meetup.com/Basingstoke-Makerspace/]]
+* Twitter  :  [[https://twitter.com/BSK_Makerspace/]]
+* Meetup   :  [[https://www.meetup.com/Basingstoke-Makerspace/]]
 * Instagram:  [[https://www.instagram.com/basingstokemakerspace/]]
 * Discord  :  [[https://discord.gg/vmXYJDw]] for text/voice chat
 * Email    :  admin@basingstokemakerspace.org.uk or ring +447469 770833 to contact a Director
