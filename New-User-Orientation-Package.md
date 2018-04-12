@@ -24,7 +24,7 @@ The wiki is the first place to look if you need any information about [[Our Make
 * Google group: [[https://groups.google.com/forum/#!forum/bsk-makerspace]], free for anyone to join.
 
 *  Website :  [[http://www.basingstokemakerspace.org.uk]] 
-*     Wiki :  [[https://github.com/basingstoke-makerspace/wiki/wiki](https://github.com/basingstoke-makerspace/wiki/wiki)
+*     Wiki :  [[https://github.com/basingstoke-makerspace/wiki/wiki]]
 * Facebook :  [[https://www.facebook.com/BasingstokeMakerspace]]
 *  Twitter :  [[https://twitter.com/BSK_Makerspace/]]
 *  Meetup  :  [[Meetup|https://www.meetup.com/Basingstoke-Makerspace/]]
