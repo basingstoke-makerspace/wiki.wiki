@@ -18,21 +18,19 @@ The makerspace now occupies the rear half of Maritime House, 65, New Rd, Basings
 
 ### The makerspace wiki
 
-The wiki is the first place to look if you need any information about [[Our Makerspace]] or the wider [[Makerspace Community]] . The [[Home]] page can be reached by clicking on the Makerspace icon to the right of any page. Look at our [[Activities and Projects]] and new [[Project Suggestions...]] to see the sort of things we can do. You can help by adding to these pages (see [[How to edit this wiki?]] ). Social media links other than this wiki can be found on the [[Contact details]] page.
+The wiki is the first place to look if you need any information about [[Our Makerspace]] or the wider [[Makerspace Community]] . The [[Home]] page can be reached by clicking on the Makerspace icon to the right of any page. Look at our [[Activities and Projects]] and new [[Project Suggestions...]] to see the sort of things we can do. You can help by adding to these pages (see [[How to edit this wiki?]] ). Social media links other than this wiki can be found on the [[Contact details]] page of the wiki.
 
-### Primary contact is our [[Google group|https://groups.google.com/forum/#!forum/bsk-makerspace]], free for anyone to join.
+### Contact us 
+* Google group: [[https://groups.google.com/forum/#!forum/bsk-makerspace]], free for anyone to join.
 
-* Website: [[http://www.basingstokemakerspace.org.uk]] 
-* Basingstoke Makerspace Wiki: [https://github.com/basingstoke-makerspace/wiki/wiki](https://github.com/basingstoke-makerspace/wiki/wiki)
-* Join [[our Discord channel|https://discord.gg/vmXYJDw]] for text/voice chat
-* Email admin@basingstokemakerspace.org.uk or ring +447469 770833 to contact a Director
-
-### Social Media
-For spreading the word and showing examples, please direct discussions to the Google group.
-* [[Facebook|https://www.facebook.com/BasingstokeMakerspace]]
-* [[Twitter|https://twitter.com/BSK_Makerspace/]]
-* [[Meetup|https://www.meetup.com/Basingstoke-Makerspace/]]
-* [[Instagram|https://www.instagram.com/basingstokemakerspace/]]
+*  Website :  [[http://www.basingstokemakerspace.org.uk]] 
+*     Wiki :  [[https://github.com/basingstoke-makerspace/wiki/wiki](https://github.com/basingstoke-makerspace/wiki/wiki)
+* Facebook :  [[https://www.facebook.com/BasingstokeMakerspace]]
+*  Twitter :  [[https://twitter.com/BSK_Makerspace/]]
+*  Meetup  :  [[Meetup|https://www.meetup.com/Basingstoke-Makerspace/]]
+* Instagram:  [[Instagram|https://www.instagram.com/basingstokemakerspace/]]
+* Discord  :  [[https://discord.gg/vmXYJDw]] for text/voice chat
+* Email    :  admin@basingstokemakerspace.org.uk or ring +447469 770833 to contact a Director
 
 ### The wider maker community
 
@@ -44,9 +42,6 @@ Support for our makerspace has come in many forms from [[Donated equipment]], to
 * [Oxford Hackspace](https://oxhack.org/) 
 * [SoMakeIt - Southampton](https://www.somakeit.org.uk/) 
 * [Swindon Makerspace](https://www.swindon-makerspace.org/)
-
-### Info on makerspaces
-
 * [Makerspaces in England](https://www.gov.uk/government/publications/libraries-and-makerspaces/libraries-and-makerspaces)
 * [Data on UK makerspaces](https://www.nesta.org.uk/uk-makerspaces-data)
 * [Hackspace foundation](https://www.hackspace.org.uk/)
