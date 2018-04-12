@@ -12,6 +12,64 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 
 A dust boot not only avoids working in a fog of potentially dangerous dust but also results in a much cleaner milled surface. The time taken to mill an object can be reduced by first making a roughing pass. The replacement tool needs to be positioned exactly in three directions. An auto centre tool and suitable software routines can cut milling time considerably. The device also includes a 3W laser cutter and a pen support.
 
+# CNC relevant software
+
+<table>
+<tbody>
+
+<tr>
+<td>
+
+*   [Easel](https://www.inventables.com/technologies/easel) (Free)*   [Fusion 360](http://stevedee.net/neat-software/fusion-360/) (Free)
+*   [OpenSCAD](http://www.openscad.org/)(Free)
+*   [CAD/CAM](http://stevedee.net/other-cadcam/) (Free/Comm)
+*   [PicEngrave](https://www.picengrave.com/) (Demo Free)
+*   [Fingermaker](http://www.tailmaker.net/box-joints.html)(Demo Free)
+*   [Potrace](http://potrace.sourceforge.net/) (Free)
+*   [Mesh mixer](http://www.meshmixer.com/) (Free)
+*   [MeshLab](http://www.meshlab.net/)(Free)
+*   [Inkscape](https://inkscape.org/en/) (Free)
+*   [Blender](http://stevedee.net/blender/) (Free)
+*   [Dmap2gcode](http://www.scorchworks.com/Dmap2gcode/dmap2gcode.html)(Free)
+*   [F-Engrave](http://www.scorchworks.com/Fengrave/fengrave.html)(Free)
+*   [Gcode ripper](http://www.scorchworks.com/Gcoderipper/gcoderipper.html) (free)
+*   [UGS & UGCS](https://winder.github.io/ugs_website/) (Free)
+*   [bCNC](https://github.com/vlachoudis/bCNC/wiki) (Free)
+*   [Gcode commenter](http://www.buildlog.net/cnc_laser/cnc/gcode_comment.html)(Free)
+*   [Gear design](http://woodgears.ca/gear_cutting/template.html) (Free)
+*   [Triquetra 3D touch probe](https://triquetra-cnc.com/)
+</td>
+
+<td>
+
+*   CAD/CAM program. 
+*   Programmable parametric CAD 
+*   Other CAD/CAM programs 
+*   Image engraving 
+*   Box Joints (also see Tailmaker) 
+*   Tracing a bitmap into a smooth image 
+*   Fix 3D meshes (has 3D print capabilities) 
+*   Good mesh editor for fixing problems 
+*   Vector image editor program .SVG files 
+*   Incredible 3D generator. 
+*   Depth maps to G-code to drive X-Carve 
+*   Generates G-code for Engraving/Carving. 
+*   Read, scale, rotate, split, wrap Gcode 
+*   X-Carve dedicated CAD/CAM 
+*   G-Code Senders 
+*   Best G-code sender to drive the X-Carve 
+*   Online G-code commenter 
+*   Wooden gear design 
+*   Commercial touch plate
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+
 ## Risk assessment
 
 * This machine can move without warning
@@ -21,8 +79,8 @@ A dust boot not only avoids working in a fog of potentially dangerous dust but a
 ## Six steps to operate the X-Carve
 
 1. [[Open Easel to set up the X-Carve]] 
-2. [[Create your Design]]
-3. [[Create and check G-code commands to operate the X-Carve]]
+2. [[Create your Design]] 
+3. [[Convert image to STL form or convert your design to G-code commands to operate the X-Carve]]
 4. [[Use Easel, G-code sender or bCNC to send your G-code file to the X-carve]]
 5. [[Set up material, tools and start position]] 
 6. [[Start machining, drawing or laser cut/etching]]
@@ -32,11 +90,20 @@ A dust boot not only avoids working in a fog of potentially dangerous dust but a
 
 **More complicated projects**
 
-* Easel is used only to set up the machine (stage 1).  
+* Stage 1   Set up the machine 
+Easel or the bCNC G-code sender is used  to set up the machine 
 
-* CAD (Computer Aided Design), CAM (Computer Aided Manufacture) and G-Code creation(stage 2 & 3) can be carried out in [[Fusion 360]], a professional package, free to makers, that allows you to design your item, calculate tool paths and provide a simulation of the machining process. This is useful as it lets errors be detected without wasting material. Other programs can also be used to generate the design
+* Stage 2 Create your design. 
+CAD (Computer Aided Design) software such as  Fusion 360 is used to create the design or other software such as [[Fusion 360]] or [[OpenScad]]] can be used to create your design. Alternately programs such as Fingermaker can make dovetail box designs. Programs such as Inkscape, PicEngrave and Potrace can convert images to STL designs.
 
-* The open source python program bCNC (stage 4,5,6)  can send the G-code to the X-carve, allow the machine to be controlled by touch screen, automate tool changing, allow cameras to be integrated into display and provide real display of tool position and progress.
+* Stage 3 Create your Gcode 
+Programs such as Fusion 360 and OpenScad will do the CAM stage (Computer Aided Manufacture) i.e. calculate tool paths and provide a simulation of the machining process. This is useful as it lets errors be detected without wasting material. They will also generate the Gcode to send to the X-Carve . The other programs above produce output in STL form that can be converted to G-code in Easel or Fusion 360
 
+* Stage 3 Use Easel, G-code sender or bCNC to send your G-code file to the X-carve 
 
+The open source python program bCNC  can send the G-code to the X-carve, allow the machine to be controlled by touch screen, automate tool changing, allow cameras to be integrated into display and provide real display of tool position and progress.
+* Stage 4. [[Use Easel, G-code sender or bCNC to send your G-code file to the X-carve]]
 
+* Stage 5 [[Set up material, tools and start position]] 
+
+* Stage 6 [[Start machining, drawing or laser cut/etching]]
