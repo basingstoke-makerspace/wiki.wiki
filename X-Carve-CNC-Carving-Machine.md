@@ -20,12 +20,12 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 *   [Fusion 360](http://stevedee.net/neat-software/fusion-360/) (Free)
 *   [OpenSCAD](http://www.openscad.org/)(Free)
 *   [CAD/CAM](http://stevedee.net/other-cadcam/) (Free/Comm)
-*   [PicEngrave](https://www.picengrave.com/) (Demo Free)
 *   [Fingermaker](http://www.tailmaker.net/box-joints.html)(Demo Free)
+*   [PicEngrave](https://www.picengrave.com/) (Demo Free)
 *   [Potrace](http://potrace.sourceforge.net/) (Free)
+*   [Inkscape](https://inkscape.org/en/) (Free)
 *   [Mesh mixer](http://www.meshmixer.com/) (Free)
 *   [MeshLab](http://www.meshlab.net/)(Free)
-*   [Inkscape](https://inkscape.org/en/) (Free)
 *   [Blender](http://stevedee.net/blender/) (Free)
 *   [Dmap2gcode](http://www.scorchworks.com/Dmap2gcode/dmap2gcode.html)(Free)
 *   [F-Engrave](http://www.scorchworks.com/Fengrave/fengrave.html)(Free)
@@ -75,12 +75,12 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 
 ## Six steps to operate the X-Carve - Simple method
 
-1. Open Easel to set up the X-Carve 
-2. Create your Design 
-3. Convert image to STL form or convert your design to G-code commands to operate the X-Carve
-4. Use Easel, G-code sender or bCNC to send your G-code file to the X-carve
-5. Set up material, tools and start position 
-6. Start machining, drawing or laser cut/etching
+1. Open Easel to set up the X-Carve. 
+2. Create your design. 
+3. Convert image to STL form or convert your design to G-code commands to operate the X-Carve.
+4. Use Easel, G-code sender or bCNC to send your G-code file to the X-carve.
+5. Set up material, tools and start position. 
+6. Start machining, drawing or laser cut/etching.
 
  
 * [Easel](https://www.inventables.com/technologies/easel) is a web-based program by Inventables  (the makers of the X-Carve) that will lead you through the entire six stage process.
@@ -90,19 +90,20 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 
 * Stage 1   Set up the machine 
 
-[Easel](https://www.inventables.com/technologies/easel)  or the bCNC G-code sender is used  to set up the machine 
+[Easel](https://www.inventables.com/technologies/easel)  or [bCNC](https://github.com/vlachoudis/bCNC/wiki) is used  to set up the machine 
 
 * Stage 2 Create your design. 
 
-Designs can be downloaded from the internet as STL designs or created using (Computer Aided Design) software such as  [Fusion 360](http://stevedee.net/neat-software/fusion-360/) or [OpenSCAD](http://www.openscad.org/). Other software such as Fingermaker can make dovetail box designs. Programs such as Inkscape, PicEngrave and Potrace can convert images to STL designs.
+Designs can be downloaded from the internet as STL designs or created using (Computer Aided Design) software such as  [Fusion 360](http://stevedee.net/neat-software/fusion-360/) or [OpenSCAD](http://www.openscad.org/). Other software such as [Fingermaker](http://www.tailmaker.net/box-joints.html) can make dovetail box designs. Programs such as  [PicEngrave](https://www.picengrave.com/), [Potrace](http://potrace.sourceforge.net/) and [Inkscape](https://inkscape.org/en/)
+ can convert images to STL designs.
 
 * Stage 3 Create your Gcode 
 
 Programs such as [Fusion 360](http://stevedee.net/neat-software/fusion-360/) and OpenScad will do the CAM stage (Computer Aided Manufacture) i.e. calculate tool paths and provide a simulation of the machining process. This is useful as it lets errors be detected without wasting material. They will also generate the Gcode to send to the X-Carve . The other programs above produce output in STL form that can be converted to G-code in [Easel](https://www.inventables.com/technologies/easel) or [Fusion 360](http://stevedee.net/neat-software/fusion-360/) 
 
-* Stage 4 Use [Easel](https://www.inventables.com/technologies/easel) or [Fusion 360](http://stevedee.net/neat-software/fusion-360/) , G-code sender or bCNC to send your G-code file to the X-carve 
+* Stage 4 Use [Easel](https://www.inventables.com/technologies/easel) or [Fusion 360](http://stevedee.net/neat-software/fusion-360/) , G-code sender or [bCNC](https://github.com/vlachoudis/bCNC/wiki) to send your G-code file to the X-carve 
 
-The open source python program bCNC sends the G-code to the X-carve, but also allows the machine to be controlled by touch screen, automate tool changing, allow cameras to be integrated into display and provide real display of tool position and progress.
+The open source python program [bCNC](https://github.com/vlachoudis/bCNC/wiki) sends the G-code to the X-carve, but also allows the machine to be controlled by touch screen, automate tool changing, allow cameras to be integrated into display and provide real display of tool position and progress.
 
 * Stage 5 Set up material, tools and start position 
 
