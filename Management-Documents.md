@@ -4,7 +4,7 @@ Basingstoke Makerspace is a [limited non-profit company](https://beta.companiesh
 
 * **Directors** from in April 2016 are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] 
 * **Person appointed to chair** meetings of the directors: [[Nigel]]?
-* **[[Article of incorporation]]**
+* **[[Articles of Association]]**
 * **[Company house information](https://beta.companieshouse.gov.uk//application-pdf.pdf)**
 * **The Governance System** used is this section of the wiki, documents and  management decisions also archived on Kahootz
 * **Directors register of names and addresses** of the members is stored on Kahootz.
