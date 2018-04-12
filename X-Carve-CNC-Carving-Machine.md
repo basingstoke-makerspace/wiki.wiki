@@ -78,12 +78,12 @@ A dust boot not only avoids working in a fog of potentially dangerous dust but a
 
 ## Six steps to operate the X-Carve
 
-1. [[Open Easel to set up the X-Carve]] 
-2. [[Create your Design]] 
-3. [[Convert image to STL form or convert your design to G-code commands to operate the X-Carve]]
-4. [[Use Easel, G-code sender or bCNC to send your G-code file to the X-carve]]
-5. [[Set up material, tools and start position]] 
-6. [[Start machining, drawing or laser cut/etching]]
+1. Open Easel to set up the X-Carve 
+2. Create your Design 
+3. Convert image to STL form or convert your design to G-code commands to operate the X-Carve
+4. Use Easel, G-code sender or bCNC to send your G-code file to the X-carve
+5. Set up material, tools and start position 
+6. Start machining, drawing or laser cut/etching
 
 **Simple projects** 
 * Easel is a web-based program by Inventables  (the makers of the X-Carve) that will Lead you through the entire six stage process.
@@ -102,8 +102,8 @@ Programs such as Fusion 360 and OpenScad will do the CAM stage (Computer Aided M
 * Stage 3 Use Easel, G-code sender or bCNC to send your G-code file to the X-carve 
 
 The open source python program bCNC  can send the G-code to the X-carve, allow the machine to be controlled by touch screen, automate tool changing, allow cameras to be integrated into display and provide real display of tool position and progress.
-* Stage 4. [[Use Easel, G-code sender or bCNC to send your G-code file to the X-carve]]
+* Stage 4. Use Easel, G-code sender or bCNC to send your G-code file to the X-carve
 
-* Stage 5 [[Set up material, tools and start position]] 
+* Stage 5 Set up material, tools and start position 
 
-* Stage 6 [[Start machining, drawing or laser cut/etching]]
+* Stage 6 Start machining, drawing or laser cut/etching
