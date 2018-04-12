@@ -21,8 +21,7 @@ The makerspace now occupies the rear half of Maritime House, 65, New Rd, Basings
 The wiki is the first place to look if you need any information about [[Our Makerspace]] or the wider [[Makerspace Community]] . The [[Home]] page can be reached by clicking on the Makerspace icon to the right of any page. Look at our [[Activities and Projects]] and new [[Project Suggestions...]] to see the sort of things we can do. You can help by adding to these pages (see [[How to edit this wiki?]] ). Social media links other than this wiki can be found on the [[Contact details]] page of the wiki.
 
 ### Contact us 
-* Google group: [[https://groups.google.com/forum/#!forum/bsk-makerspace]], free for anyone to join.
-
+* Google group: [[https://groups.google.com/forum/#!forum/bsk-makerspace]], non-members welcome
 * Website  :  [[http://www.basingstokemakerspace.org.uk]] 
 * Wiki     :  [[https://github.com/basingstoke-makerspace/wiki/wiki]]
 * Facebook :  [[https://www.facebook.com/BasingstokeMakerspace]]
