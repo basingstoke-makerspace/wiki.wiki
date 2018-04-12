@@ -76,7 +76,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
  * <div id="Rule 4"> Rule 4 - Contribute to the objectives of the Makerspace </div>
  * <div id="Rule 5"> Rule 5 - Do not place an unwelcome burden of any kind on any individual or organisation, </div>
  * <div id="Rule 6"> Rule 6 - Leave the Makerspace and its occupants in a better situation than you found them. </div>
- * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members have the final decision on all issues.</div>
+ * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members, have the final decision on all issues.</div>
 
 ### Playing your part
 
@@ -112,13 +112,14 @@ To protect personal equipment mark it with GREEN/YELLOW tape. Plastic containers
 
 ### Tools and equipment
 
+   * You can find further information on all makerspace equipment on the wiki or by using the QR code on your phone.
    * Do not borrow tools/equipment or otherwise remove them from the premises.
    * Do not abuse tools/equipment for purposes which they were not designed for. 
    * If you do not know how to use a piece of equipment safely: Ask for assistance. 
    * Best advice is to stay mindful when you are using power tools. If you are at all uncertain, stop
    * Be aware of the impact that your work may be having on other members
    * If you feel endangered by someone else’s work, ask them to stop, be civil and find a compromise.
-   * Wear PPE - We have plenty of PPE on the shelves near the stage and there is absolutely no excuse for not using it.  Bring your own if you prefer But wear appropriate safety equipment for your activity.
+   * Wear PPE - We store PPE on the shelves near the stage and there is absolutely no excuse for not using it.  Bring your own if you prefer, but wear appropriate safety equipment for your activity.
 
 ***
 
@@ -130,7 +131,7 @@ I will now take you on a brief tour of the space and point out some of the hazar
 
 We share the front door with a charity for the homeless. (Note sign on charity door made by our vinyl cutter). It is likely that you may get homeless people at the front door. Do not let anybody asking for the charity into the makerspace.
 
-If there are no staff available at the charity, explain that the staff are often not available and that the walk in sessions are Monday and Wednesday See times on poster visible from outside the building. If their need is urgent point out the telephone number for the charity in red pen visible from the outside of the building. 
+If there are no staff available at the charity, explain that the staff are often not available and that the walk in sessions are Monday and Wednesday (See times on poster visible from outside the building). If their need is urgent point out the telephone number for the charity in red pen visible from the outside of the building. 
 
 Members have 24/7 access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety. Take reasonable precautions such as telling somebody that you will be working alone. 
 
@@ -166,7 +167,6 @@ The Member notice board with member pictures (see wiki [[Privacy]]) can be seen 
 The space is essentially one room. The bar area at one end and the stage area at the other.
 On the opposite wall is the laser cutter, 3D printers, lathes and tools. The stage is set up as a photographic studio. To the right of the stage is a storage area for member equipment, book shelf etc. the near wall is set up for electronics, Arduino and Raspberry Pi projects. The conference table and chairs occupy the carpeted area and the open area in front of the stage is used as a general workspace with mobile workbenches. The area in front of the conference table includes a Linux internet machine, Sony TV and table with promotional items. A clock can be found above the bar.
 
-
 ### Internet access
 
 We have a network with internet access available by wifi, with wired connections available behind the bar, an in the centre of both long walls.  The wifi password (also used for Linux computer's password) can be found on the whiteboard in the electronics section. 
@@ -179,25 +179,41 @@ Please keep clean. There is a kettle in the kitchen and at the end of the bar. P
 
 This is the area that we store equipment donated for the use of any member. Please ask before removing any thing from the makerspace. A green maker on tools or materials indicates makerspace owned tools for general use. All instruments have asset numbers and more information can be obtained by using a phone to access the QR code. Wood with GREEN markers can be used for any project without asking. GREEN/YELLOW marking means that material is owned by an individual member.
 
+The shelves are organised so that similar items are broadly in one place, power supplies in on one box similar cables are grouped together, 19" rack equipment in one area together, good quality wood in one place etc. It is in all our interest to keep this area tidy so that we can easily find the things we want.
+
 The yellow door to the region behind the bar must be kept locked. This space is prohibited as there is no exit in the event of a fire.   
 
-### Long wall to the left of the stage (laser cutter, 3D printers, Vinyl cutter and X-Carve)
+### Long wall to the left of the stage (Fire exit, laser cutter, 3D printers, Vinyl cutter  X-Carve)
 
-This is a metal lathe. There is an emergency stop button. We ask members not to use it unless they have had a familiarisation session (ask Eric) and demonstrated their competence. In general, we can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine   
+**Fire exit**
+
+
+**laser cutter**
+**3D printers**
+**Vinyl cutter**
+
+
+
+**Desktop lathe**
+
+There is an emergency stop button. We ask members not to use it unless they have had a familiarisation session (ask Eric) and demonstrated their competence. In general, we can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine   
 
 In the area of the lathe, is the PPE equipment [point] If the PPE equipment is not immediately obvious check the bookshelf opposite – do not use the lathe without PPE.
- 
-### Left of stage area, (wood lathe, tools and milling area)
 
-You can find more information on all makerspace equipment by looking on the wiki or by using the QR code on your phone.
+**Variable Speed Scroll Saw**
+
+
+**X-Carve**
+
+
+ 
+### Left of stage area, (Wood lathe, tools and milling area)
 
 **Wood Lathe**
 
 **Tools**
 
 **Milling machine**
-
-
 
 ### Stage area (photography area)
 
@@ -222,6 +238,10 @@ You are welcome to borrow any of the books in the bookshelf. Please remember to 
 The electronics area is set up to work on electronics , arduino and Raspberry Pi projects. If you need help as for it or look on the wiki or follow the QR code with your phone.
 
 There is a network connection if required
+
+### Carpet area (Sony TV, internet Linux machine, Chairs and Conference table and promotional materials.
+
+
 
 
  
