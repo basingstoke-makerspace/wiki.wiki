@@ -98,11 +98,13 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
  * We cannot take responsibility for things that you bring with you into the space
 
-To date we have been very fortunate – and so far have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here .There are some guidelines on bringing things into the space on the wiki – please read them
+To date we have been very fortunate – and so far have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here. A convention for tools in the maker space is to use GREEN tape for tools owned by the maker space and GREEN/YELLOW tape for privately owned tools. Similarly materials that are marked with a GREEN tape can be used without asking. Materials with GREEN/YELLOW tape have been bought by individual members and should not be used without asking. 
+
+To protect personal equipment place mark with GREEN/YELLOW tape. Plastic containers should be marked with the name of the owner. 
 
 ### Health and Safety
 
-* The most important point in this whole induction is this – you are responsible for your own health and safety whilst you are here at the space
+* The most important point made in this whole induction is safety – you are responsible for your own health and safety whilst you are here at the space
 
 * We have some insurance, which fortunately has not been tested, and we hope it never will. However, if there was a serious incident here, it is likely that we would have to close the space down, and all of the effort that has been put into making this happen so far would be lost. Taking responsibility for your Health and Safety while you are here is essential for the continuation of the makerspace.
 
