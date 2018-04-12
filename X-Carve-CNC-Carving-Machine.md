@@ -92,7 +92,7 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 
 [Easel](https://www.inventables.com/technologies/easel)  or [bCNC](https://github.com/vlachoudis/bCNC/wiki) is used  to set up the machine 
 
-**Stage 2 Create your design. **
+**Stage 2 Create your design**.
 
 Designs can be downloaded from the internet as STL designs or created using (Computer Aided Design) software such as  [Fusion 360](http://stevedee.net/neat-software/fusion-360/) or [OpenSCAD](http://www.openscad.org/). Other software such as [Fingermaker](http://www.tailmaker.net/box-joints.html) can make dovetail box designs. Programs such as  [PicEngrave](https://www.picengrave.com/), [Potrace](http://potrace.sourceforge.net/) and [Inkscape](https://inkscape.org/en/)
  can convert images to STL designs.
