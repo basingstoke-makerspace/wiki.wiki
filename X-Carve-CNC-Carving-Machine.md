@@ -8,7 +8,7 @@
  
 There is an optimum speed for the milling bit where each pass of the cutting edge removes the correct amount of material without heating the tool up too much or blunting the blade The De-Walt router has adjustable speed but even the slowest speed is well above this optimum. Thus, the steppers need to be operated at maximum speed, or external control of the De-Walt speed fitted.
 
-The X-Carve manufactured by Inventables has a strong maker community that provide regular suggestions for upgrades. This machine has a laser upgrade consisting of a 2.8W laser with a constant current driver. This allows the X-carve to engrave wood, leather, acrylics, and many other materials.  It can cut thin and non-dense woods like Balsa, Basswood, thin plywood, foam and plastics.
+The X-Carve manufactured by Inventables has a strong maker community that provide regular suggestions for upgrades. This machine has a laser upgrade consisting of a 2.8W laser with a constant current driver. This allows the X-carve to engrave wood, leather, acrylics, and many other materials.  It can cut thin and non-dense woods like Balsa, Basswood, thin plywood, foam and plastics. See here for [example projects.](https://www.inventables.com/projects)
 
 A dust boot not only avoids working in a fog of potentially dangerous dust but also results in a much cleaner milled surface. The time taken to mill an object can be reduced by first making a roughing pass. The replacement tool needs to be positioned exactly in three directions. An auto centre tool and suitable software routines can cut milling time considerably. The device also includes a 3W laser cutter and a pen support.
 
