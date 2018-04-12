@@ -86,6 +86,8 @@ Cleanliness and tidiness is a Health and Safety issue. If we have a build-up of 
 
 Think about the person who has to clean up at the end of the night please wash up any cups or plates you use. Also make sure that any food or drink that will go off is returned to the fridge or thrown away.
 
+There are various vacuum cleaners around the space – which you can use to hoover up any dust that you make.  
+
 ### Be Nice to People
 
 Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills.
@@ -187,8 +189,10 @@ The yellow door to the region behind the bar must be kept locked. This space is 
 
 **Fire exit**
 
+Her is the other fire exit. {Demonstrate opening Door]The meeting place is to the left and then turn immediately right up the side of the building to the rear of the makerspace and congregate at the pavement. Only If it is safe make your way to the front of the building, if not remain at the rear. 
 
 **laser cutter**
+
 **3D printers**
 **Vinyl cutter**
 
@@ -245,9 +249,9 @@ There is a network connection if required
 
 
  
+### Finally
 
 
-And then finally,  there are various vacuum cleaners around the space – which you can use to hoover up any dust that you make.  Please clear up all of the dust that you make before you leave.
 
 Any Questions?
 
