@@ -6,7 +6,7 @@ Note: Currently this is an incomplete draft
 * Steve Hawtin
 * Ben Norris
 * Kevin Roche
-* Eric Rowan
+* Eric Rowen
 * Alex Salmon
 
 ## Agenda
