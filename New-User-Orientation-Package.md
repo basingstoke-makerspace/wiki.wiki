@@ -50,7 +50,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
  
 * **Directors** from April 2016 are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] 
 * **Person appointed to chair** meetings of the directors: [[Nigel]] 
-* **[[Article of incorporation]]**
+* **[[Articles of Association]]**
 * **[Company house information](https://beta.companieshouse.gov.uk//application-pdf.pdf)**
 * **The Governance System** used is the makerspace wiki, documents and all management decisions are also archived on Kahootz
 * **The register of names and addresses** of the members is stored on Kahootz accessible by directors only.
