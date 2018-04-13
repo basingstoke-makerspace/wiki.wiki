@@ -6,6 +6,7 @@ We would especially like to thank all that have [[Donated equipment]] to the Mak
 
 * Makerspace Information
    * [[New User Orientation Package]]
+   * [[What to do in an Emergency]]
    * [[Members]]
    * [[Makerspace Rules (draft)]]
    * [[Logo and Stationery]] 
