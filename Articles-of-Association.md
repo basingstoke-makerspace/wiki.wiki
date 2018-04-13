@@ -1,4 +1,4 @@
-**Note** This is an easy to read OCR version of the Articles. if you want to look at the original follow [this link](https://beta.companieshouse.gov.uk/company/10742431/filing-history) to download the incorporation pdf directly from Companies House  
+**Note** This is an easy to read OCR version of the Articles. if you want to look at the original follow **[this link](https://beta.companieshouse.gov.uk/company/10742431/filing-history)** to download the incorporation pdf directly from Companies House  
 
 * **The Association** means Basingstoke Makerspace.
 * **Address** means a postal address or, for the purposes of electronic communication, a fax number, an e-mail or postal address or a telephone number for receiving text messages in each case registered with the association
