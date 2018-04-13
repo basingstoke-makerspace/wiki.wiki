@@ -14,7 +14,7 @@ The makerspace now occupies the rear half of Maritime House, 65, New Rd, Basings
 
 This "Orientation Package" is based on the one used by rLab, a hackspace in Reading. It is a formal introduction for new users, that describes how the makerspace operates.  The original rLab text has been edited to be relevant to our makerspace, the original can be found [here](https://mail.google.com/mail/u/0/?tab=wm#inbox/1625e3fc9ab99478) 
 
-### The makerspace wiki
+### The Makerspace Wiki
 
 The wiki is the first place to look if you need any information about [[Our Makerspace]] or the wider [[Makerspace Community]] . The [[Home]] page can be reached by clicking on the Makerspace icon to the right of any page. Look at our [[Activities and Projects]] and new [[Project Suggestions...]] to see the sort of things we can do. You can help by adding to the Wiki pages (see [[How to edit this wiki?]] ). Social media links other than this wiki can be found on the [[Contact details]] page of the wiki.
 
