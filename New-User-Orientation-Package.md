@@ -1,4 +1,4 @@
-### Our history:
+### Our History:
 
 Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by  Nigel, Eric, Kevin and Ben in April 2016. 
 
@@ -18,7 +18,7 @@ This "Orientation Package" is based on the one used by rLab, a hackspace in Read
 
 The wiki is the first place to look if you need any information about [[Our Makerspace]] or the wider [[Makerspace Community]] . The [[Home]] page can be reached by clicking on the Makerspace icon to the right of any page. Look at our [[Activities and Projects]] and new [[Project Suggestions...]] to see the sort of things we can do. You can help by adding to the Wiki pages (see [[How to edit this wiki?]] ). Social media links other than this wiki can be found on the [[Contact details]] page of the wiki.
 
-### Contact us 
+### Contact Us 
 * Google group: [[https://groups.google.com/forum/#!forum/bsk-makerspace]], non-members welcome
 * Website  :  [[http://www.basingstokemakerspace.org.uk]] 
 * Wiki     :  [[https://github.com/basingstoke-makerspace/wiki/wiki]]
@@ -29,9 +29,9 @@ The wiki is the first place to look if you need any information about [[Our Make
 * Discord  :  [[https://discord.gg/vmXYJDw]] for text/voice chat
 * Email    :  admin@basingstokemakerspace.org.uk or ring +447469 770833 to contact a Director
 
-### The wider maker community
+### The Wider Maker Community
 
-Support for our makerspace has come in many forms from [[Donated equipment]], to advice on everything from grant application and finances, even to the loan of a Dalek. 
+Support for our makerspace has come in many forms from [[Donated equipment]], to advice on everything from grant applications and finances, even to the loan of a Dalek. 
 
 * [RLab - Reading Hackspace](http://rlab.org.uk/)
 * [NADHack - Newbury Makerspace](https://www.facebook.com/newburyhackspace/)
@@ -92,13 +92,13 @@ The makerspace is a diverse group of individuals – if you look around you will
 
 Think about the person who has to clean up at the end of the night please wash up any cups or plates you use. Also make sure that any food or drink that will go off is returned to the fridge or thrown away. Cleanliness and tidiness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a fire hazard and a slip hazard. There are various vacuum cleaners around the space which can used. 
 
-###  Enjoy yourself
+###  Enjoy Yourself
 
 This is the whole point of the makerspace. The makerspace should be a positive environment where people make, repair, learn, share, socialise and all people are treated equally and with respect. Have fun making things and also enjoy the very real sense of community that is engendered by working together on such activities.
 
 ###  Your possessions
 
-You are responsible for things that you bring with you into the space. To date we have been very fortunate and so far have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here. 
+You are responsible for things that you bring with you into the space. To date we have been very fortunate and so far we have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here. 
 
 A convention for tools in the maker space is to use GREEN tape for tools owned by the maker space and GREEN/YELLOW tape for privately owned tools. Similarly materials such as wood that are marked with a GREEN tape have been donated and can be used by anybody without asking. Materials with GREEN/YELLOW tape have been bought by individual members and should not be used without asking. 
 
