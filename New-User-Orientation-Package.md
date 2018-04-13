@@ -33,16 +33,16 @@ The wiki is the first place to look if you need any information about [[Our Make
 
 Support for our makerspace has come in many forms from [[Donated equipment]], to advice on everything from grant applications and finances, even to the loan of a Dalek. 
 
-* [RLab - Reading Hackspace](http://rlab.org.uk/) [[http://rlab.org.uk]]
-* [NADHack - Newbury Makerspace](https://www.facebook.com/newburyhackspace) [[https://www.facebook.com/newburyhackspace]]
-* [DeskLodge](http://desklodge.com/) [[http://desklodge.com]]
-* [Oxford Hackspace](https://oxhack.org/)  [[https://oxhack.org]]
-* [SoMakeIt - Southampton](https://www.somakeit.org.uk/) [[https://www.somakeit.org.uk]]
-* [Swindon Makerspace](https://www.swindon-makerspace.org/) [[https://www.swindon-makerspace.org]]
-* [Data on UK makerspaces](https://www.nesta.org.uk/uk-makerspaces-data) [[https://www.nesta.org.uk/uk-makerspaces-data]]
-* [Hackspace foundation](https://www.hackspace.org.uk/) [[https://www.hackspace.org.uk/)]]
-* [Makerspace UK](http://www.makerspace-uk.co.uk/) [[http://www.makerspace-uk.co.uk/]]
-* [Makerspaces in England](https://www.gov.uk/government/publications/libraries-and-makerspaces/libraries-and-makerspaces) [[https://www.gov.uk/government/publications/libraries-and-makerspaces/libraries-and-makerspaces]]
+* [RLab - Reading Hackspace - ](http://rlab.org.uk/) [[http://rlab.org.uk]]
+* [NADHack - Newbury Makerspace - ](https://www.facebook.com/newburyhackspace) [[https://www.facebook.com/newburyhackspace]]
+* [DeskLodge  - ](http://desklodge.com/) [[http://desklodge.com]]
+* [Oxford Hackspace  - ](https://oxhack.org/)  [[https://oxhack.org]]
+* [SoMakeIt - Southampton  - ](https://www.somakeit.org.uk/) [[https://www.somakeit.org.uk]]
+* [Swindon Makerspace  - ](https://www.swindon-makerspace.org/) [[https://www.swindon-makerspace.org]]
+* [Data on UK makerspaces - ](https://www.nesta.org.uk/uk-makerspaces-data) [[https://www.nesta.org.uk/uk-makerspaces-data]]
+* [Hackspace foundation - ](https://www.hackspace.org.uk/) [[https://www.hackspace.org.uk/)]]
+* [Makerspace UK - ](http://www.makerspace-uk.co.uk/) [[http://www.makerspace-uk.co.uk/]]
+* [Makerspaces in England - ](https://www.gov.uk/government/publications/libraries-and-makerspaces/libraries-and-makerspaces) [[https://www.gov.uk/government/publications/libraries-and-makerspaces/libraries-and-makerspaces]]
  
 
  
@@ -86,30 +86,30 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 ### Be Nice to People
 
-Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills. As a member you will learn a lot, please play your part in sharing what you learn with other members - the community is ‘buzziest’ when people are giving workshops / sharing tools.
+* Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills. As a member you will learn a lot, please play your part in sharing what you learn with other members - the community is ‘buzziest’ when people are giving workshops / sharing tools.
 
-A lot of the communication between the group happens on our Google Groups mailing list, (see [[Contact details]] wiki page for social media access). The google group is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
+* A lot of the communication between the group happens on our Google Groups mailing list, (see [[Contact details]] wiki page for social media access). The google group is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
 
-The makerspace is a diverse group of individuals – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. There is a safeguarding policy on our wiki.
+* The makerspace is a diverse group of individuals – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. There is a safeguarding policy on our wiki.
 
-Think about the person who has to clean up at the end of the night please wash up any cups or plates you use. Also make sure that any food or drink that will go off is returned to the fridge or thrown away. Cleanliness and tidiness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a fire hazard and a slip hazard. There are various vacuum cleaners around the space which can used. 
+* Think about the person who has to clean up at the end of the night please wash up any cups or plates you use. Also make sure that any food or drink that will go off is returned to the fridge or thrown away. Cleanliness and tidiness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a fire hazard and a slip hazard. There are various vacuum cleaners around the space which can used. 
 
 ###  Enjoy Yourself
 
-This is the whole point of the makerspace. The makerspace should be a positive environment where people make, repair, learn, share, socialise and all people are treated equally and with respect. Have fun making things and also enjoy the very real sense of community that is engendered by working together on such activities.
+* This is the whole point of the makerspace. The makerspace should be a positive environment where people make, repair, learn, share, socialise and all people are treated equally and with respect. Have fun making things and also enjoy the very real sense of community that is engendered by working together on such activities.
 
 ###  Your possessions
-
-You are responsible for things that you bring with you into the space. To date we have been very fortunate and so far we have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here. 
-
-A convention for tools in the maker space is to use GREEN tape for tools owned by the maker space and GREEN/YELLOW tape for privately owned tools. Similarly materials such as wood that are marked with a GREEN tape have been donated and can be used by anybody without asking. Materials with GREEN/YELLOW tape have been bought by individual members and should not be used without asking. 
-
-To protect personal equipment mark it with GREEN/YELLOW tape. Plastic containers should be also marked with the name of the owner. 
+ 
 
 ### Tools and equipment
 
    * You can find further information on all makerspace equipment on the wiki or by using the QR code on your phone.
    * Do not borrow tools/equipment or otherwise remove them from the premises.
+* You are responsible for things that you bring with you into the space. To date we have been very fortunate and so far we have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here. 
+
+* A convention for tools in the maker space is to use GREEN tape for tools owned by the maker space and GREEN/YELLOW tape for privately owned tools. Similarly materials such as wood that are marked with a GREEN tape have been donated and can be used by anybody without asking. Materials with GREEN/YELLOW tape have been bought by individual members and should not be used without asking. 
+
+* To protect personal equipment mark it with GREEN/YELLOW tape. Plastic containers should be also marked with the name of the owner.
    * Do not abuse tools/equipment for purposes which they were not designed for. 
    * If you do not know how to use a piece of equipment safely: Ask for assistance. 
    * Best advice is to stay mindful when you are using power tools. If you are at all uncertain, stop
@@ -121,19 +121,19 @@ To protect personal equipment mark it with GREEN/YELLOW tape. Plastic containers
 
 ### Health and Safety Tour
 
-I will now take you on a brief tour of the space and point out some of the hazards. Please note that this is not an exhaustive list of ways in which you can hurt yourself, but rather the aim is to raise your awareness of potential  hazards.
+* I will now take you on a brief tour of the space and point out some of the hazards. Please note that this is not an exhaustive list of ways in which you can hurt yourself, but rather the aim is to raise your awareness of potential  hazards.
 
 ### At building front door
 
-Members have 24/7 access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety. 
+* Members have 24/7 access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety. 
 
-We share the front door with a charity for the homeless. (Note sign on charity door made by our vinyl cutter). It is common for  homeless people to appear at the front door. If the charity is closed, explain that the staff are often not available and that the charity walk-in sessions are restricted to  Monday and Wednesday (See times on poster visible from outside the building).  If their need is urgent, point out the telephone number for the charity written in red pen visible from the outside of the building. 
+* We share the front door with a charity for the homeless. (Note sign on charity door made by our vinyl cutter). It is common for  homeless people to appear at the front door. If the charity is closed, explain that the staff are often not available and that the charity walk-in sessions are restricted to  Monday and Wednesday (See times on poster visible from outside the building).  If their need is urgent, point out the telephone number for the charity written in red pen visible from the outside of the building. 
 
-On this tour we will often reference the wiki, which a good place to look for information on any aspect of the maker space. ([https://github.com/basingstoke-makerspace/wiki/wiki/](https://github.com/basingstoke-makerspace/wiki/wiki/) )
+* On this tour we will often reference the wiki, which a good place to look for information on any aspect of the maker space. ([https://github.com/basingstoke-makerspace/wiki/wiki/](https://github.com/basingstoke-makerspace/wiki/wiki/) )
 
 ### External Card Access
 
-Describe the operation of the external card access system. [Demonstrate]
+* Describe the operation of the external card access system. [Demonstrate]
 
 ### At internal door
 
@@ -188,30 +188,31 @@ Describe the operation of the external card access system. [Demonstrate]
 
 ### General Overview of Makerspace
 
-The space is essentially one room. The bar area at one end and the stage area at the other.
-On the opposite wall is the laser cutter, 3D printers, lathes and tools. The stage is set up as a photographic studio. To the right of the stage is a storage area for member equipment, book shelf etc. the near wall is set up for electronics, Arduino and Raspberry Pi projects. The conference table and chairs occupy the carpeted area and the open area in front of the stage is used as a general workspace with mobile workbenches. The area in front of the conference table includes a Linux internet machine, Sony TV and table with promotional items. A clock can be found above the bar.
+* The space is essentially one room. The bar area at one end and the stage area at the other.
+
+* On the opposite wall is the laser cutter, 3D printers, lathes and tools. The stage is set up as a photographic studio. To the right of the stage is a storage area for member equipment, book shelf etc. the near wall is set up for electronics, Arduino and Raspberry Pi projects. The conference table and chairs occupy the carpeted area and the open area in front of the stage is used as a general workspace with mobile workbenches. The area in front of the conference table includes a Linux internet machine, Sony TV and table with promotional items. A clock can be found above the bar.
 
 ### Internet access
 
-We have a network with internet access available by wifi, with wired connections available behind the bar, an in the centre of both long walls.  The wifi password (also used for Linux computer's password) can be found on the whiteboards next to the laser cutter and in the electronics section. 
+* We have a network with internet access available by wifi, with wired connections available behind the bar, an in the centre of both long walls.  The wifi password (also used for Linux computer's password) can be found on the whiteboards next to the laser cutter and in the electronics section. 
 
 ### Kitchen area
 
-Please keep clean. There is a kettle in the kitchen and at the end of the bar. Please do not leave milk or food out overnight in the makerspace, place it in cupboards or in the fridge. There is no hot water available in the makerspace, boil a kettle if you need hot water.
+* Please keep clean. There is a kettle in the kitchen and at the end of the bar. Please do not leave milk or food out overnight in the makerspace, place it in cupboards or in the fridge. There is no hot water available in the makerspace, boil a kettle if you need hot water.
 
-### Behind the Bar
+### Inside the Bar
 
-This is the area that we store equipment donated for the use of any member. Please ask before removing any thing from the makerspace. A green maker on tools or materials indicates makerspace owned tools for general use. All instruments have asset numbers and more information can be obtained from the wiki or by using a phone to access the QR code. Wood with GREEN markers can be used for any project without asking. GREEN/YELLOW marking means that material is owned by an individual member.
+* This is the area that we store equipment donated for the use of any member. Please ask before removing any thing from the makerspace. A green maker on tools or materials indicates makerspace owned tools for general use. All instruments have asset numbers and more information can be obtained from the wiki or by using a phone to access the QR code. Wood with GREEN markers can be used for any project without asking. GREEN/YELLOW marking means that material is owned by an individual member.
 
-The shelves are organised so that similar items are broadly in one place. For example,  power supplies are in one box, similar cables are grouped together, 19" rack equipment is in one area , good quality wood is in one place etc. It is in all our interest to keep this area tidy so that we can easily find the things we want.
+* The shelves are organised so that similar items are broadly in one place. For example,  power supplies are in one box, similar cables are grouped together, 19" rack equipment is in one area , good quality wood is in one place etc. It is in all our interest to keep this area tidy so that we can easily find the things we want.
 
-The yellow door to the region behind the bar must be kept locked. This space is prohibited as there is no exit in the event of a fire.   
+* The yellow door to the region behind the bar must be locked shut. This space is prohibited as there is no exit in the event of a fire.   
 
-### Long wall to the left of the stage (Fire exit, laser cutter, 3D printers, Vinyl cutter  X-Carve)
+### Long wall to the left of the stage (Fire exit, laser cutter, 3D printers, Vinyl cutter & X-Carve)
 
 **Fire exit to right of bar**
 
-Here is the other fire exit. {Demonstrate opening Door]. The emergency meeting place is left out of the door and then turning immediately right continue up the side of the building to the rear of the makerspace and congregate at the pavement. Only If it is safe make your way to the front of the building, if not remain at the rear. 
+* Here is the other fire exit. {Demonstrate opening Door]. The emergency meeting place is left out of the door and then turning immediately right continue up the side of the building to the rear of the makerspace and congregate at the pavement. Only If it is safe make your way to the front of the building, if not remain at the rear. 
 
 **laser cutter**
 
@@ -227,7 +228,7 @@ Here is the other fire exit. {Demonstrate opening Door]. The emergency meeting p
 
 * NEVER operate the main cutting laser with any of the covers or enclosures removed, and never modify the enclosure. The cutting laser is invisible
 
-See wiki or use QR code for manuals etc.
+* See wiki or use QR code for manuals etc.
 
 **3D printers**
 
@@ -261,9 +262,9 @@ The manual can be found behind the bar. More information is available on the Wik
 * Category: RED - No use without training
 * Ownership: On loan to Makerspace by Steve Davidson
 
- X-Carve is an open source milling machine from [Inventables](https://www.inventables.com/technologies/x-carve) that powers a De-Walt 611 router with a ¼ inch collet in three orthogonal directions.  It can mill a volume of 700mm x 700mm x 65mm. It is rigid enough to [carve 3D profiles](http://www.makecnc.com/makemz3drelief.php) in plastic, wood and potentially aluminium. Stepper motors driving the router are powered by an Arduino micro-controller with a Grbl shield.
- 
-The X-Carve manufactured by Inventables has a strong maker community that provide regular suggestions for upgrades. This machine has a laser upgrade consisting of a 2.8W laser with a constant current driver. This allows the X-carve to engrave wood, leather, acrylics, and many other materials.  It can cut thin and non-dense woods like Balsa, Basswood, thin plywood, foam and plastics. See here for [example projects.](https://www.inventables.com/projects)
+*  X-Carve is an open source milling machine from [Inventables](https://www.inventables.com/technologies/x-carve) that powers a De-Walt 611 router with a ¼ inch collet in three orthogonal directions.  It can mill a volume of 700mm x 700mm x 65mm. It is rigid enough to [carve 3D profiles](http://www.makecnc.com/makemz3drelief.php) in plastic, wood and potentially aluminium. Stepper motors driving the router are powered by an Arduino micro-controller with a Grbl shield.
+*  
+* The X-Carve manufactured by Inventables has a strong maker community that provide regular suggestions for upgrades. This machine has a laser upgrade consisting of a 2.8W laser with a constant current driver. This allows the X-carve to engrave wood, leather, acrylics, and many other materials.  It can cut thin and non-dense woods like Balsa, Basswood, thin plywood, foam and plastics. See here for [example projects.](https://www.inventables.com/projects)
 
 * There is an emergency stop button. We ask members not to use The X-Carve unless they have had a familiarisation session (ask Steve) and demonstrated their competence. In general, we can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine. 
  
