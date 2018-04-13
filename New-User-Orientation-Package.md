@@ -99,12 +99,17 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 * This is the whole point of the makerspace. The makerspace should be a positive environment where people make, repair, learn, share, socialise and all people are treated equally and with respect. Have fun making things and also enjoy the very real sense of community that is engendered by working together on such activities.
 
 ###  Your possessions
- 
 
+* You are responsible for things that you bring with you into the space. To date we have been very fortunate and so far we have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here.   
+
+* A convention for tools in the maker space is to use GREEN tape for tools owned by the maker space and GREEN/YELLOW tape for privately owned tools. Similarly materials such as wood that are marked with a GREEN tape have been donated and can be used by anybody without asking. Materials with GREEN/YELLOW tape have been bought by individual members and should not be used without asking.   
+
+* To protect personal equipment mark it with GREEN/YELLOW tape. Plastic containers should be also marked with the name of the owner.  
+ 
 ### Tools and equipment
 
-   * You can find further information on all makerspace equipment on the wiki or by using the QR code on your phone.
-   * Do not borrow tools/equipment or otherwise remove them from the premises.
+* You can find further information on all makerspace equipment on the wiki or by using the QR code on your phone.
+* Do not borrow tools/equipment or otherwise remove them from the premises.
 * You are responsible for things that you bring with you into the space. To date we have been very fortunate and so far we have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here. 
 
 * A convention for tools in the maker space is to use GREEN tape for tools owned by the maker space and GREEN/YELLOW tape for privately owned tools. Similarly materials such as wood that are marked with a GREEN tape have been donated and can be used by anybody without asking. Materials with GREEN/YELLOW tape have been bought by individual members and should not be used without asking. 
