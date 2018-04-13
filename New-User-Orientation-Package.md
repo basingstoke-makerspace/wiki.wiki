@@ -110,17 +110,12 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 * You can find further information on all makerspace equipment on the wiki or by using the QR code on your phone.
 * Do not borrow tools/equipment or otherwise remove them from the premises.
-* You are responsible for things that you bring with you into the space. To date we have been very fortunate and so far we have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here. 
-
-* A convention for tools in the maker space is to use GREEN tape for tools owned by the maker space and GREEN/YELLOW tape for privately owned tools. Similarly materials such as wood that are marked with a GREEN tape have been donated and can be used by anybody without asking. Materials with GREEN/YELLOW tape have been bought by individual members and should not be used without asking. 
-
-* To protect personal equipment mark it with GREEN/YELLOW tape. Plastic containers should be also marked with the name of the owner.
-   * Do not abuse tools/equipment for purposes which they were not designed for. 
-   * If you do not know how to use a piece of equipment safely: Ask for assistance. 
-   * Best advice is to stay mindful when you are using power tools. If you are at all uncertain, stop
-   * Be aware of the impact that your work may be having on other members
-   * If you feel endangered by someone else’s work, ask them to stop, be civil and find a compromise.
-   * Wear PPE - We store PPE on the shelves near the stage and there is absolutely no excuse for not using it.  Bring your own if you prefer, but wear appropriate safety equipment for your activity.
+* Do not abuse tools/equipment for purposes which they were not designed for. 
+* If you do not know how to use a piece of equipment safely: Ask for assistance. 
+* Best advice is to stay mindful when you are using power tools. If you are at all uncertain, stop
+* Be aware of the impact that your work may be having on other members
+* If you feel endangered by someone else’s work, ask them to stop, be civil and find a compromise.
+* Wear PPE - We store PPE on the shelves near the stage and there is absolutely no excuse for not using it.  Bring your own if you prefer, but wear appropriate safety equipment for your activity.
 
 ***
 
