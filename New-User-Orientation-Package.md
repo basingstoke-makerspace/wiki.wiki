@@ -246,7 +246,10 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 * Before using the Vinyl cutter, please ensure you have been tutored in how to operate it. Instruction can be given by [[Ben]]. Please contact him directly to arrange training. 
 
-**Desktop lathe**
+**Desktop Metalwork Lathe**
+
+*  Ownership On loan from Eric 
+*  Category: RED - No use without training
 
 * There is an emergency stop button. We ask members not to use The lathe unless they have had a familiarisation session (ask Eric) and demonstrated their competence. In general, we can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine   
 
