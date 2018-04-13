@@ -336,13 +336,13 @@ The glass table can be used for promotional material and demonstration pieces. F
 Any Questions?
 
 ***
+### User Agreement 
 
-I acknowledge that I have listened to an Orientation package that highlights the fact that, by its very nature, a makerspace will involve hazardous operations. I have been told about what to do in an emergency, about safety equipment in general and the need to wear suitable PPR. I am also aware of the need to get advice if I am unsure what to do in any circumstance. Extensive instructions for the use of equipment can be found on the Wiki.
+I acknowledge that I have listened to an Orientation package that highlights the fact that, by its very nature, a makerspace can involve hazardous operations. I have been told about what to do in an emergency, about safety equipment in general and the need to wear suitable PPE. I am also aware of the need to get advice if I am unsure what to do in any circumstance. Extensive instructions for the use of equipment can be found on the Wiki.
  
 I understand that I am responsible for my own safety, particularly when I am using the makerspace alone. We recommend that if you are considering lone operation, you tell somebody that you are working alone and keep a phone on your person for emergencies.
 
 I also understand that I need to follow the rules of the maker space:
-
 
  * <div id="Rule 1"> Rule 1 - Be safe </div>
  * <div id="Rule 2"> Rule 2 - Be nice to people </div> 
@@ -352,11 +352,48 @@ I also understand that I need to follow the rules of the maker space:
  * <div id="Rule 6"> Rule 6 - Leave the Makerspace and its occupants in a better situation than you found them. </div>
  * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members, have the final decision on all issues.</div>
 
-Signed by               :
-Printed Name            :
-Orientation provided by :
-Printed name            :
-Date                    :
+Users of the MakerSpace are subject to the Makerspace policies and rules available on the wiki. Failure to abide by all applicable policies and procedures may result in suspension or loss of MakerSpace use privileges.
+
+Users must complete and sign the  MakerSpace User Agreement before using the MakerSpace. Upon completion of the MakerSpace User Agreement form, a MakerSpace ID  and card access will be issued to signify that the completed agreement form has been signed.  Select material, equipment, and tools require a MakerSpace card access.
+
+Basingstoke  MakerSpace membership is available for makers of ages 18 and up.  Under 18 visitors must have a parent or legal guardian sign the agreement form and remain under the control of a designated responsible individual at all times when within the makerspace.
+
+Users of the  MakerSpace agree to respect any and all applicable copyright laws and licensing agreements. Furthermore, users agree not to use the MakerSpace in violation of any local, county, or national, regulations, or laws.
+
+When using the Basingstoke Makerspace, I agree to:
+
+* Ask for help when I am uncertain of what to do or how to operate equipment.
+* Report accidents and injuries immediately to Makerspace staff.
+* Act responsibly and be courteous to other MakerSpace users.
+* Check in and check out  when entering and exiting.
+* Use safety guidelines and safety gear(glasses, gloves, etc.)
+* The use of video surveillance for safety and security reasons.
+* Work and behave in a way that protects the safety of myself and others.
+* Take responsibility for my own materials and property.
+* Use the Makerspace for  maker activities only.
+* Respect and abide by all  Basingstoke makerspace guidelines and policies
+* Inform the makerspace of any personal issue that may impact on safety. 
+
+When using the Basingstoke Makerspace, I agree NOT to:
+
+* Leave  food and drinks without lids in the Makerspace.
+* Use the Makerspace to create any objects that endanger anyone.
+* Bring alcohol of any kind into the MakerSpace.
+* Use  files, data, images, or any other materials  that will infringe any law or statute, or infringe upon any third-party’s copyright, patent, proprietary or intellectual property rights.
+
+When using the Basingstoke Makerspace, I prefer the following:
+
+* I am/am not happy (please select) for the makerspace to use incidental images of me without any personal information attached for makerspace publicity information (see [[Privacy policy]] ). 
+
+* I am/am not happy (please select) for the makerspace to use a name and image of me on the membership board (see [[Privacy policy]] ).
+
+
+Signed by                :
+Full name                :
+Emergency contact details:
+Orientation provided by  :
+Full name                :
+Date                     :
   
 
 
