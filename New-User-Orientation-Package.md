@@ -59,9 +59,9 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 ### Membership
 
    * Membership gives you access to the space 24/7.
-   * We have an open night every Tuesday, most Thursdays there will be talks or demonstrations for members only. Nost weekends will find members using the makerspace.
+   * We have an open night every Tuesday, most Thursdays there will be talks or demonstrations for members only. Most weekends will find members using the makerspace.
    * Safety is YOUR responsibility.  Visitors under your care are YOUR responsibility 
-   * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications. 
+   * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and feel competent to assess the safety implications. 
    * Contribute what you can to the space and no more.  Do not commit finances, time or equipment you cannot afford 
    * Do not oblige other members to over commit.
    * If you wish to cancel your membership please ensure that the Directors understand your reason for leaving so that the workspaces can be made better for all. 
