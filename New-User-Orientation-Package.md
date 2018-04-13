@@ -33,16 +33,18 @@ The wiki is the first place to look if you need any information about [[Our Make
 
 Support for our makerspace has come in many forms from [[Donated equipment]], to advice on everything from grant applications and finances, even to the loan of a Dalek. 
 
-* [RLab - Reading Hackspace](http://rlab.org.uk/) [[(http://rlab.org.uk)]]
-* [NADHack - Newbury Makerspace](https://www.facebook.com/newburyhackspace) [[(https://www.facebook.com/newburyhackspace)]]
-* [DeskLodge](http://desklodge.com/) [[(http://desklodge.com)]]
-* [Oxford Hackspace](https://oxhack.org/)  [[(https://oxhack.org)]]
-* [SoMakeIt - Southampton](https://www.somakeit.org.uk/) [[(https://www.somakeit.org.uk)]]
-* [Swindon Makerspace](https://www.swindon-makerspace.org/) [[(https://www.swindon-makerspace.org)]]
+* [RLab - Reading Hackspace](http://rlab.org.uk/) [[http://rlab.org.uk]]
+* [NADHack - Newbury Makerspace](https://www.facebook.com/newburyhackspace) [[https://www.facebook.com/newburyhackspace]]
+* [DeskLodge](http://desklodge.com/) [[http://desklodge.com]]
+* [Oxford Hackspace](https://oxhack.org/)  [[https://oxhack.org]]
+* [SoMakeIt - Southampton](https://www.somakeit.org.uk/) [[https://www.somakeit.org.uk]]
+* [Swindon Makerspace](https://www.swindon-makerspace.org/) [[https://www.swindon-makerspace.org]]
 * [Data on UK makerspaces](https://www.nesta.org.uk/uk-makerspaces-data) [[https://www.nesta.org.uk/uk-makerspaces-data]]
 * [Hackspace foundation](https://www.hackspace.org.uk/) [[https://www.hackspace.org.uk/)]]
 * [Makerspace UK](http://www.makerspace-uk.co.uk/) [[http://www.makerspace-uk.co.uk/]]
 * [Makerspaces in England](https://www.gov.uk/government/publications/libraries-and-makerspaces/libraries-and-makerspaces) [[https://www.gov.uk/government/publications/libraries-and-makerspaces/libraries-and-makerspaces]]
+ 
+
  
 ### Makerspace Governance:
 
