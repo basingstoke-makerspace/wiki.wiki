@@ -1,9 +1,10 @@
 ## Emergency procedures can be found next to the exits
 
 * The person discovering the emergency should take on the role of incident controller:-
-    * Raise the alarm
-    * Identify means of escape
-    * Encourage non involved individuals to go to the Assembly points
+    * Raise the alarm.
+    * Identify means of escape.
+    * Encourage non involved individuals to go to the Assembly points.
+    * Assembly point is carpark at far side of road at Front of building.
     * Summons the emergency services i.e. dial 999 (if necessary)
     * Provide first aid if safe to do so, ideally identify first aider
     * Arrange to evacuate disabled persons
@@ -15,7 +16,7 @@
     * Only switch off any equipment which could further compound the risk
     * Check for people in kitchen, toilets and charity if it is safe to do so on the way out. 
     * Report to the assembly point on opposite side of road to the front of the makerspace
-    * Make a list of individuals known to be in the building
+    * Make a list of any individuals known to be in the building
     * Contact the directors
 
 In order to be prepared for any emergency event, the Makerspace has a plan for reasonably foreseeable incidents and prepared this outlining procedures to be followed in such an event. These plans will be discussed with the emergency services before being finalised.
