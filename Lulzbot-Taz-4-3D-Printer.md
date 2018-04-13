@@ -2,7 +2,6 @@
 
 Before using the printers, please ensure you have been tutored in how to operate them. Instruction can be given by [[Ben]] or [[ Eric]] Please contact them directly to arrange training. The instructions here are designed for the reference of trained members to properly maintain the 3D printers.
 
-David Price has produced an excellent [http://tvrrug.org.uk/R3-Build-Guides build guide for TVRR R3] machines that may be of interest to users. 
 
 ## Charges
 At the moment there is no charge for using the 3D printers to cover filament use and machine maintenance; Charges could be used to fund replacement parts that we can't make including electronics, heated bed, motors and hot end. The charges will be reviewed once we have seen what kind of usage the printers are put to and the level of wear and tear they experience.
