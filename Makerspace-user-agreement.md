@@ -30,8 +30,8 @@ When using the Basingstoke Makerspace, I prefer the following:
 
 I agree that I have been given and fully reviewed the  [[Basingstoke Makerspace Orientation Package]]  and that I am aware of the risks associated with using equipment in the maker space.
 
-Full name
+Member Full name   :
 
-Signature
+Member Signature   :
 
-Date
+Date               :
