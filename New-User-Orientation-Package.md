@@ -1,9 +1,3 @@
-### Induction tour script
-
-This "Induction Script" is based on the one used by  rLab, a hackspace in Reading, an introduction for new users that describes how the makerspace operates.  The original text is currently being edited to be relevant to our space, the original can be found [here](https://mail.google.com/mail/u/0/?tab=wm#inbox/1625e3fc9ab99478) ...
-
-***
-
 ### Our history:
 
 Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by  Nigel, Eric, Kevin and Ben in April 2016. 
@@ -15,6 +9,10 @@ From the start the idea was to create a makerspace, similar to R-Lab in Reading 
 Early meetings in pubs soon lead to regular meetings in a classroom at the Four Corner's School. The sense of community  grew rapidly at the Four Corners with regular talks on topics such as robotics, building yurts and the internet of things.
 
 The makerspace now occupies the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW.  The front of the building is occupied by [Julian House charity for the homeless.](https://www.julianhouse.org.uk/).
+
+### Induction script
+
+This "Induction Script" is based on the one used by  rLab, a hackspace in Reading. it is a formal introduction for new users that describes how the makerspace operates.  The original text has been edited to be relevant to our makerspace, the original can be found [here](https://mail.google.com/mail/u/0/?tab=wm#inbox/1625e3fc9ab99478) 
 
 ### The makerspace wiki
 
