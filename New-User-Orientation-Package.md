@@ -1,8 +1,6 @@
 ### Our History:
 
-Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by  Nigel, Eric, Kevin and Ben in April 2016. 
-
-From the start the idea was to create a makerspace, similar to R-Lab in Reading and NADHack in Newbury, that would;  
+Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by  Nigel, Eric, Kevin and Ben in April 2016. From the start the idea was to create a makerspace, similar to R-Lab in Reading and NADHack in Newbury, that would;  
 * Promote and encouraging technical, scientific, creative and artistic skills through collaboration and education.
 * Provide and maintain shared community workspace and equipment in Basingstoke and the surrounding areas.
 
