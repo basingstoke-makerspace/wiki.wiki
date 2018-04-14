@@ -268,7 +268,7 @@ The manual can be found behind the bar. More information is available on the Wik
 * Ownership: On loan to Makerspace by Steve Davidson
 
 *  X-Carve is an open source milling machine from [Inventables](https://www.inventables.com/technologies/x-carve) that powers a De-Walt 611 router with a ¼ inch collet in three orthogonal directions.  It can mill a volume of 700mm x 700mm x 65mm. It is rigid enough to [carve 3D profiles](http://www.makecnc.com/makemz3drelief.php) in plastic, wood and potentially aluminium. Stepper motors driving the router are powered by an Arduino micro-controller with a Grbl shield.
-*  
+
 * The X-Carve manufactured by Inventables has a strong maker community that provide regular suggestions for upgrades. This machine has a laser upgrade consisting of a 2.8W laser with a constant current driver. This allows the X-carve to engrave wood, leather, acrylics, and many other materials.  It can cut thin and non-dense woods like Balsa, Basswood, thin plywood, foam and plastics. See here for [example projects.](https://www.inventables.com/projects)
 
 * There is an emergency stop button. We ask members not to use The X-Carve unless they have had a familiarisation session (ask Steve) and demonstrated their competence. In general, we can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine. 
@@ -321,21 +321,17 @@ The wood lathe requires skill to operate, involves rapidly turning objects and s
 
 ### Electronics area on long wall to right of stage.
 
-The electronics area is set up to work on electronics , arduino and Raspberry Pi projects. Digital and analogue oscilloscopes , signal generators, bench power supplies, soldering irons etc. are available. The PC to the right is a windows machine,  The computer to the left is a Linux machine. Both are connected to the internet. Extra monitors are available for Raspberry Pi Displays. There is a wired network connection if required on the central desk
 
- If you need help ask for it or look on the wiki or follow the QR code with your phone. or contact Steve H, Nigel, Steve D, or Eric. 
-
-### Carpet area (Sony TV, internet Linux machine, Chairs and Conference table and promotional materials.
 
 The carpeted area can be used for discussions. The TV has an HDMI input (Channel 4) which may be connected to the Linux internet machine to the left of the TV. The remote control can alter the volume from the TV speakers.
 
 We shortly hope to have an electronic projector that will utilise the wall area above the TV. 
 
-The table can also be used for activities that will not damage the table such as sewing or displaying items of interest. 
+The table can also be used for activities that will not damage the table such as sewing or displaying items of interest. * The electronics area is set up to work on electronics , arduino and Raspberry Pi projects. Digital and analogue oscilloscopes , signal generators, bench power supplies, soldering irons etc. are available. The PC to the right is a windows machine,  The computer to the left is a Linux machine. Both are connected to the internet. Extra monitors are available for Raspberry Pi Displays. There is a wired network connection if required on the central desk
 
-The glass table can be used for promotional material and demonstration pieces. Feel free to add examples of your own work.
+*  If you need help ask for it or look on the wiki or follow the QR code with your phone. or contact Steve H, Nigel, Steve D, or Eric. 
 
-[Demonstrate accessing the Wiki on the TV] 
+* ### Carpet area (Sony TV, internet Linux machine, Chairs and Conference table and promotional materials.
 
 ### End of the tour
 
@@ -345,7 +341,11 @@ Any Questions?
 ### User Agreement 
 
 I acknowledge that I have listened to an Orientation package that highlights the fact that, by its very nature, a makerspace can involve hazardous operations. I have been told about what to do in an emergency, about safety equipment in general and the need to wear suitable PPE. I am also aware of the need to get advice if I am unsure what to do in any circumstance. Extensive instructions for the use of equipment can be found on the Wiki.
- 
+ * The glass table can be used for promotional material and demonstration pieces. Feel free to add examples of your own work.
+
+* [Demonstrate accessing the Wiki on the TV] 
+
+
 I understand that I am responsible for my own safety, particularly when I am using the makerspace alone. We recommend that if you are considering lone operation, you tell somebody that you are working alone and keep a phone on your person for emergencies.
 
 I also understand that I need to follow the rules of the maker space:
@@ -358,13 +358,13 @@ I also understand that I need to follow the rules of the maker space:
  * <div id="Rule 6"> Rule 6 - Leave the Makerspace and its occupants in a better situation than you found them. </div>
  * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members, have the final decision on all issues.</div>
 
-Users of the MakerSpace are subject to the Makerspace policies and rules available on the wiki. Failure to abide by all applicable policies and procedures may result in suspension or loss of MakerSpace use privileges.
+* Users of the MakerSpace are subject to the Makerspace policies and rules available on the wiki. Failure to abide by all applicable policies and procedures may result in suspension or loss of MakerSpace use privileges.
 
-Users must complete and sign the  MakerSpace User Agreement before using the MakerSpace. Upon completion of the MakerSpace User Agreement form, a MakerSpace ID  and card access will be issued to signify that the completed agreement form has been signed.  Select material, equipment, and tools require a MakerSpace card access.
+* Users must complete and sign the  MakerSpace User Agreement before using the MakerSpace. Upon completion of the MakerSpace User Agreement form, a MakerSpace ID  and card access will be issued to signify that the completed agreement form has been signed.  Select material, equipment, and tools require a MakerSpace card access.
 
-Basingstoke  MakerSpace membership is available for makers of ages 18 and up.  Under 18 visitors must have a parent or legal guardian sign the agreement form and remain under the control of a designated responsible individual at all times when within the makerspace.
+* Basingstoke  MakerSpace membership is available for makers of ages 18 and up.  Under 18 visitors must have a parent or legal guardian sign the agreement form and remain under the control of a designated responsible individual at all times when within the makerspace.
 
-Users of the  MakerSpace agree to respect any and all applicable copyright laws and licensing agreements. Furthermore, users agree not to use the MakerSpace in violation of any local, county, or national, regulations, or laws.
+* Users of the  MakerSpace agree to respect any and all applicable copyright laws and licensing agreements. Furthermore, users agree not to use the MakerSpace in violation of any local, county, or national, regulations, or laws.
 
 When using the Basingstoke Makerspace, I agree to:
 
