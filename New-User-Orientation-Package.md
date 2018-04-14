@@ -54,7 +54,9 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 * **Person appointed to chair** meetings of the directors: [[Nigel]] 
 * **[[Articles of Association]]**
 * **[Company house information](https://beta.companieshouse.gov.uk//application-pdf.pdf)**
-* **The Governance System** used is the makerspace wiki, documents and all management decisions are also archived on Kahootz
+* **The Governance System** consists of two parts:
+   *    Kahootz for formal, access-controlled, non-editable document archives and sensitive information.
+   *    The Management section of the wiki, for document preparation, discussion and member summary documents.
 * **The register of names and addresses** of the members is stored on Kahootz accessible by directors only.
 * **The directors** do not take any money out of the business.
 
