@@ -65,10 +65,10 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
    * Membership gives you access to the space 24/7.
    * We have an open night every Tuesday, most Thursdays there will be talks or demonstrations for members only. Most weekends will find members using the makerspace.
    * Safety is YOUR responsibility.  Visitors under your care are YOUR responsibility 
-   * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and feel competent to assess the safety implications. 
-   * Contribute what you can to the space and no more.  Do not commit finances, time or equipment you cannot afford 
-   * Do not oblige other members to over commit.
-   * If you wish to cancel your membership please ensure that the Directors understand your reason for leaving so that the workspaces can be made better for all. 
+   * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and feel competent to assess the safety implications.
+   * Users must complete and sign the  MakerSpace User Agreement before using the MakerSpace. Upon completion of the MakerSpace User Agreement form, a MakerSpace ID  and card access will be issued to signify that the completed agreement form has been signed.
+   * Basingstoke  MakerSpace membership is available for makers of ages 18 and up.  Under 18 visitors must have a parent or legal guardian sign the agreement form and minors must remain under the control of a designated responsible individual at all times.  
+   * Finally, if you wish to cancel your membership please ensure that the Directors understand your reason for leaving so that the workspaces can be made better for all. 
 
 ### Membership Rules
 
@@ -92,13 +92,13 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 * A lot of the communication between the group happens on our Google Groups mailing list, (see [[Contact details]] wiki page for social media access). The google group is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
 
-* The makerspace is a diverse group of individuals – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. There is a safeguarding policy on our wiki.
+* Contribute what you can to the space and no more.  Do not commit finances, time or equipment you cannot afford. Do not oblige other members to over commit.
 
-* Think about the person who has to clean up at the end of the night please wash up any cups or plates you use. Also make sure that any food or drink that will go off is returned to the fridge or thrown away. Cleanliness and tidiness is a Health and Safety issue. If we have a build-up of dust, or rubbish on the floor, it creates a fire hazard and a slip hazard. There are various vacuum cleaners around the space which can used. 
+* The makerspace is a diverse group of individuals – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. There is a safeguarding policy on our wiki.
 
 ###  Enjoy Yourself
 
-* This is the whole point of the makerspace. The makerspace should be a positive environment where people make, repair, learn, share, socialise and all people are treated equally and with respect. Have fun making things and also enjoy the very real sense of community that is engendered by working together on such activities.
+* This is the whole point of the makerspace. The makerspace should be a positive environment where people make, repair, learn, share, socialise and all people are treated equally and with respect. Do not do things to make other members uncomfortable. Have fun making things and also enjoy the very real sense of community that is engendered by working together on such activities.
 
 ###  Your possessions
 
@@ -331,20 +331,25 @@ The table can also be used for activities that will not damage the table such as
 
 *  If you need help ask for it or look on the wiki or follow the QR code with your phone. or contact Steve H, Nigel, Steve D, or Eric. 
 
-* ### Carpet area (Sony TV, internet Linux machine, Chairs and Conference table and promotional materials.
+* ### Carpet area (Sony TV, internet Linux machine, Chairs and Conference table).
+
+ * The glass table can be used for promotional material and demonstration pieces. Feel free to add examples of your own work.
+
+* [Demonstrate accessing the Wiki on the Sony TV] 
+
+Finally...
+
+   * Think about the person who has to clean up at the end of the night please wash up any cups or plates you use. Also make sure that any food or drink that will go off is returned to the fridge or thrown away. 
 
 ### End of the tour
 
 Any Questions?
 
 ***
+
 ### User Agreement 
 
 I acknowledge that I have listened to an Orientation package that highlights the fact that, by its very nature, a makerspace can involve hazardous operations. I have been told about what to do in an emergency, about safety equipment in general and the need to wear suitable PPE. I am also aware of the need to get advice if I am unsure what to do in any circumstance. Extensive instructions for the use of equipment can be found on the Wiki.
- * The glass table can be used for promotional material and demonstration pieces. Feel free to add examples of your own work.
-
-* [Demonstrate accessing the Wiki on the TV] 
-
 
 I understand that I am responsible for my own safety, particularly when I am using the makerspace alone. We recommend that if you are considering lone operation, you tell somebody that you are working alone and keep a phone on your person for emergencies.
 
@@ -359,10 +364,6 @@ I also understand that I need to follow the rules of the maker space:
  * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members, have the final decision on all issues.</div>
 
 * Users of the MakerSpace are subject to the Makerspace policies and rules available on the wiki. Failure to abide by all applicable policies and procedures may result in suspension or loss of MakerSpace use privileges.
-
-* Users must complete and sign the  MakerSpace User Agreement before using the MakerSpace. Upon completion of the MakerSpace User Agreement form, a MakerSpace ID  and card access will be issued to signify that the completed agreement form has been signed.  Select material, equipment, and tools require a MakerSpace card access.
-
-* Basingstoke  MakerSpace membership is available for makers of ages 18 and up.  Under 18 visitors must have a parent or legal guardian sign the agreement form and remain under the control of a designated responsible individual at all times when within the makerspace.
 
 * Users of the  MakerSpace agree to respect any and all applicable copyright laws and licensing agreements. Furthermore, users agree not to use the MakerSpace in violation of any local, county, or national, regulations, or laws.
 
@@ -406,13 +407,5 @@ Full name                :
 
 Date                     :
   
-
-
- 
-
-
-
-
-
 
  ****
