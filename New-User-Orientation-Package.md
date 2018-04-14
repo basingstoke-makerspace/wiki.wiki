@@ -319,19 +319,21 @@ The wood lathe requires skill to operate, involves rapidly turning objects and s
 
 ### Electronics area on long wall to right of stage.
 
-
-
-The carpeted area can be used for discussions. The TV has an HDMI input (Channel 4) which may be connected to the Linux internet machine to the left of the TV. The remote control can alter the volume from the TV speakers.
-
-We shortly hope to have an electronic projector that will utilise the wall area above the TV. 
-
-The table can also be used for activities that will not damage the table such as sewing or displaying items of interest. * The electronics area is set up to work on electronics , arduino and Raspberry Pi projects. Digital and analogue oscilloscopes , signal generators, bench power supplies, soldering irons etc. are available. The PC to the right is a windows machine,  The computer to the left is a Linux machine. Both are connected to the internet. Extra monitors are available for Raspberry Pi Displays. There is a wired network connection if required on the central desk
+* The electronics area is set up to work on electronics , arduino and Raspberry Pi projects. Digital and analogue oscilloscopes , signal generators, bench power supplies, soldering irons etc. are available. The PC to the right is a windows machine,  The computer to the left is a Linux machine. Both are connected to the internet. Extra monitors are available for Raspberry Pi Displays. There is a wired network connection if required on the central desk
 
 *  If you need help ask for it or look on the wiki or follow the QR code with your phone. or contact Steve H, Nigel, Steve D, or Eric. 
 
-* ### Carpet area (Sony TV, internet Linux machine, Chairs and Conference table).
+### Carpet area (Sony TV, internet Linux machine, Chairs and Conference table)
 
- * The glass table can be used for promotional material and demonstration pieces. Feel free to add examples of your own work.
+* The carpeted area is the natural place for discussions and social interactions.
+
+* The table can also be used for craft activities that will not damage the table such as sewing.
+
+* The TV has an HDMI input (Channel 4) which may be connected to the Linux internet machine to the left of the TV. The remote control can alter the volume from the TV speakers.
+
+* We shortly hope to have an electronic projector that will utilise the wall area above the TV. 
+
+* The glass table can be used for promotional material and demonstration pieces. Feel free to add examples of your own work.
 
 * [Demonstrate accessing the Wiki on the Sony TV] 
 
