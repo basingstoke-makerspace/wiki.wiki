@@ -395,10 +395,15 @@ When using the Basingstoke Makerspace, I prefer the following:
 
 
 Signed by                :
+
 Full name                :
+
 Emergency contact details:
+
 Orientation provided by  :
+
 Full name                :
+
 Date                     :
   
 
