@@ -88,15 +88,19 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 * Fundamentally we are a community. We share not just this building and the tools inside, but also our knowledge and skills. As a member you will learn a lot, please play your part in sharing what you learn with other members - the community is ‘buzziest’ when people are giving workshops / sharing tools.
 
-* A lot of the communication between the group happens on our Google Groups mailing list, (see [[Contact details]] wiki page for social media access). The google group is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
-
-* Contribute what you can to the space and no more.  Do not commit finances, time or equipment you cannot afford. Do not oblige other members to over commit.
-
 * The makerspace is a diverse group of individuals – if you look around you will see our membership is drawn from a wide range of backgrounds, different races, genders, sexual orientation, and gender identities Our diversity is important to us, we consider it a source of creativity and we do not tolerate prejudice. There is a safeguarding policy on our wiki.
+
+* A lot of the communication between the group happens on our Google Groups mailing list, (see [[Contact details]] wiki page for social media access). The google group is generally a well-mannered group, though we occasionally have our disagreements. They tend to calm down as quickly as they flare up. Please think about how your message might come across before posting.
 
 ###  Enjoy Yourself
 
-* This is the whole point of the makerspace. The makerspace should be a positive environment where people make, repair, learn, share, socialise and all people are treated equally and with respect. Do not do things to make other members uncomfortable. Have fun making things and also enjoy the very real sense of community that is engendered by working together on such activities.
+* Consider what interesting projects would give you pleasure to complete and enjoy social interactions with like-minded individuals. This is the whole point of the makerspace.
+
+*  The makerspace should be a positive environment where people make, repair, learn, share, socialise and are treated equally and with respect. It should be a place that people enjoy and look forward to attending.
+
+*  Do not do things to make yourself or other members uncomfortable. Contribute what you can to the space and no more.  Do not commit finances, time or equipment you cannot afford. Do not oblige other members to over commit. 
+
+* Have fun making things and also enjoy the very real sense of community that is engendered by working together on maker activities.
 
 ###  Your possessions
 
