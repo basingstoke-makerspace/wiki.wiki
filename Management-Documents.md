@@ -7,8 +7,8 @@ Basingstoke Makerspace is a [limited non-profit company](https://beta.companiesh
 * **[[Articles of Association]]**
 * **[Company house information](https://beta.companieshouse.gov.uk/company/10742431)**
 * **The Governance System** consists of two parts:
-*    Kahootz for formal, access-controlled, non-editable document archives and sensitive information.
-*    The Management section of the wiki for document preparation, discussion and user summary documents.
+   *    Kahootz for formal, access-controlled, non-editable document archives and sensitive information.
+   *    The Management section of the wiki for document preparation, discussion and user summary documents.
 * **Directors register of names and addresses** of the members is stored on Kahootz.
 
 ### Objectives
