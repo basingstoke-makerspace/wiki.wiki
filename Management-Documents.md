@@ -23,5 +23,6 @@ The objectives of the association are:
 
 
 * [[Committee-Meeting-Minutes---5-April-2018]]
+* [[Committee-Meeting-Minutes---19-April-2018]]
 </td></tr></tbody></table>
 
