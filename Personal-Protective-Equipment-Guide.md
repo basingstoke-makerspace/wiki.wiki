@@ -8,3 +8,4 @@
 ## Guides to the use of safety equipment:
 * [[Safety Glasses and Face Protectors]]  
 * [[Hearing Protectors]]
+* [[First Aid equipment]]
