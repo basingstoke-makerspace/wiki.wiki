@@ -23,10 +23,11 @@ The Law : Fire Safety Legislation
 The FSO places a duty on the responsible person to undertake a suitable and sufficient fire risk assessment which identifies the general fire precautions which need to be taken to ensure the safety of relevant people. Under the majority of circumstances the significant findings of the risk assessment must be recorded. Royal Berkshire Fire and Rescue Service enforces general fire safety legislation on behalf of Royal Berkshire Fire Authority in Berkshire. 
 
 
-==== Equipment and Project Specific Fire Risk Assessments ====
-: See rLab Fire Risk Assessment for equipment, materials and processes needing specific fire risk assessments, and place them here, or place a link to the wiki page for the equipment or process which includes the fire risk assessment. The Wiki page for the equipment or process should also contain more general risk assessments for the use of the equipment, showing usage instructions and PPE required:
+### Equipment and Project Specific Fire Risk Assessments
 
-===== Laser Cutters  =====
+See Fire Risk Assessment for equipment, materials and processes needing specific fire risk assessments, and place them here, or place a link to the wiki page for the equipment or process which includes the fire risk assessment. The Wiki page for the equipment or process should also contain more general risk assessments for the use of the equipment, showing usage instructions and PPE required:
+
+# Laser Cutter Specific Fire Risk
 
 
 
