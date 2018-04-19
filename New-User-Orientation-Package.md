@@ -1,10 +1,10 @@
 ### Our History:
 
-Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by  Nigel, Eric, Kevin and Ben in April 2016. From the start the idea was to create a makerspace, similar to R-Lab in Reading and NADHack in Newbury, that would;  
+Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by  Nigel, Eric, Kevin, Paul and Ben in April 2016. From the start the idea was to create a makerspace, similar to R-Lab in Reading and NADHack in Newbury, that would;  
 * Promote and encouraging technical, scientific, creative and artistic skills through collaboration and education.
 * Provide and maintain shared community workspace and equipment in Basingstoke and the surrounding areas.
 
-Early meetings in pubs soon lead to regular meetings in a classroom at the Four Corner's School. The sense of community  grew rapidly at the Four Corners with regular talks on topics such as robotics, building yurts and the internet of things.
+Early meetings in pubs soon lead to regular meetings at the Four Lanes Community Centre. The sense of community  grew rapidly at the Four Lanes with regular talks on topics such as robotics, building yurts and the internet of things.
 
 The makerspace now occupies the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW.  The front of the building is occupied by [Julian House charity for the homeless.](https://www.julianhouse.org.uk/).
 
@@ -24,7 +24,6 @@ The wiki is the first place to look if you need any information about [[Our Make
 * Twitter  :  [[https://twitter.com/BSK_Makerspace/]]
 * Meetup   :  [[https://www.meetup.com/Basingstoke-Makerspace/]]
 * Instagram:  [[https://www.instagram.com/basingstokemakerspace/]]
-* Discord  :  [[https://discord.gg/vmXYJDw]] for text/voice chat
 * Email    :  admin@basingstokemakerspace.org.uk or ring +447469 770833 to contact a Director
 
 ### The Wider Maker Community
@@ -34,6 +33,7 @@ Support for our makerspace has come in many forms from [[Donated equipment]], to
 * [RLab - Reading Hackspace - ](http://rlab.org.uk/) [[http://rlab.org.uk]]
 * [NADHack - Newbury Makerspace - ](https://www.facebook.com/newburyhackspace) [[https://www.facebook.com/newburyhackspace]]
 * [DeskLodge  - ](http://desklodge.com/) [[http://desklodge.com]]
+Basingstoke tech Scene
 * [Oxford Hackspace  - ](https://oxhack.org/)  [[https://oxhack.org]]
 * [SoMakeIt - Southampton  - ](https://www.somakeit.org.uk/) [[https://www.somakeit.org.uk]]
 * [Swindon Makerspace  - ](https://www.swindon-makerspace.org/) [[https://www.swindon-makerspace.org]]
@@ -55,16 +55,16 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 * **The Governance System** consists of two parts:
    *    Kahootz for formal, access-controlled, non-editable document archives and sensitive information.
    *    The Management section of the wiki, for document preparation, discussion and member summary documents.
-* **The register of names and addresses** of the members is stored on Kahootz accessible by directors only.
-* **The directors** do not take any money out of the business.
+* **The register of names and addresses of the members is stored on Kahootz accessible by directors only.
+* **The directors** are not allowed to take any money out of the business.
 
 ### Membership
 
-   * Membership gives you access to the space 24/7.
-   * We have an open night every Tuesday, most Thursdays there will be talks or demonstrations for members only. Most weekends will find members using the makerspace.
+   * Membership gives you access to the space 24/7. You can bring up to two guests. Guests cannot use equipment.
+   * We have an open night every Tuesday, most Thursdays there will be talks or demonstrations for members or by invitation. Most weekends will find members using the makerspace.
    * Safety is YOUR responsibility.  Visitors under your care are YOUR responsibility 
    * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and feel competent to assess the safety implications.
-   * Users must complete and sign the  MakerSpace User Agreement before using the MakerSpace. Upon completion of the MakerSpace User Agreement form, a MakerSpace ID  and card access will be issued to signify that the completed agreement form has been signed.
+   * Users must complete and sign the  MakerSpace User Agreement before using the MakerSpace. Upon completion of the MakerSpace User Agreement form, an access card will be issued to signify that the completed agreement form has been signed.
    * Basingstoke  MakerSpace membership is available for makers of ages 18 and up.  Under 18 visitors must have a parent or legal guardian sign the agreement form and minors must remain under the control of a designated responsible individual at all times.  
    * Finally, if you wish to cancel your membership please ensure that the Directors understand your reason for leaving so that the workspaces can be made better for all. 
 
@@ -76,11 +76,11 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
  * <div id="Rule 4"> Rule 4 - Contribute to the objectives of the Makerspace </div>
  * <div id="Rule 5"> Rule 5 - Do not place an unwelcome burden of any kind on any individual or organisation, </div>
  * <div id="Rule 6"> Rule 6 - Leave the Makerspace and its occupants in a better situation than you found them. </div>
- * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members, have the final decision on all issues.</div>
+ * <div id="Rule 7"> Rule 7 - Understand that the directors have the final decision on all issues.</div>
 
 ### Health and Safety
 
-* The most important point made in this whole induction is safety.  Members have 24/7 access. This involves personal responsibility, particularly if you are in the building alone.  Take reasonable precautions such as telling somebody that you will be working alone. Carry a phone on your person to call for help in an emergency and think before doing anything that might cause you to end up in hospital. Anything you are not sure of wait until others are present at the makerspace.   
+* The most important point made in this whole induction is safety.  Members have 24/7 access. This involves personal responsibility, particularly if you are in the building alone.  Take reasonable precautions such as telling somebody that you will be working alone. Carry a phone on your person to call for help in an emergency and think before doing anything that might cause you to end up in hospital. For anything you are not sure of wait until others are present at the makerspace. If you can be incapacitated by any equipment avoid use during lone working.  
 
 * We have some insurance, which fortunately has not been tested, and we hope it never will. However, if there was a serious incident here, it is likely that we would have to close the space down, and all of the effort that has been put into making this happen so far would be lost. Taking responsibility for your Health and Safety while you are here is essential for the continuation of the makerspace.  
 
@@ -106,7 +106,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 * You are responsible for things that you bring with you into the space. To date we have been very fortunate and so far we have not had any thieves within the group, but one day it may happen.  Please take care of your possessions while you are here.   
 
-* A convention for tools in the maker space is to use GREEN tape for tools owned by the maker space and GREEN/YELLOW tape for privately owned tools. Similarly materials such as wood that are marked with a GREEN tape have been donated and can be used by anybody without asking. Materials with GREEN/YELLOW tape have been bought by individual members and should not be used without asking.   
+* A convention for tools in the maker space is to use GREEN tape for tools owned by the maker space and GREEN/YELLOW tape for privately owned tools. Similarly materials such as wood that are marked with a GREEN tape have been donated and can be used by anybody without asking. Materials with GREEN/YELLOW tape have been bought by individual members and should not be used without asking.  Assume all unmarked equipment belongs to a member. 
 
 * To protect personal equipment mark it with GREEN/YELLOW tape. Plastic containers should be also marked with the name of the owner.  
  
@@ -119,7 +119,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 * Best advice is to stay mindful when you are using power tools. If you are at all uncertain, stop
 * Be aware of the impact that your work may be having on other members
 * If you feel endangered by someone else’s work, ask them to stop, be civil and find a compromise.
-* Wear PPE - We store PPE on the shelves near the stage and there is absolutely no excuse for not using it.  Bring your own if you prefer, but wear appropriate safety equipment for your activity.
+* Wear [[Personal Protective Equipment]] (PPE) - We store PPE on the shelves near the stage and there is absolutely no excuse for not using it.  Bring your own if you prefer, but wear appropriate safety equipment for your activity.
 
 ***
 
@@ -175,7 +175,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 * Individuals (without special responsibilities) should:-
     * Not attempt fire fighting or other emergency action for which they have not been trained
     * Evacuate the building as soon as the alarm is heard
-    * Assist any disabled employees to evacuate the area
+    * Assist any people with disabilities to evacuate the area
     * Only switch off any equipment which could further compound the risk
     * Check for people in kitchen, toilets and charity if it is safe to do so on the way out. 
     * Report to the assembly point on opposite side of road to the front of the makerspace
@@ -185,8 +185,8 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 ### Securing the space when locking up
 
 * Check the emergency exit is secure
-* Switch off all wall sockets
-* Switch off al lights
+* Switch off all unmarked wall sockets
+* Switch off all lights
 * Lock the Makerspace door
 * Lock the front door 
 
@@ -216,7 +216,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 **Fire exit to right of bar**
 
-* Here is the other fire exit. {Demonstrate opening Door]. The emergency meeting place is left out of the door and then turning immediately right continue up the side of the building to the rear of the makerspace and congregate at the pavement. Only If it is safe make your way to the front of the building, if not remain at the rear. 
+* Here is the other fire exit. [Demonstrate opening Door]. The emergency meeting place is left out of the door and then turning immediately right continue up the side of the building to the rear of the makerspace and congregate at the pavement. Only if it is safe make your way to the front of the building, if not remain at the rear. 
 
 **laser cutter**
 
@@ -228,9 +228,9 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 * NEVER engrave or cut any material containing PVC or vinyl. When engraved, a corrosive agent is produced that could destroy your machine and or produce respiratory problems.  Any non recommended materials being used on the unit should be assessed for potential dangers:- e.g Health & Fire Risks.
 
-* Balsa and coke need soaking to cut 
+* Balsa and cork need soaking to cut 
 
-* NEVER operate the main cutting laser with any of the covers or enclosures removed, and never modify the enclosure. The cutting laser is invisible
+* NEVER operate the main cutting laser with any of the covers or enclosures removed, and never modify the enclosure. The cutting laser is invisible.
 
 * See wiki or use QR code for manuals etc.
 
@@ -242,7 +242,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 **Sewing machine**
 
-* This machine is loaned to the makerspace by Kevin. It can be used by all members. even familiar machines such as this can inflict severe damage to fingers. Seek help if you are unsure.
+* This machine is loaned to the makerspace by Kevin. It can be used by all members. Even familiar machines such as this can inflict severe damage to fingers. Seek help if you are unsure.
 
 **Vinyl cutter**
 
@@ -365,7 +365,7 @@ I also understand that I need to follow the rules of the maker space:
  * <div id="Rule 4"> Rule 4 - Contribute to the objectives of the Makerspace </div>
  * <div id="Rule 5"> Rule 5 - Do not place an unwelcome burden of any kind on any individual or organisation, </div>
  * <div id="Rule 6"> Rule 6 - Leave the Makerspace and its occupants in a better situation than you found them. </div>
- * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members, have the final decision on all issues.</div>
+ * <div id="Rule 7"> Rule 7 - Understand that the directors have the final decision on all issues.</div>
 
 * Users of the MakerSpace are subject to the Makerspace policies and rules available on the wiki. Failure to abide by all applicable policies and procedures may result in suspension or loss of MakerSpace use privileges.
 
@@ -376,7 +376,6 @@ When using the Basingstoke Makerspace, I agree to:
 * Ask for help when I am uncertain of what to do or how to operate equipment.
 * Report accidents and injuries immediately to Makerspace staff.
 * Act responsibly and be courteous to other MakerSpace users.
-* Check in and check out  when entering and exiting.
 * Use safety guidelines and safety gear(glasses, gloves, etc.)
 * The use of video surveillance for safety and security reasons.
 * Work and behave in a way that protects the safety of myself and others.
@@ -389,8 +388,8 @@ When using the Basingstoke Makerspace, I agree NOT to:
 
 * Leave  food and drinks without lids in the Makerspace.
 * Use the Makerspace to create any objects that endanger anyone.
-* Bring alcohol of any kind into the MakerSpace.
-* Use  files, data, images, or any other materials  that will infringe any law or statute, or infringe upon any third-party’s copyright, patent, proprietary or intellectual property rights.
+* Use tools or machinery while under the influence of alcohol. drugs or strong medications.
+* Do anything that will infringe any law or statute, or invalidate our insurance.
 
 When using the Basingstoke Makerspace, I prefer the following:
 
@@ -398,12 +397,15 @@ When using the Basingstoke Makerspace, I prefer the following:
 
 * I am/am not happy (please select) for the makerspace to use a name and image of me on the membership board (see [[Privacy policy]] ).
 
+* I am/am not happy to be contacted by email by the makerspace for news letters or other updates.
+
+
 
 Signed by                :
 
 Full name                :
 
-Emergency contact details:
+Emergency name and phone number:
 
 Orientation provided by  :
 
