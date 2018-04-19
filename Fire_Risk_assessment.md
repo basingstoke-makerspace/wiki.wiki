@@ -5,11 +5,11 @@
    * Premises Name: Basingstoke Makerspace
    * Address: Maritime House, 65, New Rd, Basingstoke RG21 7PW.
    * Shared responsibility: Building shared with Julian House Homeless charity
-   * Responsible person: ???
-   * Position: Director
+   * Responsible person: S.Davidson
+   * Position: Committee member
    * Date of assessment: 10/1/2018
-   * Carried out by: ????
-   * Position: Director
+   * Carried out by: Ben Norris, Nigel Berrie, Steve Davidson
+   * Position: Director, Director, committee member.
    * Use of Premises: Makerspace - community workshop where members work on projects related to technology crafts and arts
    * Useful reference https://www.gov.uk/government/publications/making-your-premises-safe-from-fire
     
@@ -17,8 +17,8 @@
 * Occupancy
 
     * Times in use:                Weekdays and weekends - 24 Hours
-    * Total numbers of staff:      Weekdays and weekends - 24 Hours
-    * Typical Persons Present:     Weekdays 0-20  Weekends 0-40
+    * Total numbers of members:    0-22 (may increase with time)
+    * Typical Persons Present:     Weekdays 0-20  Weekends 0-20
  
 
 * Size 
