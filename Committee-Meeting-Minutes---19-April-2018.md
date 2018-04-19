@@ -1,3 +1,5 @@
+These notes are in the process of being written
+
 ## Present
 * Nigel Berrie (Director)
 * Steve Davidson (Committee Member )
