@@ -22,9 +22,8 @@ Meeting opened 8pm.
 
 Steve Davidson had circulated copies of proposed orientation package to all directors on Tuesday 17th April 2018.
 Update suggestions from Nigel Berrie and Ben Norris were included during the course of the meeting. A trial with member with a handicap that involved wheelchair access highlighted the following issues:
-* Toilet access was not practical
-  *    A solution has been identified by Eric and he has contacted the makerspace owner to get permission to make the modifications.
-* While wheelchair access to the fire exit  the right of the bar  
+* Toilet access was not practical - A solution has been identified by Eric and he has contacted the makerspace owner to get permission to make the modifications.
+* Wheelchair access to the fire exit to the right of the bar is not practical without structurally altering the building. The specific member said that in an emergency he could leave the wheelchair and manoeuvre himself out of the door should the other exit not be accessible.    
 
 It was agreed that once the procedure for door access was included, the updated document would be accepted as the "Makerspace new member orientation package" and added to the formal documents on Kahootz. __Action SD__
 
