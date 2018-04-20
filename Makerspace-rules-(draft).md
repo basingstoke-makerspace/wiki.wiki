@@ -1,9 +1,4 @@
-> NOTE ... The Directors have NOT yet agreed these rules. They are essentially a copy of NadHack's rules placed here as a basis for discussion. These rules seem preferable to Rlab's rules as they are statements of principles (like a constitution) with rules emerging as specific example of the principles)
-***
 
-
-
-## Rules
 
  * <div id="Rule 1"> Rule 1 - Be safe </div>
  * <div id="Rule 2"> Rule 2 - Be nice to people </div> 
@@ -11,13 +6,13 @@
  * <div id="Rule 4"> Rule 4 - Contribute to the objectives of the Makerspace </div>
  * <div id="Rule 5"> Rule 5 - Do not place an unwelcome burden of any kind on any individual or organisation, </div>
  * <div id="Rule 6"> Rule 6 - Leave the Hackspace and its occupants in a better situation than you found them. </div>
- * <div id="Rule 7"> Rule 7 - Understand that he directors elected by members have the final decision on all issues.</div>
+ * <div id="Rule 7"> Rule 7 - Understand that the directors have the final decision on all issues.</div>
 
 
 
 ### Safety
 
-   * Safety is YOUR responsibility.  Junior members under your care are YOUR responsibility 
+   * Safety is YOUR responsibility.  Visitors under your care are YOUR responsibility 
    * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications.
 
 ### Be Nice to People
