@@ -5,8 +5,7 @@
 * [[Electronic equipment]]
 * [[Computer equipment]]
 * [[General tools]]
-* [[Kitchen equipment]]
-* [[Furniture]]
+* [[Furniture and fittings]]
 
 **Usage guides**
 
