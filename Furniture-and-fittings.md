@@ -4,7 +4,7 @@
 <table><tbody><tr><td>
 
 * [[Kitchen equipment]]
-* [[Box radio]]
+* [[Cube radio]]
 * [[CO2 fire extinguishers]]
 * [[Water fire extinguishers]]
 * [[Conference table]]
