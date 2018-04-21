@@ -7,6 +7,7 @@
 
 
 </td><td>
+
 **Powered hand tools**
 
 * [[Circular saw]]
