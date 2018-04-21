@@ -7,16 +7,6 @@
 * [[Two Wharfdale speakers]]
 * [[Two bookshelf speakers]]
 
-
-**Computers & Monitors**
-
-* [[Proview Monitor]]
-* [[LOC monitor]]
-* [[LOC monitor 2]]
-* [[Dell monitor]]
-* [[Dell monitor 2]]
-* [[HP monitor]]
-
 **Scanners and printers**
 
 * [[Sca 600 USB scannern express]]
