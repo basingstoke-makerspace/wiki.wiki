@@ -5,6 +5,7 @@
 * [[Electronic equipment]]
 * [[Computer equipment]]
 * [[General tools]]
+* [[Project equipment]]
 * [[Furniture and fittings]]
 
 **Usage guides**
