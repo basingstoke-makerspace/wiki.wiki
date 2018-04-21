@@ -1,8 +1,21 @@
 <table><tbody><tr><td>
 
-[[Laser printer]]
+**Peripherals**
+
+* [[Laser printer]]
+
+**Monitors**
+
+* [[Proview Monitor]]
+* [[LOC monitor]]
+* [[LOC monitor 2]]
+* [[Dell monitor]]
+* [[Dell monitor 2]]
+* [[HP monitor]]
 
 </td><td>
+
+**Computers**
 
 * [[Computer 1]]
 * [[Computer 2]]
