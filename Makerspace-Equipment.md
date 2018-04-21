@@ -26,6 +26,7 @@
 
 * [[Laser Cutter]]
 * [[Lulzbot Taz 4 3D Printer]]
+* [[Big box 3D Printer]]
 * [[Metal working CNC mill]]
 * [[X-Carve CNC Carving Machine]]
 * [[Foison C24 Vinyl Cutter]]
