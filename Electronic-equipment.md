@@ -11,6 +11,11 @@
 **Computers & Monitors**
 
 * [[Proview Monitor]]
+* [[LOC monitor]]
+* [[LOC monitor 2]]
+* [[Dell monitor]]
+* [[Dell monitor 2]]
+* [[HP monitor]]
 
 **Scanners and printers**
 
@@ -31,6 +36,11 @@
 * [[UHF attenuator]]
 * [[TE430 RF Modulator]]
 * [[ADVA network management rack]]
+* [[Drake earth station receiver]]
+* [[NTSC test signal generator]]
+* [[Goldstor Pracston Oscilloscope]]
+* [[19 inch rack]]
+
 
 
 
