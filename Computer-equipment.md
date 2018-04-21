@@ -1,4 +1,21 @@
- 
+<table><tbody><tr><td>
+
+[[Laser printer]]
+
+</td><td>
+
+* [[Computer 1]]
+* [[Computer 2]]
+* [[Computer 3]]
+
+
+
+</td></tr></tbody></table> 
+
+
+
+
+**Wishlist 
 
 
 
