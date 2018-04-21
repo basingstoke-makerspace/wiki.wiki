@@ -2,3 +2,9 @@
 * [[Box radio]]
 * [[CO2 fire extinguishers]]
 * [[Water fire extinguishers]]
+* [[Conference table]]
+* [[Cupboard]]
+* [[Fourteen chairs]]
+* [[Three Corner Desks]]
+* [[Seven Rectangular Desks]]
+
