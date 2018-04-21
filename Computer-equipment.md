@@ -1,8 +1,5 @@
 <table><tbody><tr><td>
 
-**Peripherals**
-
-* [[Laser printer]]
 
 **Monitors**
 
@@ -21,7 +18,12 @@
 * [[Computer 2]]
 * [[Computer 3]]
 
+</td><td>
 
+
+**Peripherals**
+
+* [[Laser printer]]
 
 </td></tr></tbody></table> 
 
