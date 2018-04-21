@@ -1,4 +1,4 @@
-**Specific equipment**
+**Powered hand tools**
 
-* [[Hand Mitre saw]]
+* [[Circular saw]]
 
