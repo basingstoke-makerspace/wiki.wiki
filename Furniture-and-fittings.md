@@ -7,6 +7,7 @@
 * [[Cube radio]]
 * [[CO2 fire extinguishers]]
 * [[Water fire extinguishers]]
+* [[First Aid equipment]]
 * [[Conference table]]
 
 
