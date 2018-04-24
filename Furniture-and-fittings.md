@@ -27,6 +27,10 @@
 
 * [[Cube radio]] 
 * [[Clock]]
+* [[Air Conditioner]]
+* [[Oil heater]]
+* [[Fan heater]]
+* [[Fan heater 2]]
 
 
 
