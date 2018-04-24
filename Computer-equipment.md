@@ -18,6 +18,14 @@
 * [[Computer 2]]
 * [[Computer 3]]
 
+**Network equipment**
+
+* [[Netgear 5 port hub 1]]
+* [[Netgear 5 port hub 2]]
+* [[Netgear 5 port hub 3]]
+* [[Netgear 12 port hub]]
+* [[Linksys router]]
+
 </td><td>
 
 
