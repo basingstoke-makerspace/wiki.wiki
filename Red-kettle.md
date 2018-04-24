@@ -13,6 +13,6 @@ Donated By Steve Davidson
 
 </td><td>
 
-![Red kettle ](https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3281.JPG)
+<img "height=200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3281.JPG">
 
 </td></tr></tbody></table>
