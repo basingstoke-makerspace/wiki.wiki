@@ -18,10 +18,16 @@
 **Furniture**
 
 * [[Conference table]]
-* [[Cube radio]]* [[Cupboard]]
+* [[Cupboard]]
 * [[Fourteen chairs]]
 * [[Three Corner Desks]]
 * [[Seven Rectangular Desks]]
+
+**Fittings**
+
+* [[Cube radio]] 
+* [[Clock]]
+
 
 
 </td></tr></tbody></table>
