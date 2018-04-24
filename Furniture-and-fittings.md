@@ -1,19 +1,24 @@
-
-
-
 <table><tbody><tr><td>
 
-* [[Kitchen equipment]]
-* [[Cube radio]]
+**Kitchen equipment**
+
+* [[Red kettle]] 
+* [[White kettle]]
+* [[Microwave]]
+* [[Fridge]]
+
+**Safety equipment**
+
 * [[CO2 fire extinguishers]]
 * [[Water fire extinguishers]]
 * [[First Aid equipment]]
-* [[Conference table]]
-
 
 </td><td>
 
-* [[Cupboard]]
+**Furniture**
+
+* [[Conference table]]
+* [[Cube radio]]* [[Cupboard]]
 * [[Fourteen chairs]]
 * [[Three Corner Desks]]
 * [[Seven Rectangular Desks]]
