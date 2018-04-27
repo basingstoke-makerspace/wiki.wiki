@@ -9,6 +9,7 @@
 * [[Dell monitor]]
 * [[Dell monitor 2]]
 * [[HP monitor]]
+* [[CRT Monitor]]
 
 </td><td>
 
