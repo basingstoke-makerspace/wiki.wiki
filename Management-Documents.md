@@ -34,6 +34,7 @@ The objectives of the association are:
 * Fire Safety: Steve Davidson
 * Training: [[Ben]], [[Eric]], Steve Davidson, Steve Hawtin
 * User accounts/ Card access: [[Ben]]
+* Equipment officer: Steve Davidson
 
 
 </td></tr></tbody></table>
