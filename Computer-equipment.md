@@ -39,6 +39,7 @@
 * [[Netgear 5 port hub 3]]
 * [[Netgear 12 port hub]]
 * [[Linksys router]]
+* [[Network equipment in bar]]
 
 </td></tr></tbody></table> 
 
