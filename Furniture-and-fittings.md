@@ -12,6 +12,7 @@
 * [[CO2 fire extinguishers]]
 * [[Water fire extinguishers]]
 * [[First Aid equipment]]
+* [[Master Keylock]]
 
 </td><td>
 
