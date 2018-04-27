@@ -1,4 +1,4 @@
-These notes are in the process of being written
+**These notes are still in the process of being written**
 
 ## Present
 * Nigel Berrie (Director)
@@ -14,7 +14,7 @@ These notes are in the process of being written
 1. Carryout fire risk assessment.
 1. AOB
 
-##Minutes
+## Minutes
 
 Meeting opened 8pm. 
 
