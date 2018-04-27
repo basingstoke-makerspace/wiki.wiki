@@ -3,13 +3,14 @@ Basingstoke Makerspace is a [limited non-profit company](https://beta.companiesh
 <table><tbody><tr><td>
 
 * **Directors** from in April 2016 are [[Nigel]], [[Eric]], [[Kevin]] and [[Ben]] 
-* **Person appointed to chair** meetings of the directors: [[Nigel]]?
+* **Person appointed to chair** meetings of the directors: [[Nigel]]
 * **[[Articles of Association]]**
 * **[Company house information](https://beta.companieshouse.gov.uk/company/10742431)**
 * **The Governance System** consists of two parts:
    *    Kahootz for formal, access-controlled, non-editable document archives and sensitive information.
    *    The Management section of the wiki, for document preparation, discussion and member summary documents.
-* **Director's register of names and addresses** of the members is stored on Kahootz.
+* **Director's register of names and addresses** of the members are updated on Kahootz once a month by Ben.
+* A committee of members that actively contribute to the maker space meet monthly to discuss issues with the directors
 
 ### Objectives
 
@@ -21,8 +22,18 @@ The objectives of the association are:
 
 </td><td>
 
+**Minutes**
 
 * [[Committee-Meeting-Minutes---5-April-2018]]
 * [[Committee-Meeting-Minutes---19-April-2018]]
+
+**Roles**
+Financial accounts: [[Kevin]]
+Management electronic system: [[Kevin]]
+Fire Safety: Steve Davidson
+Training: [[Ben]], [[Eric]], Steve Davidson, Steve Hawtin
+User accounts/ Card access: [[Ben]]
+
+
 </td></tr></tbody></table>
 
