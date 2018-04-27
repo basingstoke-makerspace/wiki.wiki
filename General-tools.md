@@ -3,7 +3,7 @@
 **Hand tools**
 
 * [[Hand mitre saw]]
-* [[yellow torch]]
+* [[Yellow torch]]
 
 **Bench tools**
 * [[Drill press]]
