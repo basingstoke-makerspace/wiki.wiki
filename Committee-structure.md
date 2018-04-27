@@ -1,4 +1,4 @@
-This page has been proposed but not ratified by directors
+This page has been proposed but not ratified by directors.
 
 
 **Board of Directors**
