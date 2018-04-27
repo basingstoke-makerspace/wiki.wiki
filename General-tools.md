@@ -5,7 +5,11 @@
 * [[Hand mitre saw]]
 * [[yellow torch]]
 
-
+**Bench tools**
+* [[Drill press]]
+* [[Drill sharpener 1]]
+* [[Drill sharpener 2]]
+* [[Benchtop Grindstone]]
 
 </td><td>
 
