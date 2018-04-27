@@ -10,7 +10,7 @@ Basingstoke Makerspace is a [limited non-profit company](https://beta.companiesh
    *    Kahootz for formal, access-controlled, non-editable document archives and sensitive information.
    *    The Management section of the wiki, for document preparation, discussion and member summary documents.
 * **Director's register of names and addresses** of the members are updated on Kahootz once a month by Ben.
-* A committee of members that actively contribute to the maker space meet monthly to discuss issues with the directors
+* **A committee** of members that actively contribute to the maker space meet monthly to discuss issues with the directors
 
 ### Objectives
 
