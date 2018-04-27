@@ -34,14 +34,15 @@ It was agreed that the emergency procedure from the orientation package would be
 ### Review Member User Agreement.
 
 The updated document was  accepted as the current "Member User Agreement" and would be added to the formal documents on Kahootz. __Action SD__
-
   
 ### Carryout fire risk assessment.
 
 A formal [[Fire_Risk_assessmentFire_Risk_assessment]] was carried out. The critical conclusions were :
 
 * We need to urgently procure fire extinguishers
-* We need to test emergency procedures and make sure emergency lighting is working
+* We need to test emergency procedures and make sure emergency lighting is working.
+* Steve Davidson was appointed as the responsible person for fire safety.
+* The risk assessment will be copied to Kahoots for archiving. __Action SD__
 
 ### AOB
 
