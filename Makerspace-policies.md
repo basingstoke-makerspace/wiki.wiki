@@ -3,6 +3,9 @@
     * [[What to do in an emergency]]
     * Reporting an accident
 
+* Management
+    * [[Management Documents]]
+
 * Membership policies
     * [[Become a Member]]
     * [[Makerspace rules (draft)]]
