@@ -28,11 +28,12 @@ The objectives of the association are:
 * [[Committee-Meeting-Minutes---19-April-2018]]
 
 **Roles**
-Financial accounts: [[Kevin]]
-Management electronic system: [[Kevin]]
-Fire Safety: Steve Davidson
-Training: [[Ben]], [[Eric]], Steve Davidson, Steve Hawtin
-User accounts/ Card access: [[Ben]]
+
+* Financial accounts: [[Kevin]]
+* Management electronic system: [[Kevin]]
+* Fire Safety: Steve Davidson
+* Training: [[Ben]], [[Eric]], Steve Davidson, Steve Hawtin
+* User accounts/ Card access: [[Ben]]
 
 
 </td></tr></tbody></table>
