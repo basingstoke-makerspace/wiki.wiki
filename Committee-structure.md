@@ -1,7 +1,11 @@
+This page has been proposed but not ratified by directors
+
+
 **Board of Directors**
 
 The most senior leadership responsible for ensuring that the space is run safely and legally. 
 Directors may or may not be committee members.
+
 The board has no direct right to make decisions for the committee but does have a veto over any committee decision it feels is not safe or legal. Any use of the veto must be explained to the membership at an EGM (Emergency General Meeting).
 Directors will be elected in line with the articles of association.
 
