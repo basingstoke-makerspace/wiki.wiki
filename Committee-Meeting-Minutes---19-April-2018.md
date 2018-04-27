@@ -38,6 +38,14 @@ The updated document was  accepted as the current "Member User Agreement" and wo
   
 ### Carryout fire risk assessment.
 
+A formal [[fire risk assessment]] was carried out. The critical conclusions were :
+
+* We need to urgently procure fire extinguishers
+* We need to test emergency procedures and make sure emergency lighting is working
+
+The detailed risk 
+
+
 
 ### AOB
 
