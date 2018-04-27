@@ -26,13 +26,13 @@ Basingstoke Makerspace is a [limited non-profit company](https://beta.companiesh
 
 **Roles**
 
-* Financial accounts: [[Kevin]]
-* Management electronic system: [[Kevin]]
-* Fire Safety: Steve Davidson
-* Training: [[Ben]], [[Eric]], Steve Davidson, Steve Hawtin
-* User accounts/ Card access: [[Ben]]
-* Equipment officer: Steve Davidson
-* Wiki maintainence: Steve Davidson
+* **Financial accounts:** [[Kevin]]
+* **Management system:** [[Kevin]]
+* **Fire Safety:** Steve Davidson
+* **Training:** [[Ben]], [[Eric]], Steve Davidson, Steve Hawtin
+* **Membership Secretary:** [[Ben]]
+* **Equipment officer:** Steve Davidson
+* **Wiki maintenance:** Steve Davidson
 
 
 </td></tr></tbody></table>
