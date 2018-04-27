@@ -19,6 +19,8 @@ Basingstoke Makerspace is a [limited non-profit company](https://beta.companiesh
 
 </td><td>
 
+* [[Committee structure]]
+
 **Minutes**
 
 * [[Committee-Meeting-Minutes---5-April-2018]]
