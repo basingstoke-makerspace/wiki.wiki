@@ -12,7 +12,7 @@ Basingstoke Makerspace is a [limited non-profit company](https://beta.companiesh
 * **Formal register of names and addresses** of  members are uploaded on Kahootz once a month by Ben.
 * **A committee** of members that actively contribute to the maker space meet monthly to discuss issues with the directors
 
-### Objectives of the association
+### Objectives of the Association
 
 * to promote and encourage technical, scientific, creative and artistic skills through collaboration  and education.
 * to provide and maintain shared community workspace and equipment in Basingstoke and the surrounding areas.
