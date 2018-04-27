@@ -43,10 +43,6 @@ A formal [[Fire_Risk_assessmentFire_Risk_assessment]] was carried out. The criti
 * We need to urgently procure fire extinguishers
 * We need to test emergency procedures and make sure emergency lighting is working
 
-The detailed risk 
-
-
-
 ### AOB
 
 Meeting closed 9:30
