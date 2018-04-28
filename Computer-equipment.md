@@ -10,6 +10,7 @@
 * [[Dell monitor 2]]
 * [[HP monitor]]
 * [[CRT Monitor]]
+* [[TV Display]]
 
 </td><td>
 
