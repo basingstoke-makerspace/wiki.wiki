@@ -12,7 +12,8 @@
 * [[Hammer and chisels]]
 * [[Saws]]
 * [[Hacksaws]]
-
+* [[Donated toolbox]]
+* [[Donated tool box 2]]
 
 **Bench tools**
 * [[Drill press]]
@@ -39,8 +40,6 @@
 * [[Marks tool box]]
 * [[Mark's Power tool]]
 * [[Marks Power drill]]
-* [[Donated toolbox]]
-* [[Donated tool box 2]]
 * [[X-Carve Box mill pieces]]
 * [[Bench vice]]
 
