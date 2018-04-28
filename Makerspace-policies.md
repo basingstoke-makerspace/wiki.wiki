@@ -33,7 +33,7 @@
     * Responsible people 
 
 * Health and Safety Risk Assessments
-    * [[Fire_Risk_assessment]]  - In progress Jan 2018 
+    * [[Fire_Risk_assessment]]  - Completed see [[Committee-Meeting-Minutes---19-April-2018]] 
     * Single person working procedure
     * Unattended equipment operation
     * Asbestos (none known)
