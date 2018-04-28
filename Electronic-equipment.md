@@ -30,6 +30,19 @@
 * [[NTSC test signal generator]]
 * [[Goldstor Pracston Oscilloscope]]
 * [[19 inch rack]]
+* [[Multimeter 1]]
+* [[Multimeter 2]]
+* [[Bench power supply 1]]
+* [[Bench power supply 2]]
+* [[Soldering iron station 1]]
+* [[Soldering iron station 2]]
+* [[Universal counter]]
+* [[Digital oscilloscope]]
+* [[Analogue Oscilloscope]]
+* [[Pulse generator Philips]]
+* [[Maplin Wide Band Signal Generator]]
+* [[White heater]]
+* [[Lyons signal generator]]
 
 
 
