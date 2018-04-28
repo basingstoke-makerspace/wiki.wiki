@@ -6,6 +6,7 @@ Basingstoke Makerspace is a [limited non-profit company](https://beta.companiesh
 * **Person appointed to chair** directors meetings: [[Nigel]]
 * **[[Articles of Association]]**
 * **[Company house information](https://beta.companieshouse.gov.uk/company/10742431)**
+* **[[Committee structure]]**
 * **The Electronic Governance System** consists of two parts:
    *    Kahootz for formal, access-controlled, non-editable document archives and sensitive information.
    *    The Management section of the wiki, for document preparation, discussion and member summary documents.
@@ -18,8 +19,6 @@ Basingstoke Makerspace is a [limited non-profit company](https://beta.companiesh
 * to provide and maintain shared community workspace and equipment in Basingstoke and the surrounding areas.
 
 </td><td>
-
-* [[Committee structure]]
 
 **Minutes**
 
