@@ -1,5 +1,10 @@
 <table><tbody><tr><td>
 
+
+**Powered hand tools**
+
+* [[Circular saw]]
+
 **Hand tools**
 
 * [[Hand mitre saw]]
@@ -16,10 +21,6 @@
 * [[Benchtop Grindstone]]
 
 </td><td>
-
-**Powered hand tools**
-
-* [[Circular saw]]
 
 **Floor tools**
 
