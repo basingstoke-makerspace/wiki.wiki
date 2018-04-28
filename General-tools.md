@@ -21,6 +21,15 @@
 
 * [[Circular saw]]
 
+**Floor tools**
+
+* [[Workbench 1]]
+* [[workbench 2]]
+* [[Step ladder]]
+* [[Step ladder 2]]
+* [[Green Vacuum Cleaner]]
+* [[Vortex vacuum cleaner]]
+
 **Members tools**
 
 * [[Steve Toolbox]]
@@ -30,20 +39,6 @@
 * [[Mark's Power tool]]
 * [[Marks Power drill]]
 * [[Donated toolbox]]
-* [[Multimeter 1]]
-* [[Multimeter 2]]
-* [[Bench power supply 1]]
-* [[Bench power supply 2]]
-* [[Soldering iron station 1]]
-* [[Soldering iron station 2]]
-* [[Universal counter]]
-* [[Digital oscilloscope]]
-* [[Analogue Oscilloscope]]
-* [[Creative camera]]
-* [[Pulse generator Philips]]
-* [[Maplin Wide Band Signal Generator]]
-* [[White heater]]
-* [[Lyons signal generator]]
 * [[Donated tool box 2]]
 * [[X-Carve Box mill pieces]]
 * [[Bench vice]]
