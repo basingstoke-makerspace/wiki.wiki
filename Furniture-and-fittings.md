@@ -32,6 +32,7 @@
 * [[Oil heater]]
 * [[Fan heater]]
 * [[Fan heater 2]]
+* [[White heater]]
 
 
 
