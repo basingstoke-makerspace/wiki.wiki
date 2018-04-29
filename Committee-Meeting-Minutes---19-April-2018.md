@@ -67,7 +67,7 @@ The detailed conclusions were :
 
 ### AOB
 
-During the testing of the orientation package it was obvious that a member in the wheelchair cannot use the fire exit to the right of the bar or hit the fire alarm. This means that members in a wheel chair need individual safety assessments. The specific member involved on this occasion said that in an emergency he knew he could leave the wheelchair and get out of the door without help. We agreed that in this case it would not be necessary to prohibit lone working.
+During the testing of the orientation package it was obvious that a member in a wheelchair cannot use the fire exit to the right of the bar or hit the fire alarm. This means that members with specific disabilities need individual safety assessments. The makerspace member involved on this occasion said that in an emergency he knew he could leave the wheelchair and get out of the door without help. We agreed that in this case it would not be necessary to prohibit lone working.
 
 Meeting closed 9:30pm
 
