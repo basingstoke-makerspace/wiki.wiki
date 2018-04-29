@@ -65,7 +65,14 @@ The detailed conclusions were :
    * Publish emergency plan on wiki                      __Action SD__    Completed
    * Execute fire drill                                  __Action SD__
 
+   • Hazards for people with physical impairments cannot be completely eliminated at the current makerspace.
+   • We will need to advise visitors of the risks, and manage the risks on a per visit basis.
+   • Large events for the public should have a separate risk assessment, to reduce risk to tolerable.
+
+
 ### AOB
+
+During the testing of the orientation package it was obvious that a member in the wheelchair cannot use the fire exit to the right of the bar or hit the fire alarm. This means that members in a wheel chair need individual safety assessments. The specific member involved on this occasion said that in an emergency he knew he could leave the wheelchair and get out of the door without help. We agreed that in this case it would not be necessary to prohibit lone working.
 
 Meeting closed 9:30
 
