@@ -37,12 +37,31 @@ The updated document was  accepted as the current "Member User Agreement" and wo
   
 ### Carryout fire risk assessment.
 
-A formal [[Fire_Risk_assessmentFire_Risk_assessment]] was carried out. The critical conclusions were :
+A formal [[Fire_Risk_assessmentFire_Risk_assessment]] was carried out.
 
-* We need to urgently procure fire extinguishers
+The critical conclusions were :
+
+* We need to urgently procure fire extinguishers (Eric is doing this)
 * We need to test emergency procedures and make sure emergency lighting is working.
 * Steve Davidson was appointed as the responsible person for fire safety.
 * The risk assessment will be copied to Kahoots for archiving. __Action SD__
+
+The detailed conclusions were :
+
+   * Guidance is given to new members on lone working, especially for equipment and processes with high risk.
+   * Hazards for people with physical impairments cannot be completely eliminated at the current makerspace.
+   * We will need to advise visitors of the risks, and manage the risks on a per visit basis.
+   * Large events for the public should have a separate risk assessment, to reduce risk to tolerable.
+
+   * Emergency lights green to white issue              __Action SD__
+   * Check fire extinguishers, mounting and locations   __Action SD __    In process by Erik
+   * Keep clear policy for exit routes.          
+   * Rear of bar Problem                                 __Action SD __   Completed by Erik
+   * Keep front of building free of flammable materials
+
+   * Publish escape plan on wiki                         __Action SD__    Completed
+   * Publish emergency plan on wiki                      __Action SD__    Completed
+   * Execute fire drill                                  __Action SD__
 
 ### AOB
 
