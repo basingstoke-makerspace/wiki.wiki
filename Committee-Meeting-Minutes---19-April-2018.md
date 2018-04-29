@@ -43,6 +43,10 @@ The critical conclusions were :
 * We need to test emergency procedures and make sure emergency lighting is working.
 * Steve Davidson was appointed as the responsible person for fire safety.
 * The risk assessment will be copied to Kahoots for archiving. __Action SD__
+• Hazards for people with physical impairments cannot be completely eliminated at the current makerspace.
+• We will need to advise visitors with disabilities of the risks, and manage the risks on a per individual basis.
+• Large events for the public should have a separate risk assessment, to reduce risk to tolerable.
+
 
 The detailed conclusions were :
 
