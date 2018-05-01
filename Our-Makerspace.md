@@ -5,6 +5,7 @@ Join us and see our [[Activities and Projects]] and new [[Project Suggestions...
 We would especially like to thank all that have [[Donated equipment]] to the Makerspace.
 
 * Makerspace Information
+   * [[What is a Makerspace?]]
    * [[New User Orientation Package]]
    * [[What to do in an Emergency]]
    * [[Members]]
