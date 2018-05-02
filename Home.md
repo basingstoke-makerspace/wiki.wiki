@@ -30,6 +30,4 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 **Be sure to ask for a car pass and display it CLEARLY.**
 
-# **WARNING  £100 FINE**
-
 [[How to edit this wiki?]]
