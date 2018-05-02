@@ -1,5 +1,7 @@
 You can click on the makerspace logo in the navigation box at any time to return to this page
 
+<table><tbody><tr><td>
+
 * [[Our Makerspace]]
 
 <a name="bookmark1" ></a>
@@ -10,6 +12,10 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Events and Talks]]
 
+
+</td><td>
+
+
 * [[Makerspace policies]]
 
 * [[Management Documents]]
@@ -17,6 +23,12 @@ You can click on the makerspace logo in the navigation box at any time to return
 * [[Contact details]]
 
 * [[How to edit this wiki?]] 
+
+
+
+
+</td></tr></tbody></table> 
+
 
 **WARNING £100 MAKERSPACE PARKING FINE**
 
