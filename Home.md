@@ -2,21 +2,21 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 <table><tbody><tr><td>
 
-* [[Our Makerspace]]
+*** [[Our Makerspace]]**
 
-* [[Makerspace Equipment]] 
+*** [[Makerspace Equipment]] **
 
-* [[Activities and Projects]] 
+*** [[Activities and Projects]] **
 
-* [[Events and Talks]]
+*** [[Events and Talks]]**
 
-* [[Makerspace policies]]
+*** [[Makerspace policies]]**
 
-* [[Management Documents]]
+*** [[Management Documents]]**
 
-* [[Contact details]]
+*** [[Contact details]]**
 
-* [[How to edit this wiki?]] 
+*** [[How to edit this wiki?]] **
 
 </td><td>
 
