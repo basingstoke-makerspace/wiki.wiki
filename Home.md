@@ -28,7 +28,7 @@ You can click on the makerspace logo in the navigation box at any time to return
 </td></tr></tbody></table> 
 
 
-<CENTER> **WARNING £100 MAKERSPACE PARKING FINE** </CENTER>
+                **WARNING £100 MAKERSPACE PARKING FINE** 
 
 * Parking at the makerspace without a car pass could result in a £100 fine. 
 
