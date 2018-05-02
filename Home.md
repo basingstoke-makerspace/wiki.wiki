@@ -16,7 +16,7 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Contact details]]
 
-*** [[How to edit this wiki?]] **
+* [[How to edit this wiki?]] 
 
 </td><td>
 
