@@ -22,7 +22,7 @@ You can click on the makerspace logo in the navigation box at any time to return
 
  **WARNING £100 MAKERSPACE PARKING FINE** 
 
-   * Parking at the makerspace without a car pass could result in a £100 fine. 
+   * Parking at the makerspace without a car pass can result in a £100 fine. 
 
    * To avoid the £100 fine the car pass must be **CLEARLY displayed in the front windscreen**. 
 
