@@ -12,9 +12,9 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Makerspace policies]]
 
-*** [[Management Documents]]**
+* [[Management Documents]]
 
-*** [[Contact details]]**
+* [[Contact details]]
 
 *** [[How to edit this wiki?]] **
 
