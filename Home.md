@@ -1,6 +1,6 @@
 You can click on the makerspace logo in the navigation box at any time to return to this page
 
-<table><tbody><tr><td>#
+<table><tbody><tr><td>
 
 * [[Our Makerspace]]
 
