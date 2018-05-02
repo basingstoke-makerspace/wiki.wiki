@@ -6,11 +6,11 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Makerspace Equipment]]
 
-* ** [[Activities and Projects]] **
+* [[Activities and Projects]] 
 
-*** [[Events and Talks]]**
+* [[Events and Talks]]
 
-*** [[Makerspace policies]]**
+* [[Makerspace policies]]
 
 *** [[Management Documents]]**
 
