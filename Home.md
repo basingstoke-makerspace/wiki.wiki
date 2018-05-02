@@ -4,8 +4,6 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 * [[Our Makerspace]]
 
-<a name="bookmark1" ></a>
-
 * [[Makerspace Equipment]] 
 
 * [[Activities and Projects]] 
