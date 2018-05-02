@@ -20,7 +20,7 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 </td><td>
 
-
+                                  
 </td><td>
 
  **WARNING £100 MAKERSPACE PARKING FINE** 
