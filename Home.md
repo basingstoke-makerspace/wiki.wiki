@@ -29,7 +29,9 @@ You can click on the makerspace logo in the navigation box at any time to return
 
    * To avoid the £100 fine the car pass must be **CLEARLY displayed in the front windscreen**. 
 
-   * In practice, the parking company will take a picture of the windscreen from a vantage point one metre in front of your front bumper. If the car pass is not visible in this picture you will be judged not to have displayed it CLEARLY. 
+   * The parking company take pictures of the windscreen from a vantage point one metre in front of your front bumper. 
+
+   * If the car pass is not visible in this picture you will be judged not to have displayed it CLEARLY. 
 
    * A pass can be on top of the dashboard without being CLEARLY visible from in front of the car. 
 
