@@ -2,21 +2,22 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 <table><tbody><tr><td>
 
-* [[Our Makerspace]]                                
+    * [[Our Makerspace]]                                
 
-* [[Makerspace Equipment]]
+    * [[Makerspace Equipment]]
 
-* [[Activities and Projects]] 
+    * [[Activities and Projects]] 
 
-* [[Events and Talks]]
+    * [[Events and Talks]]
 
-* [[Makerspace policies]]
+    * [[Makerspace policies]]
 
-* [[Management Documents]]
+    * [[Management Documents]]
 
-* [[Contact details]]
+    * [[Contact details]]
 
-* [[How to edit this wiki?]] 
+    * [[How to edit this wiki?]] 
 
 </td></tr></tbody></table>
+
  WARNING £100 MAKERSPACE PARKING FINE - The car pass must be **CLEARLY displayed in the front windscreen**. A picture of the windscreen from a vantage point one metre in front of your car must show the car pass. If it is not visible in the picture you have not displayed it CLEARLY.
