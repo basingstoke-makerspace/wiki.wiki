@@ -2,7 +2,7 @@ You can click on the makerspace logo in the navigation box at any time to return
 
 <table><tbody><tr><td>
 
-* [[Our Makerspace]]
+* [[Our Makerspace]]                                
 
 * [[Makerspace Equipment]]
 
