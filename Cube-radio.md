@@ -4,7 +4,6 @@ Asset 2 Cube radio
 * Owned by MakerSpace Donated By Steve Davidson
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
-* None
 * Operational status: Fully operational
 * PAT testing status: Not tested 
 * Location: Bar area 
@@ -13,6 +12,6 @@ Asset 2 Cube radio
 * Purchase Date 06-Jan-18
 * Last Updated 31/03/2018 23:32
 </td><td> 
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
 </td></tr></tbody></table>  
  
