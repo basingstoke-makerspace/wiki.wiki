@@ -1,3 +1,5 @@
+<table><tbody><tr><td>
+
 Asset 2 Cube radio 
 * Owned by MakerSpace Donated By Steve Davidson
 * Green - Can be used by any member without instruction (eg. kettle)
