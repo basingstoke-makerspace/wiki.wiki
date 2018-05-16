@@ -55,7 +55,19 @@
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3284 (2).JPG">3284 (2)
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3286.JPG">3286
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3287 - Copy.JPG">3287 - Copy
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3287.JPG">3287
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3287 (2).JPG">3288 (2)
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3288 (2).JPG">3288 (2)
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3289 - Copy.JPG">3289 - Copy
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3289.JPG">3289
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3290.JPG">3290
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3291 - Copy.JPG">3291- Copy
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3291.JPG">3291
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3292.JPG">3292
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3294.JPG">3294
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3296.JPG">3296
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3328 (2) - Copy.JPG">3328 (2) - copy
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
