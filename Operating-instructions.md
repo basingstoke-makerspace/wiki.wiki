@@ -19,10 +19,21 @@
 * Switch on laptop
 * put start time in notebook
 * Password is same as wifi
-* Open Newly Draw to cut or engrave
-* Read in DXF file ( use inkscape to convert SVG to DXF)
-* Make sure scale is correct (units m
-* Default corner top right
-* SCAN Scan setting none=Outline, unidirectional mode= fill, bidirectional mode = fill
+* if necessary  use inkscape to convert SVG to DXF
+* Run Newly Draw to cut or engrave
+*    Import (rather than open )DXF file
+*    click on engrave
+*    check orientation ( rotate to landscape if necessary)
+*    Make sure scale is correct (units mmm)
+*    Set power and speed see table below
+*    SCAN Scan setting none=Outline, unidirectional mode= fill, bidirectional mode = fill
+* Move laser to home position (Default corner top right - LED spot is 2mm off)
+* Adjust height with piece of wood
+* Draw frame (Trace utline to ensure it fits on material)
+* Close lid
+* Press start engrave
+
+
+
 
 
