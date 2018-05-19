@@ -41,13 +41,17 @@
 
 <table><tbody><tr><td>
 # Material
+
 **Thick Card**
 </td><td>
 # Power
+
 **Half turn**
 </td><td>
 # Speed
+
 **30 (score) 100 (cut)**
+
 </td></tr></tbody></table> 
 
 
