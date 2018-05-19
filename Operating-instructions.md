@@ -16,15 +16,14 @@
 * Check both water pumps are working.
 * Check air pumps are working
 * Wait 2 minutes before use - if temperature exceeds 250 degrees switch off
-* Switch on laptop
+* Switch on laptop (Login: "Laser cutter" Password same as wifi)
 * Put start time in notebook
-* Login Laser cutter Password is same as wifi
 * if necessary  use inkscape to convert SVG to DXF (if it crashes exporting DXF, try turn off robo spline and treat spline as...)
 * Run Newly Draw to cut or engrave
-*    Import (rather than open )DXF file 
-*    Make sure scale is correct (units mmm) - Check width and height, (if wrong go back to Inkscape set units as mm read off size and input size on top left of Newly Draw)
-*    Sometimes the shape in "NewlyDrawn" has some extra lines added, you can split up the shape, delete the lines you don't want and then recombine (select all and press the "Combine" button) to tidy up
-*    Click on engrave
+* Import (rather than open )DXF file 
+* Make sure scale is correct (units mmm) - Check width and height, (if wrong go back to Inkscape set units as mm read off size and input size on top left of Newly Draw)
+* Sometimes the shape in "NewlyDrawn" has some extra lines added, you can split up the shape, delete the lines you don't want and then recombine (select all and press the "Combine" button) to tidy up
+* * Click on engrave
 * Check orientation (rotate to landscape if necessary )
 * Set power and speed see table below
 * SCAN Scan setting none=Outline, unidirectional mode= fill, bidirectional mode = fill
