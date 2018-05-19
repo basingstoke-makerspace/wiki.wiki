@@ -40,15 +40,15 @@
 **Suggested power and speeds**
 
 <table><tbody><tr><td>
-# Material
+#Material
 
 **Thick Card**
 </td><td>
-# Power
+#Power
 
 **Half turn**
 </td><td>
-# Speed
+#Speed
 
 **30 (score) 100 (cut)**
 
