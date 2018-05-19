@@ -23,7 +23,7 @@
 * Import (rather than open )DXF file 
 * Make sure scale is correct (units mmm) - Check width and height, (if wrong go back to Inkscape set units as mm read off size and input size on top left of Newly Draw)
 * Sometimes the shape in "NewlyDrawn" has some extra lines added, you can split up the shape, delete the lines you don't want and then recombine (select all and press the "Combine" button) to tidy up
-* * Click on engrave
+  * Click on engrave
 * Check orientation (rotate to landscape if necessary )
 * Set power and speed see table below
 * SCAN Scan setting none=Outline, unidirectional mode= fill, bidirectional mode = fill
