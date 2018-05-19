@@ -35,7 +35,7 @@
   * Close lid
   * Press start engrave then start
 * Watch progress of cutting do not leave unattended 
-  * Open lid
+  * When cutting finished - open lid
   * Remove item and clean support
   * After 5 minutes switch off
 
