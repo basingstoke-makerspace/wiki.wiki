@@ -31,13 +31,14 @@
   * SCAN "Scan setting" none=Outline, unidirectional mode= fill, bidirectional mode = fill
 
 * Set up and run hardware 
+  * Put material on bed, aligning to top right corner.
   * Move laser to home position (Default corner top right - LED spot is 2mm off)
   * Adjust height using piece of wood and Perspex wheel below laser cutter.
   * Draw frame (Trace outline to ensure it fits on material)
   * Close lid
   * Press start engrave then start
 
-* Watch progress of cutting do not leave unattended 
+* Watch progress of cutting - do not leave unattended 
   * When cutting finished - open lid
   * Remove item and clean support
   * After 5 minutes switch off
