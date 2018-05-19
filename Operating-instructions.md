@@ -12,6 +12,8 @@
 
 ### Operating Instructions
 
+If you follow these instructions and they don't work please update this page with better instructions.
+
 * Turn on key on control panel
   * Check both water pumps are working.
   * Check air pumps are working
