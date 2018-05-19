@@ -4,7 +4,7 @@
 
 * NEVER engrave or cut any material containing PVC or vinyl. When engraved, a corrosive agent is produced that will destroy your machine and or produce respiratory problems.  Any non recommended materials being used on the unit should be assessed for potential dangers:- e.g Health & Fire Risks.
 
-* Balsa and coke need soaking to cut
+* Balsa and cork need soaking before cutting (may catch fire otherwise).
    
 * NEVER operate your machine unattended. There is a significant risk of fire if the machine is set improperly, or if the machine should experience a mechanical or electrical failure while operating. 
 
