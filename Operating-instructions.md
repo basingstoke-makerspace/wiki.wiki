@@ -18,10 +18,10 @@
 * Wait 2 minutes before use - if temperature exceeds 250 degrees switch off
 * Switch on laptop (Login: "Laser cutter" Password same as wifi)
 * Put start time in notebook
-* if necessary  use inkscape to convert SVG to DXF (if it crashes exporting DXF, try turn off robo spline and treat spline as...)
+
 * Set up Software 
   * Run Newly Draw
-  * Import (rather than open )DXF file 
+  * Import (rather than open )DXF file if necessary use Inkscape to convert SVG to DXF (if it crashes exporting DXF, try turn off robo spline and treat spline as...)
   * Make sure scale is correct (units mmm) - Check width and height, (if wrong go back to Inkscape set units as mm read off size and input size on top left of Newly Draw)
   * Sometimes the shape in "NewlyDrawn" has some extra lines added, you can split up the shape, delete the lines you don't want and then recombine (select all and press the "Combine" button) to tidy up
   * Click on engrave
