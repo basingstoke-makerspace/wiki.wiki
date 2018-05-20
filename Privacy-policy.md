@@ -34,39 +34,45 @@ If you have any cause for complaint about our use of your personal data, you hav
  
 We may collect some or all of the following personal data 
 
-• Name;
-• Date of birth;
-• Gender;
-• Address;
-• Email address;
-• Telephone number;
-• Business name;
-• Job title;
-• Profession;
-• Payment information;
-• Information about your preferences and interests;
+* Name;
+* Date of birth;
+* Gender;
+* Address;
+* Email address;
+* Telephone number;
+* Business name;
+* Job title;
+* Profession;
+* Emergency contact and phone number.
+* Payment information;
+* Information about your preferences and interests;
 * Information on your use of the makerspace: 
- * * Training records
- * * Entry and exit times from the makerspace 
- * * Security camera images 
-• IP address;
-• Web browser type and version;
-• Operating system;
-•A list of URLs starting with a referring site, your activity on our site, and the site you exit to;
+* * Training records
+* * Entry and exit times from the makerspace 
+* * Security camera images
+* * Lists of loaned and donated equipment 
+* IP address;
+* Web browser type and version;
+* Operating system;
+* A list of URLs starting with a referring site, your activity on our site, and the site you exit to;
 
 ### 7.How Do You Use My Personal Data? 
 
-Under the GDPR, We must always have a lawful basis for using personal data. This may be because the data is necessary for our performance of a contract with you, because you have consented to our use of your personal data, or because it is in our legitimate business interests to use it. Your personal data may be used for one of the following purposes: 
+Under the GDPR, We must always have a lawful basis for using personal data. This may be because the data is necessary for our performance of a contract with you, because you have consented to our use of your personal data, or because it is in our legitimate interests to use it. Your personal data may be used for one of the following purposes:
+ 
 •Providing and managing your Account.
-•Providing and managing your access to our Site;
+•Providing and managing your access to the makerspace;
 •Personalising and tailoring your experience within the makerspace;
 •Supplying our products and services to you. Your personal details are required in order for us to enter into a contract with you.
-•Personalising and tailoring our products and services for you.
+•Ensuring a safe environment in the makerspace.
 •Communicating with you. This may include responding to emails or calls from you.
 •Supplying you with information by email and post that you have opted-in to (you may unsubscribe or opt-out at any time by clicking the unsubscribe link at the bottom of our emails or changing your preferences within your online account).
 •Analysing your use of our Site and gathering feedback to enable us to continually improve our Site and your user experience.
-With your permission and/or where permitted by law, We may also use your personal data for marketing purposes, which may include contacting you by email and/or telephone and/or text message and/or post with information, news, and offers on our products and/or services. You will not be sent any unlawful marketing or spam. We will always work to fully protect your rights and comply with our obligations under the GDPR and the Privacy and Electronic Communications (EC Directive) Regulations 2003, and you will always have the opportunity to opt-out.
-Third Parties whose content appears on our Site may use third-party Cookies, as detailed below in Part 14. Please refer to Part 14 for more information on controlling cookies. Please note that we do not control the activities of such third parties, nor the data that they collect and use themselves, and we advise you to check the privacy policies of any such third parties.
+* Providing a membership display with names and photos. You can opt out of this when you join or at any subsequent time.
+With your permission and/or where permitted by law, 
+* We may also use your personal data for marketing purposes, which may include contacting you by email and/or telephone and/or text message and/or post with information, news, and offers on our products and/or services. You will not be sent any unlawful marketing or spam. We will always work to fully protect your rights and comply with our obligations under the GDPR and the Privacy and Electronic Communications (EC Directive) Regulations 2003, and you will always have the opportunity to opt-out.
+
+*Third Parties whose content appears on our Site may use third-party Cookies, as detailed below in Part 14. Please refer to Part 14 for more information on controlling cookies. Please note that we do not control the activities of such third parties, nor the data that they collect and use themselves, and we advise you to check the privacy policies of any such third parties.
 
 ### 8.How Long Will You Keep My Personal Data? 
 
@@ -81,17 +87,16 @@ We will not keep your personal data for any longer than is necessary in light of
 * We will only contract with the third parties to supply products and/or services to you on our behalf. These may include payment processing, delivery, and marketing. In some cases, those third parties may require access to some or all of your personal data that we hold. 
 * An example of such an external third party is "Go Cardless" that we use to manage your subscriptions.
 * If any of your personal data is required by a third party, as described above, We will take steps to ensure that your personal data is handled safely, securely, and in accordance with your rights, our obligations, and the third party’s obligations under the law, as described above in Part 9.
-
 * In some limited circumstances, We may be legally required to share certain personal data, which might include yours, if we are involved in legal proceedings or complying with legal obligations, a court order, or the instructions of a government authority.
 
 **11.How Can I Control My Personal Data? 
 
-* In addition to your rights under the GDPR, set out in Part 5, when you submit personal data via our Site, you may be given options to restrict our use of your personal data. In particular, We aim to give you strong controls on our use of your data for direct marketing purposes (including the ability to opt-out of receiving emails from us which you may do by unsubscribing using the links provided in our emails and at the point of providing your details and by managing your Account).
+* In addition to your rights under the GDPR, set out in Part 5, when you submit personal data, you may be given options to restrict our use of your personal data.
 * You may also wish to sign up to one or more of the preference services operating in the UK: The Telephone Preference Service (“the TPS”), the Corporate Telephone Preference Service (“the CTPS”), and the Mailing Preference Service (“the MPS”). These may help to prevent you receiving unsolicited marketing. Please note, however, that these services will not prevent you from receiving marketing communications that you have consented to receiving.
 
 **12.Can I Withhold Information? 
-You may access certain areas of our sites without providing any personal data at all. However, to use all features and functions available on our Site you may be required to submit or allow for the collection of certain data.
-You may restrict our use of Cookies. For more information, see Part 14 and our Cookie Policy.
+
+We are happy to try minimise the amount of data you provide and limit the use of data that we do require, to the degree that we can still take subscriptions and operate the makerspace safely.
 
 **13.How Can I Access My Personal Data? 
 
