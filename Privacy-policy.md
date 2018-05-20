@@ -46,15 +46,15 @@ We may collect some or all of the following personal data
 * Emergency contact and phone number.
 * Payment information;
 * Information about your preferences and interests;
-* Information on your use of the makerspace: 
-* * Training records
-* * Entry and exit times from the makerspace 
-* * Security camera images
-* * Lists of loaned and donated equipment 
 * IP address;
 * Web browser type and version;
 * Operating system;
 * A list of URLs starting with a referring site, your activity on our site, and the site you exit to;
+* Information regarding the use of the makerspace: 
+ * Training records
+ * Entry and exit times from the makerspace 
+ * Security camera images
+ * Lists of loaned and donated equipment 
 
 ### 7.How Do You Use My Personal Data? 
 
@@ -84,14 +84,16 @@ We will not keep your personal data for any longer than is necessary in light of
 
 **10.Do You Share My Personal Data? 
 
-* We will only contract with the third parties to supply products and/or services to you on our behalf. These may include payment processing, delivery, and marketing. In some cases, those third parties may require access to some or all of your personal data that we hold. 
-* An example of such an external third party is "Go Cardless" that we use to manage your subscriptions.
+* We will only contract with the third parties to supply services to you on our behalf. These may include payment processing, delivery, and marketing.  An example of such an external third party is "Go Cardless" that we use to manage your subscriptions.
+
 * If any of your personal data is required by a third party, as described above, We will take steps to ensure that your personal data is handled safely, securely, and in accordance with your rights, our obligations, and the third party’s obligations under the law, as described above in Part 9.
+
 * In some limited circumstances, We may be legally required to share certain personal data, which might include yours, if we are involved in legal proceedings or complying with legal obligations, a court order, or the instructions of a government authority.
 
 **11.How Can I Control My Personal Data? 
 
 * In addition to your rights under the GDPR, set out in Part 5, when you submit personal data, you may be given options to restrict our use of your personal data.
+
 * You may also wish to sign up to one or more of the preference services operating in the UK: The Telephone Preference Service (“the TPS”), the Corporate Telephone Preference Service (“the CTPS”), and the Mailing Preference Service (“the MPS”). These may help to prevent you receiving unsolicited marketing. Please note, however, that these services will not prevent you from receiving marketing communications that you have consented to receiving.
 
 **12.Can I Withhold Information? 
@@ -100,38 +102,40 @@ We are happy to try minimise the amount of data you provide and limit the use of
 
 **13.How Can I Access My Personal Data? 
 
-If you want to know what personal data we have about you, you can ask us for details of that personal data and for a copy of it (where any such personal data is held). This is known as a “subject access request”.
-All subject access requests should be made in writing and sent to the email or postal addresses shown in Part 15.
+If you want to know what personal data we have about you, you can ask us for details of that personal data and for a copy of it (where any such personal data is held). This is known as a “subject access request”.All subject access requests should be made in writing and sent to the email or postal addresses shown in Part 15.
+
 There is not normally any charge for a subject access request. If your request is ‘manifestly unfounded or excessive’ (for example, if you make repetitive requests) a fee may be charged to cover our administrative costs in responding.
-We will respond to your subject access request within 21 days and, in any case, not more than one month of receiving it. Normally, we aim to provide a complete response, including a copy of your personal data within that time. In some cases, however, particularly if your request is more complex, more time may be required up to a maximum of three months from the date we receive your request. You will be kept fully informed of our progress.
-14.How Do You Use Cookies? 
-Our Site may place and access certain first-party Cookies on your computer or device. First-party Cookies are those placed directly by us and are used only by us. We use Cookies to facilitate and improve your experience of our Site and to provide and improve our products and services. By using our Site you may also receive certain third-party Cookies on your computer or device. Third-party Cookies are those placed by websites, services, and/or parties other than us. Third-party Cookies are used on our Site for providing live chat, marketing and feedback submission. In addition, our Site uses analytics services provided by Google Analytics and Emarsys, which also use Cookies. Website analytics refers to a set of tools used to collect and analyse usage statistics, enabling us to better understand how people use our Site. For more details, please refer to our Cookie Policy.
-15.How Do I Contact You? 
-To contact us about anything to do with your personal data and data protection, including to make a subject access request, please use the following details (for the attention of Suzanne Loxley):
+We will respond to your subject access request within 21 days and, in any case, not more than one month of receiving it. 
 
+**14.How Do You Use Cookies? 
 
-Email address: cs@loxleycolour.com
+We do not place or access first-party Cookies on your computer or device. 
 
-Telephone number: 0845 519 5000.
+Third-party Cookies are those placed by websites, services, and/or parties other than us. Third-party Cookies are used on our Site which uses analytics services provided by Google Analytics and Emarsys, which also use Cookies. Website analytics refers to a set of tools used to collect and analyse usage statistics, enabling us to better understand how people use our Site. For more details, please refer to our Cookie Policy
 
-Postal Address: 1 Drum Mains Park, Cumbernauld, Glasgow, G689LD.
+**15.How Do I Contact You?
+ 
+To contact us about anything to do with your personal data and data protection, including to make a subject access request, please use: 
 
-16.Changes to this Privacy Notice 
-We may change this Privacy Notice from time to time. This may be necessary, for example, if the law changes, or if we change our business in a way that affects personal data protection.
-Any changes will be immediately posted on our Site and you will be deemed to have accepted the terms of the Privacy Policy on your first use of our Site following the alterations. We recommend that you check this page regularly to keep up-to-date.
-### Information on the Internet
+Email address: 
+Telephone number: 
+Postal Address:
+
+**16.Information on the Internet
 
 * Openly accessible personal information will not be placed on the internet without specific permission of the person involved.
 * General pictures may be taken of the makerspace which may be posted on the internet You have a right to register a preference that any picture involving yourself not be posted on the internet.
 * Anybody involved in the makerspace should not tag pictures of other members without obtaining written information.
 
-### Video surveillance
+**17.Video surveillance
 
-In order to provide 24 hour access to members There will be video monitoring of both the entrances and the body of the building as part of the building security. Password protected surveillance images may be accessible over the internet. This would allow the makerspace to provide some level of increased safety for members working alone in the building. This does not alter the fact that you are responsible for your own safety if you chose to work alone in the building.
+In order to provide 24 hour access to members There will be video monitoring of both the entrances and the body of the building as part of the building security. Password protected surveillance images may be accessible over the internet. This would allow the makerspace to provide some level of increased safety for members working alone in the building. This does not alter the fact that you are responsible for your own safety if you chose to work alone in the building. It not possible to opt out of video surveillance installed for safety or security purposes.
 
-A second form of video surveillance is members projects that may involve cameras. An example may be developing a an artificial intelligence project to identify objects. Such projects should not attach any personal information and a sign must be displayed to warn other members that images are being captured.
+A second form of potential video surveillance could be members projects that involve cameras. An example would be be developing a an artificial intelligence project to identify objects. Such projects should not attach any personal information and a sign must be displayed to warn other members that images are being captured.
 
-* It not possible to opt out of video surveillance installed for safety or security purposes. 
+**18.Changes to this Privacy Notice
+ 
+We may change this Privacy Notice from time to time. This may be necessary, for example, if the law changes, or if we change our business in a way that affects personal data protection. Any changes will be immediately posted on our Site and you will be deemed to have accepted the terms of the Privacy Policy on your first use of our Site following the alterations. We recommend that you check this page regularly to keep up-to-date.
 
 
   
