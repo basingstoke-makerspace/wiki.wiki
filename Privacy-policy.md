@@ -8,7 +8,7 @@ Our Site is owned and operated by BASINGSTOKE MAKERSPACE a limited company regis
 
 Registered address: 12 Packenham Road, Basingstoke, Hampshire, RG21 8XT.
 
-Main trading address: The makerspace occupies the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW. 
+Main trading address: Maritime House, 65, New Rd, Basingstoke RG21 7PW. 
 
 ### 2.What Does This Policy Cover? 
 
