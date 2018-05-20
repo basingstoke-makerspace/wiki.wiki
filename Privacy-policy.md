@@ -4,7 +4,7 @@ We understand that your privacy is important to you and that you care about how 
 
 ### 1 Information about us
 
-* The makerspace is owned and operated by "BASINGSTOKE MAKERSPACE", a limited company, registered in England, under company number 10742431.
+* The makerspace is owned and operated by "Basingstoke Makerspace", a limited company, registered in England, under company number 10742431.
 * Registered address: 12 Packenham Road, Basingstoke, Hampshire, RG21 8XT.
 * Main trading address: Maritime House, 65, New Rd, Basingstoke RG21 7PW. 
 
@@ -82,19 +82,19 @@ We will always work to fully protect your rights and comply with our obligations
 
 ### 8.How Long Will You Keep My Personal Data? 
 
-
+* We will not keep your personal data for any longer than is necessary in light of the reason(s) for which it was first collected.  We retain your account information until you tell us you want your account deleted unless the information is required to comply with our legal obligations.
 
 ### 9.How and Where Do You Store or Transfer My Personal Data? 
 
-* We may store information on makerspace user accounts from internet companies such as Google, Kahoots, Microsoft, WordPress, GitHub etc. We will only use password protected accounts.
+* We may store information you provide to us on makerspace accounts provided by internet companies such as Google, Kahoots, Microsoft, WordPress, GitHub etc. We will only use password protected accounts.
 
 ### 10.Do You Share My Personal Data? 
 
 * We will only contract third parties to supply services to you on our behalf. These may include payment processing, delivery, and marketing.  An example of such an external third party is "Go Cardless" that we use to manage your subscriptions.
 
-* If any of your personal data is required by a third party, as described above, We will take steps to ensure that your personal data is handled safely, securely, and in accordance with your rights, as described above in Part 9.
+* If any of your personal data is required by a third party,  we will take steps to ensure that your personal data is handled safely, and securely, as described in Part 9.
 
-* In some limited circumstances, We may be legally required to share certain personal data, which might include yours, if we are involved in legal proceedings or complying with legal obligations, a court order, or the instructions of a government authority.
+* In some limited circumstances, we may be legally required to share certain personal data, which might include your data, if we are involved in legal proceedings or complying with legal obligations, a court order, or the instructions of a government authority.
 
 **11.How Can I Control My Personal Data? 
 
