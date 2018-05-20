@@ -4,11 +4,9 @@ We understand that your privacy is important to you and that you care about how 
 
 ### 1 Information about us
 
-Our Site is owned and operated by BASINGSTOKE MAKERSPACE a limited company registered in England  under company number 10742431.
-
-Registered address: 12 Packenham Road, Basingstoke, Hampshire, RG21 8XT.
-
-Main trading address: Maritime House, 65, New Rd, Basingstoke RG21 7PW. 
+* The makerspace is owned and operated by "BASINGSTOKE MAKERSPACE", a limited company, registered in England, under company number 10742431.
+* Registered address: 12 Packenham Road, Basingstoke, Hampshire, RG21 8XT.
+* Main trading address: Maritime House, 65, New Rd, Basingstoke RG21 7PW. 
 
 ### 2.What Does This Policy Cover? 
 
@@ -20,7 +18,7 @@ Main trading address: Maritime House, 65, New Rd, Basingstoke RG21 7PW.
 
 * Personal data is, in simpler terms, any information about you that enables you to be identified. Personal data covers obvious information such as your name and contact details, but it also covers less obvious information such as identification numbers, electronic location data, and other online identifiers.
 
-### 4,What Are My Rights?
+### 4.What Are My Rights?
 
 Under the GDPR, you have the following rights, which we will always work to uphold: 
 
@@ -73,9 +71,9 @@ Under the GDPR, We must always have a lawful basis for using personal data. This
 * Ensuring a safe environment in the makerspace.
 * Communicating with you. This may include responding to emails or calls from you.
 * Supplying you with information by email.
-* Analysing your use of our web site and gathering feedback to continually improve our Site and  user experience.
+* Analysing your use of our web site and gathering feedback to continually improve our social media user experience.
 * Providing a membership display with names and photos. You can opt out of this when you join or at any subsequent time.
-With your permission and/or where permitted by law, 
+* With your permission and/or where permitted by law, 
 * We may also use your personal data for marketing purposes. You will not be sent any unlawful marketing or spam. 
 
 We will always work to fully protect your rights and comply with our obligations under the GDPR and the Privacy and Electronic Communications (EC Directive) Regulations 2003, and you will always have the opportunity to opt-out.
@@ -84,7 +82,7 @@ We will always work to fully protect your rights and comply with our obligations
 
 ### 8.How Long Will You Keep My Personal Data? 
 
-+
+
 
 ### 9.How and Where Do You Store or Transfer My Personal Data? 
 
