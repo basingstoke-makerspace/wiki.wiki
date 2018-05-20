@@ -34,21 +34,24 @@ If you have any cause for complaint about our use of your personal data, you hav
  
 We may collect some or all of the following personal data 
 
-•Name;
-•Date of birth;
-•Gender;
-•Address;
-•Email address;
-•Telephone number;
-•Business name;
-•Job title;
-•Profession;
-•Payment information;
-•Information about your preferences and interests;
-*information on your use of the makerspace, training on equipment, images on security cameras 
-•IP address;
-•Web browser type and version;
-•Operating system;
+• Name;
+• Date of birth;
+• Gender;
+• Address;
+• Email address;
+• Telephone number;
+• Business name;
+• Job title;
+• Profession;
+• Payment information;
+• Information about your preferences and interests;
+* Information on your use of the makerspace: 
+ * * Training records
+ * * Entry and exit times from the makerspace 
+ * * Security camera images 
+• IP address;
+• Web browser type and version;
+• Operating system;
 •A list of URLs starting with a referring site, your activity on our site, and the site you exit to;
 
 ### 7.How Do You Use My Personal Data? 
