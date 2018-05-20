@@ -84,16 +84,17 @@ We will always work to fully protect your rights and comply with our obligations
 
 ### 8.How Long Will You Keep My Personal Data? 
 
-We will not keep your personal data for any longer than is necessary in light of the reason(s) for which it was first collected. Your personal data will therefore be kept for the following periods (or, where there is no fixed period, the following factors will be used to determine how long it is kept): We retain your account information until you tell us you want your account deleted unless the information is required to comply with our legal obligations.
++
+
 ### 9.How and Where Do You Store or Transfer My Personal Data? 
 
- We may store information on makerspace user accounts from internet companies such as Google, Kahoots, Microsoft, WordPress, GitHub etc. We will only use password protected accounts.
+* We may store information on makerspace user accounts from internet companies such as Google, Kahoots, Microsoft, WordPress, GitHub etc. We will only use password protected accounts.
 
-**10.Do You Share My Personal Data? 
+### 10.Do You Share My Personal Data? 
 
 * We will only contract third parties to supply services to you on our behalf. These may include payment processing, delivery, and marketing.  An example of such an external third party is "Go Cardless" that we use to manage your subscriptions.
 
-* If any of your personal data is required by a third party, as described above, We will take steps to ensure that your personal data is handled safely, securely, and in accordance with your rights, our obligations, and the third party’s obligations under the law, as described above in Part 9.
+* If any of your personal data is required by a third party, as described above, We will take steps to ensure that your personal data is handled safely, securely, and in accordance with your rights, as described above in Part 9.
 
 * In some limited circumstances, We may be legally required to share certain personal data, which might include yours, if we are involved in legal proceedings or complying with legal obligations, a court order, or the instructions of a government authority.
 
@@ -130,15 +131,15 @@ Postal Address:
 
 **16.Information on the Internet
 
-* Openly accessible personal information will not be placed on the internet without specific permission of the person involved.
+* No openly accessible personal information will be placed on the internet without specific permission of the person involved.
 * General pictures may be taken of the makerspace which may be posted on the internet You have a right to register a preference that any picture involving yourself not be posted on the internet.
 * Anybody involved in the makerspace should not tag pictures of other members without obtaining written information.
 
 **17.Video surveillance
 
-In order to provide 24 hour access to members There will be video monitoring of both the entrances and the body of the building as part of the building security. Password protected surveillance images may be accessible over the internet. This would allow the makerspace to provide some level of increased safety for members working alone in the building. This does not alter the fact that you are responsible for your own safety if you chose to work alone in the building. It not possible to opt out of video surveillance installed for safety or security purposes.
+In order to provide secure and safe 24 hour access for members, video monitoring of the entrances and the body of the building may be employed. Password protected surveillance images may be accessible over the internet. This would allow the makerspace to provide some level of increased safety for members working alone in the building. This does not alter the fact that you are responsible for your own safety if you chose to work alone in the building. It not possible to opt out of video surveillance installed for safety or security purposes.
 
-A second form of potential video surveillance could be members projects that involve cameras. An example would be be developing a an artificial intelligence project to identify objects. Such projects should not attach any personal information and a sign must be displayed to warn other members that images are being captured.
+A second form of potential video surveillance could be members projects that involve cameras. An example would be developing a an artificial intelligence project to identify objects. Such projects should not attach/record any personal information and a sign must be displayed to warn other members that images are being captured.
 
 **18.Changes to this Privacy Notice
  
