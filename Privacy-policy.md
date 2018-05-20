@@ -2,13 +2,6 @@
 
 We understand that your privacy is important to you and that you care about how your personal data is used. We respect and value the privacy of all of our members and will only collect and use personal data in ways that are described here, and in a way that is consistent with the [[Makerspace rules (draft)]] and your rights under the law.
 
-**Definitions and Interpretation**
-
-In this Policy the following terms shall have the following meanings:
-
-"Account" means an account required to access and/or use certain areas and features of our online presence; 
-"Cookie" means a small text file placed on your computer or device by our Site when you visit certain parts of our Site and/or when you use certain features of our Site. Details of the Cookies used by our Site are set out in Part 14, below; and "Cookie Law" means the relevant parts of the Privacy and Electronic Communications (EC Directive) Regulations 2003; 
-
 ### 1 Information about us
 
 Our Site is owned and operated by BASINGSTOKE MAKERSPACE a limited company registered in England  under company number 10742431.
