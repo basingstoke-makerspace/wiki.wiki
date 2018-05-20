@@ -5,19 +5,25 @@ We understand that your privacy is important to you and that you care about how 
 ### 1 Information about us
 
 Our Site is owned and operated by BASINGSTOKE MAKERSPACE a limited company registered in England  under company number 10742431.
+
 Registered address: 12 Packenham Road, Basingstoke, Hampshire, RG21 8XT.
+
 Main trading address: The makerspace occupies the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW. 
 
 ### 2.What Does This Policy Cover? 
-This policy covers all uses of personal data including all social media, websites, wikis and the use of cameras in the makerspace. Our sites may contain links to other websites. Please note that we have no control over how your data is collected, stored, or used by other websites and we advise you to check the privacy policies of any such websites before providing any data to them.
 
-### 3,What is Personal Data?
-Personal data is defined by the General Data Protection Regulation (EU Regulation 2016/679) (the “GDPR”) as ‘any information relating to an identifiable person who can be directly or indirectly identified in particular by reference to an identifier’ 
-Personal data is, in simpler terms, any information about you that enables you to be identified. Personal data covers obvious information such as your name and contact details, but it also covers less obvious information such as identification numbers, electronic location data, and other online identifiers.
+* This policy covers all uses of personal data including all social media, websites, wikis and the use of cameras in the makerspace. Our sites may contain links to other websites. Please note that we have no control over how your data is collected, stored, or used by other websites and we advise you to check the privacy policies of any such websites before providing any data to them.
+
+### 3.What is Personal Data?
+
+* Personal data is defined by the General Data Protection Regulation (EU Regulation 2016/679) (the “GDPR”) as ‘any information relating to an identifiable person who can be directly or indirectly identified in particular by reference to an identifier’ 
+
+* Personal data is, in simpler terms, any information about you that enables you to be identified. Personal data covers obvious information such as your name and contact details, but it also covers less obvious information such as identification numbers, electronic location data, and other online identifiers.
 
 ### 4,What Are My Rights?
 
 Under the GDPR, you have the following rights, which we will always work to uphold: 
+
 1. The right to be informed about our collection and use of your personal data. This Privacy Notice should tell you everything you need to know, but you can always contact Us to find out more or to ask any questions using the details in Part 15.
 1. The right to access the personal data we hold about you. Part 13 will tell you how to do this.
 1. The right to have your personal data rectified if any of your personal data held by us is inaccurate or incomplete. Please contact us using the details in Part 15 to find out more.
@@ -26,13 +32,13 @@ Under the GDPR, you have the following rights, which we will always work to upho
 1. The right to object to us using your personal data for a particular purpose or purposes.
 1. The right to data portability. This means that, if you have provided personal data to us directly, We am using it with your consent or for the performance of a contract, and that data is processed using automated means, you can ask us for a copy of that personal data to re-use with another service or business in many cases.
 
-### 5.Rights relating to automated decision-making and profiling. 
-We do not use your personal data in this way. For more information about our use of your personal data or exercising your rights as outlined above, please contact Us using the details provided in Part 15. 
-If you have any cause for complaint about our use of your personal data, you have the right to lodge a complaint with the Information Commissioner’s Office.
+### 5.Rights relating to automated decision-making and profiling.
+ 
+* We do not use your personal data in this way. For more information about our use of your personal data or exercising your rights as outlined above, please contact us using the details provided in Part 15. If you have any cause for complaint about our use of your personal data, you have the right to lodge a complaint with the Information Commissioner’s Office.
 
 ### 6.What Personal Data Do You Collect?
  
-We may collect some or all of the following personal data 
+We may potentially collect some or all of the following personal data 
 
 * Name;
 * Date of birth;
@@ -60,31 +66,32 @@ We may collect some or all of the following personal data
 
 Under the GDPR, We must always have a lawful basis for using personal data. This may be because the data is necessary for our performance of a contract with you, because you have consented to our use of your personal data, or because it is in our legitimate interests to use it. Your personal data may be used for one of the following purposes:
  
-•Providing and managing your Account.
-•Providing and managing your access to the makerspace;
-•Personalising and tailoring your experience within the makerspace;
-•Supplying our products and services to you. Your personal details are required in order for us to enter into a contract with you.
-•Ensuring a safe environment in the makerspace.
-•Communicating with you. This may include responding to emails or calls from you.
-•Supplying you with information by email and post that you have opted-in to (you may unsubscribe or opt-out at any time by clicking the unsubscribe link at the bottom of our emails or changing your preferences within your online account).
-•Analysing your use of our Site and gathering feedback to enable us to continually improve our Site and your user experience.
+* Providing and managing your Account.
+* Providing and managing your access to the makerspace;
+* Personalising and tailoring your experience within the makerspace;
+* Supplying our products services to you. 
+* Ensuring a safe environment in the makerspace.
+* Communicating with you. This may include responding to emails or calls from you.
+* Supplying you with information by email.
+* Analysing your use of our web site and gathering feedback to continually improve our Site and  user experience.
 * Providing a membership display with names and photos. You can opt out of this when you join or at any subsequent time.
 With your permission and/or where permitted by law, 
-* We may also use your personal data for marketing purposes, which may include contacting you by email and/or telephone and/or text message and/or post with information, news, and offers on our products and/or services. You will not be sent any unlawful marketing or spam. We will always work to fully protect your rights and comply with our obligations under the GDPR and the Privacy and Electronic Communications (EC Directive) Regulations 2003, and you will always have the opportunity to opt-out.
+* We may also use your personal data for marketing purposes. You will not be sent any unlawful marketing or spam. 
+
+We will always work to fully protect your rights and comply with our obligations under the GDPR and the Privacy and Electronic Communications (EC Directive) Regulations 2003, and you will always have the opportunity to opt-out.
 
 *Third Parties whose content appears on our Site may use third-party Cookies, as detailed below in Part 14. Please refer to Part 14 for more information on controlling cookies. Please note that we do not control the activities of such third parties, nor the data that they collect and use themselves, and we advise you to check the privacy policies of any such third parties.
 
 ### 8.How Long Will You Keep My Personal Data? 
 
 We will not keep your personal data for any longer than is necessary in light of the reason(s) for which it was first collected. Your personal data will therefore be kept for the following periods (or, where there is no fixed period, the following factors will be used to determine how long it is kept): We retain your account information until you tell us you want your account deleted unless the information is required to comply with our legal obligations.
-
 ### 9.How and Where Do You Store or Transfer My Personal Data? 
 
  We may store information on makerspace user accounts from internet companies such as Google, Kahoots, Microsoft, WordPress, GitHub etc. We will only use password protected accounts.
 
 **10.Do You Share My Personal Data? 
 
-* We will only contract with the third parties to supply services to you on our behalf. These may include payment processing, delivery, and marketing.  An example of such an external third party is "Go Cardless" that we use to manage your subscriptions.
+* We will only contract third parties to supply services to you on our behalf. These may include payment processing, delivery, and marketing.  An example of such an external third party is "Go Cardless" that we use to manage your subscriptions.
 
 * If any of your personal data is required by a third party, as described above, We will take steps to ensure that your personal data is handled safely, securely, and in accordance with your rights, our obligations, and the third party’s obligations under the law, as described above in Part 9.
 
@@ -98,11 +105,11 @@ We will not keep your personal data for any longer than is necessary in light of
 
 **12.Can I Withhold Information? 
 
-We are happy to try minimise the amount of data you provide and limit the use of data that we do require, to the degree that we can still take subscriptions and operate the makerspace safely.
+We are happy to try minimise the amount of data you need to provide and limit the use of data that we do require, to the degree that we can still take subscriptions and operate the makerspace safely.
 
 **13.How Can I Access My Personal Data? 
 
-If you want to know what personal data we have about you, you can ask us for details of that personal data and for a copy of it (where any such personal data is held). This is known as a “subject access request”.All subject access requests should be made in writing and sent to the email or postal addresses shown in Part 15.
+If you want to know what personal data we have about you, you can ask us for details of that personal data and for a copy of it (where any such personal data is held). This is known as a “subject access request”. All subject access requests should be made in writing and sent to the email or postal addresses shown in Part 15.
 
 There is not normally any charge for a subject access request. If your request is ‘manifestly unfounded or excessive’ (for example, if you make repetitive requests) a fee may be charged to cover our administrative costs in responding.
 We will respond to your subject access request within 21 days and, in any case, not more than one month of receiving it. 
