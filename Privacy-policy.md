@@ -62,7 +62,7 @@ We may potentially collect some or all of the following personal data
 
 ### 7.How Do You Use My Personal Data? 
 
-* Under the GDPR, We must always have a lawful basis for using personal data. This may be because the data is necessary for our performance of a contract with you, because you have consented to our use of your personal data, or because it is in our legitimate interests to use it. Your personal data may be used for one of the following purposes:
+* Under the GDPR, we must always have a lawful basis for using personal data. This may be because the data is necessary for our performance of a contract with you, because you have consented to our use of your personal data, or because it is in our legitimate interests to use it. Your personal data may be used for one of the following purposes:
 
 * Providing and managing your Account.
 * Providing and managing your access to the makerspace;
@@ -115,22 +115,22 @@ We will respond to your subject access request within 21 days and, in any case, 
 
 ### 14.How Do You Use Cookies? 
 
-We do not place or access first-party Cookies on your computer or device. 
+* We do not place or access first-party Cookies on your computer or device. 
 
 Third-party Cookies are those placed by websites, services, and/or parties other than us. Third-party Cookies are used on our Site which uses analytics services provided by Google Analytics and Emarsys, which also use Cookies. Website analytics refers to a set of tools used to collect and analyse usage statistics, enabling us to better understand how people use our Site. For more details, please refer to our Cookie Policy
 
-### 15.How Do I Contact You?
+* ### 15.How Do I Contact You?
  
 To contact us about anything to do with your personal data and data protection, including to make a subject access request, please use: 
 
-Email address: admin@basingstokemakerspace.org.uk
-Telephone number: +44 7469 770833
-Postal Address: 12 Packenham Road, Basingstoke, Hampshire, RG21 8XT.
+* Email address: admin@basingstokemakerspace.org.uk
+* Telephone number: +44 7469 770833
+* Postal Address: 12 Packenham Road, Basingstoke, Hampshire, RG21 8XT.
 
 ### 16.Makerspace Information on the Internet
 
 * No openly accessible personal information will be placed on the internet without specific permission of the person involved.
-* General pictures may be taken of the makerspace which may be posted on the internet You have a right to register a preference that any picture involving yourself not be posted on the internet.
+* General pictures may be taken of the makerspace which may be posted on the internet social media. You have a right to register a preference that any picture involving yourself should not be posted on the internet.
 * Anybody involved in the makerspace should not tag pictures of other members without obtaining written information.
 
 ### 17.Video surveillance
