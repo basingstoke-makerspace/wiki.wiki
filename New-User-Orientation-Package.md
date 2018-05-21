@@ -130,7 +130,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 ### At building front door
 
-* Members have 24/7 access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety. 
+* Members have 24/7 access. This involves personal responsibility, particularly if you are in the building alone, you must be aware that you are responsible for your own safety. If you are alone in the building, we strongly recommend that you carry a phone on your person at all times.
 
 * We share the front door with a charity for the homeless. (Note sign on charity door made by our vinyl cutter). It is common for  homeless people to appear at the front door. If the charity is closed, explain that the staff are often not available and that the charity walk-in sessions are restricted to  Monday and Wednesday (See times on poster visible from outside the building).  If their need is urgent, point out the telephone number for the charity written in red pen visible from the outside of the building. 
 
@@ -157,6 +157,7 @@ During induction you will be given a key to the outside door which remains the p
 
 ### Emergency procedures can be found next to the exits
 
+The inner door has a mechanical combination lock with a combination that you will be given at the end of the new user orientation. You will be notified when the combination is changed.
 * The person discovering the emergency should take on the role of incident controller:-
     * Raise the alarm.
     * Identify means of escape.
@@ -179,22 +180,23 @@ During induction you will be given a key to the outside door which remains the p
 ### Securing the space when locking up
 
 **When locking up:**
-•Check the emergency exit is secure
-•Switch off all unmarked wall sockets
-*Switch off lights in toilets
-•Switch off all lights - four switches on wall to left of the bar, Two switches behind each end of bar.
-•Make sure the inner Makerspace door is shut (Mechanical keypad latches automatically)
-•Lock the front door. 
+
+* Check the emergency exit is secure
+* Switch off all unmarked wall sockets
+* Switch off lights in toilets
+* Switch off all lights - four switches on wall to left of the bar, Two switches behind each end of bar.
+* Make sure the inner Makerspace door is shut (Mechanical keypad latches automatically)
+* Lock the front door. 
 
 ### General Overview of Makerspace
 
 * The space is essentially one room. The bar area at one end and the stage area at the other.
-
-* On the opposite wall is the laser cutter, 3D printers, lathes and tools. The stage is set up as a photographic studio. To the right of the stage is a storage area for member equipment, book shelf etc. the near wall is set up for electronics, Arduino and Raspberry Pi projects. The conference table and chairs occupy the carpeted area and the open area in front of the stage is used as a general workspace with mobile workbenches. The area in front of the conference table includes a Linux internet machine, Sony TV and table with promotional items. A clock can be found above the bar.
+* On the opposite wall is the laser cutter, 3D printers, lathes and tools. The stage is set up as a photographic studio. To the right of the stage is a storage area for member equipment, book shelf etc. the near wall is set up for electronics, Arduino and Raspberry Pi projects. 
+* The conference table and chairs occupy the carpeted area and the open area in front of the stage is used as a general workspace with mobile workbenches. The area in front of the conference table includes a Linux internet machine, Sony TV and table with promotional items. A clock can be found above the bar.
 
 ### Internet access
 
-* We have a network with internet access available by wifi, with wired connections available behind the bar, an in the centre of both long walls.  The wifi password (also used for Linux computer's password) can be found on the whiteboard in the electronics section. 
+* We have a network with internet access available by wifi, with wired connections available behind the bar, and in the centre of both long walls. If wired connections fail to work check the power is on to the 5 way switchs on each wall. The wifi password (also used for Linux computer's password) can be found on the whiteboard in the electronics section. 
 
 ### Kitchen area
 
@@ -208,18 +210,17 @@ During induction you will be given a key to the outside door which remains the p
 
 * The yellow door to the region behind the bar must be locked shut. This space is prohibited as there is no exit in the event of a fire.   
 
-### Long wall to the left of the stage (Fire exit, laser cutter, 3D printers, Vinyl cutter & X-Carve)
-
-**Equipment labelling**
-
-Most equipment is labelled with a QR code that will take you to the relevant wiki page where you will find information such as manuals, user instructions , safety hints etc. 
-
+### Long wall to the left of the stage (Fire exit, laser cutter, 3D printers, Vinyl cutter & X-Carve) 
 
 **Fire exit to right of bar**
 
 * Here is the other fire exit. [Demonstrate opening Door]. Please make sure this door is securely closed when locking up the building. The emergency meeting place is left out of the door and then turning immediately right continue up the side of the building to the rear of the makerspace and congregate at the pavement. Only if it is safe make your way to the front of the building, if not remain at the rear. 
 
-**laser cutter**
+### Equipment labelling
+
+* Most equipment is labelled with a QR code that will take you to the relevant wiki page where you will find information such as manuals, user instructions , safety hints etc.
+
+### Laser cutter
 
 **This equipment requires training before use** - Contact [[Ben]] for training.
 
@@ -235,36 +236,27 @@ Most equipment is labelled with a QR code that will take you to the relevant wik
 
 * See wiki or use QR code for manuals etc.
 
-**3D printers**
+### 3D printer
 
 * Requires an induction before use.
 
 * Before using the 3D printers, please ensure you have been tutored in how to operate them. Instruction can be given by [[Ben]] or [[ Eric]] Please contact them directly to arrange training.
 
-**Sewing machine**
+### Sewing machine
 
 * This machine is loaned to the makerspace by Kevin. It can be used by all members. Even familiar machines such as this can inflict severe damage to fingers. Seek help if you are unsure.
 
-**Vinyl cutter**
+### Vinyl cutter
 
 * Requires an induction before use.
 
 * Before using the Vinyl cutter, please ensure you have been tutored in how to operate it. Instruction can be given by [[Ben]]. Please contact him directly to arrange training. 
-
-**Desktop Metalwork Lathe**
-
-*  Ownership On loan from Eric 
-*  Category: RED - No use without training
-
-* There is an emergency stop button. We ask members not to use The lathe unless they have had a familiarisation session (ask Eric) and demonstrated their competence. In general, we can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine   
-
-* In the area of the lathe, is the PPE equipment [point] If the PPE equipment is not immediately obvious check the bookshelf opposite – do not use the lathe without PPE.
-
-**Variable Speed Scroll Saw**
+  
+### Variable Speed Scroll Saw
 
 The manual can be found behind the bar. More information is available on the Wiki or on your phone via the QR code.
 
-**X-Carve**
+### X-Carve
 
 * Responsible person : Steve Davidson 
 * Category: RED - No use without training
@@ -278,25 +270,17 @@ The manual can be found behind the bar. More information is available on the Wik
  
 ### Left of stage area, (Wood lathe, tools and milling area)
 
-**Wood Lathe**
+### Wood Lathe
 
-* Responsible person : Eric Rowen 
+* Responsible person : Mark 
 * Category: RED - No use without training, use sensible PPE.
 * Ownership: On loan to Makerspace by Eric Rowen
 
 The wood lathe requires skill to operate, involves rapidly turning objects and sharp tools. Do not operate if you are unsure what to do. Contact Eric for training. 
 
-**Tools**
+### Tools
 
 * In the area of the wood lathe there are hand tools such as saws, screwdrivers, staplers, decorating equipment as well as a range of powered hand tools. Instruction for safe operations of all this equipment is available on the Wiki. 
-
-**Milling machine**
-
-* Responsible person : Eric Rowen 
-* Category: RED - No use without training, use sensible PPE.
-* Ownership: On loan to Makerspace by Eric Rowen
-
-* The metal milling machine is currently in the process of being installed . When operational this can do significant damage if operated incorrectly. It requires skill to operate, and the high speed cutting head can move without warning. Do not operate if you are unsure what to do. Contact Eric for training.
 
 ### Stage area (photography area)
 
@@ -304,9 +288,9 @@ The wood lathe requires skill to operate, involves rapidly turning objects and s
 
 ### Central space (general work area)
 
-* This area has two work benches. General household tools are stored at both sides of the stage. Please clean up after you have used the general work area.
+* This area has two work benches. General household tools are stored at both sides of the stage and on the shelving area. Please clean up after you have used the general work area.
 
-### To the right of the stage (User storage, bookshelves)
+### To the right of the stage (User storage, bookshelves, ladders etc.)
 
 * This is a storage area for ladders and other tall items. You can store personal equipment in the cupboards to the right of the stage. (remember mark with GREEN/YELLOW tape and your name).
 
@@ -314,11 +298,11 @@ The wood lathe requires skill to operate, involves rapidly turning objects and s
 
 * If you are ensure how to use a chemical, read the label and research on the internet – it will tell you what precautions you need to take. We are not licensed to store toxins or explosive pre-cursors – this includes chemicals such as higher concentrations of hydrogen peroxide. Please do not bring such chemicals into the space.
 
-* You are welcome to borrow any of the books in the bookshelf. Please remember to return them when you have finished
+* You are welcome to borrow any of the books in the bookshelf. Please remember to return them when you have finished.
 
 * PPE equipment can be found in the right bookshelf
 
-**Cosplay**
+###Cosplay
 
 * There is no specific area for cosplay activities. Contact Steve if you are interested in such activities. 
 
@@ -326,7 +310,7 @@ The wood lathe requires skill to operate, involves rapidly turning objects and s
 
 * The electronics area is set up to work on electronics , arduino and Raspberry Pi projects. Digital and analogue oscilloscopes , signal generators, bench power supplies, soldering irons etc. are available. The PC to the right is a windows machine,  The computer to the left is a Linux machine. Both are connected to the internet. Extra monitors are available for Raspberry Pi Displays. There is a wired network connection if required on the central desk
 
-*  If you need help ask for it or look on the wiki or follow the QR code with your phone. or contact Steve H, Nigel, Steve D, or Eric. 
+*  If you need help ask for it or look on the wiki or follow the QR code with your phone. or contact Steve H, Nigel, or Steve D. 
 
 ### Carpet area (Sony TV, internet Linux machine, Chairs and Conference table)
 
