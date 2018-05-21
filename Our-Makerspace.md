@@ -13,7 +13,7 @@ We would especially like to thank all that have [[Donated equipment]] to the Mak
    * [[Logo and Stationery]] 
    * [[Makerspace equipment]]
 * Makerspace Building 
-   * [[Card Access]]
+   * [[Accessing the Building]]
    * [[Car Parking]]
    * [[Accessing the internet]].
    * [[Access for people with disabilities]]
