@@ -1,6 +1,7 @@
 ### Our History:
 
-Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by  Nigel, Eric, Kevin, Paul and Ben in April 2016. From the start the idea was to create a makerspace, similar to R-Lab in Reading and NADHack in Newbury, that would;  
+Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) started by  Nigel, Eric, Kevin, Paul and Ben in April 2016. From the start the idea was to create a makerspace, similar to R-Lab in Reading and NADHack in Newbury, that would; 
+ 
 * Promote and encouraging technical, scientific, creative and artistic skills through collaboration and education.
 * Provide and maintain shared community workspace and equipment in Basingstoke and the surrounding areas.
 
@@ -135,30 +136,23 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 * On this tour we will often reference the wiki, which a good place to look for information on any aspect of the maker space. ([https://github.com/basingstoke-makerspace/wiki/wiki/](https://github.com/basingstoke-makerspace/wiki/wiki/) )
 
-### External Card Access
+### Building Access
 
-* Describe the operation of the external card access system. [Demonstrate]
-
+During induction you will be given a key to the outside door which remains the property of the Makerspace. The front door is usually kept locked even when the building is occupied. It is important that you keep the key on your person while in the building to ensure easy access from the front door. 
 ### At internal door
 
-* Point out the shared toilets.
+* The inner door has a mechanical combination lock with a combination that you will be given at the end of the new user orientation. You will be notified when the combination is changed.
+* Point out the shared toilets. Explain that the male toilet lock is on the entrance door.
 * Point out electricity cupboard, for access in the event that a fuse trips out.
 * Point out the Makerspace sign made by one of our members using Laser cutter and 3D printer 
-
-### Makerspace Card Access
-
-* Describe the operation of the internal card access system. [Demonstrate]
 
 ### Inside internal door
 
 * The two emergency fire exits are on either side of the bar; the door you have just entered and the door beyond the bar to the left. Light switch locations are just round the left corner of the wall as you enter. Point out emergency lights.
 * Kitchen lights can be reached from the front left of the bar, the bar lights are switched from the front right of the bar.
 * Two water-based fire extinguishers (not for use on electrical fires) are located on the floor near the light switch and a (CO2) fire extinguisher can be found opposite the makerspace door next to the laser cutter 
-
 * A first aid box is in the centre of the bar. There are plasters, bandages etc. – all the things that you would expect.
-
 * The key for the cupboard with the electricity meters and fuses, is the key with a large metal plate hanging on the left side of the bar.
-
 * The Member notice board with member pictures (see wiki [[Privacy]]) can be seen on the wall next to the door to the kitchen.
 
 ### Emergency procedures can be found next to the exits
@@ -184,11 +178,13 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 ### Securing the space when locking up
 
-* Check the emergency exit is secure
-* Switch off all unmarked wall sockets
-* Switch off all lights
-* Lock the Makerspace door
-* Lock the front door 
+**When locking up:**
+•Check the emergency exit is secure
+•Switch off all unmarked wall sockets
+*Switch off lights in toilets
+•Switch off all lights - four switches on wall to left of the bar, Two switches behind each end of bar.
+•Make sure the inner Makerspace door is shut (Mechanical keypad latches automatically)
+•Lock the front door. 
 
 ### General Overview of Makerspace
 
@@ -198,7 +194,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 ### Internet access
 
-* We have a network with internet access available by wifi, with wired connections available behind the bar, an in the centre of both long walls.  The wifi password (also used for Linux computer's password) can be found on the whiteboards next to the laser cutter and in the electronics section. 
+* We have a network with internet access available by wifi, with wired connections available behind the bar, an in the centre of both long walls.  The wifi password (also used for Linux computer's password) can be found on the whiteboard in the electronics section. 
 
 ### Kitchen area
 
@@ -214,9 +210,14 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
 ### Long wall to the left of the stage (Fire exit, laser cutter, 3D printers, Vinyl cutter & X-Carve)
 
+**Equipment labelling**
+
+Most equipment is labelled with a QR code that will take you to the relevant wiki page where you will find information such as manuals, user instructions , safety hints etc. 
+
+
 **Fire exit to right of bar**
 
-* Here is the other fire exit. [Demonstrate opening Door]. The emergency meeting place is left out of the door and then turning immediately right continue up the side of the building to the rear of the makerspace and congregate at the pavement. Only if it is safe make your way to the front of the building, if not remain at the rear. 
+* Here is the other fire exit. [Demonstrate opening Door]. Please make sure this door is securely closed when locking up the building. The emergency meeting place is left out of the door and then turning immediately right continue up the side of the building to the rear of the makerspace and congregate at the pavement. Only if it is safe make your way to the front of the building, if not remain at the rear. 
 
 **laser cutter**
 
