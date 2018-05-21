@@ -62,8 +62,8 @@ We may potentially collect some or all of the following personal data
 
 ### 7.How Do You Use My Personal Data? 
 
-Under the GDPR, We must always have a lawful basis for using personal data. This may be because the data is necessary for our performance of a contract with you, because you have consented to our use of your personal data, or because it is in our legitimate interests to use it. Your personal data may be used for one of the following purposes:
- 
+* Under the GDPR, We must always have a lawful basis for using personal data. This may be because the data is necessary for our performance of a contract with you, because you have consented to our use of your personal data, or because it is in our legitimate interests to use it. Your personal data may be used for one of the following purposes:
+
 * Providing and managing your Account.
 * Providing and managing your access to the makerspace;
 * Personalising and tailoring your experience within the makerspace;
@@ -78,7 +78,7 @@ Under the GDPR, We must always have a lawful basis for using personal data. This
 
 We will always work to fully protect your rights and comply with our obligations under the GDPR and the Privacy and Electronic Communications (EC Directive) Regulations 2003, and you will always have the opportunity to opt-out.
 
-*Third Parties whose content appears on our Site may use third-party Cookies, as detailed below in Part 14. Please refer to Part 14 for more information on controlling cookies. Please note that we do not control the activities of such third parties, nor the data that they collect and use themselves, and we advise you to check the privacy policies of any such third parties.
+Third Parties whose content appears on our Site may use third-party Cookies, as detailed below in Part 14. Please refer to Part 14 for more information on controlling cookies. Please note that we do not control the activities of such third parties, nor the data that they collect and use themselves, and we advise you to check the privacy policies of any such third parties.
 
 ### 8.How Long Will You Keep My Personal Data? 
 
@@ -96,52 +96,52 @@ We will always work to fully protect your rights and comply with our obligations
 
 * In some limited circumstances, we may be legally required to share certain personal data, which might include your data, if we are involved in legal proceedings or complying with legal obligations, a court order, or the instructions of a government authority.
 
-**11.How Can I Control My Personal Data? 
+### 11.How Can I Control My Personal Data? 
 
 * In addition to your rights under the GDPR, set out in Part 5, when you submit personal data, you may be given options to restrict our use of your personal data.
 
 * You may also wish to sign up to one or more of the preference services operating in the UK: The Telephone Preference Service (“the TPS”), the Corporate Telephone Preference Service (“the CTPS”), and the Mailing Preference Service (“the MPS”). These may help to prevent you receiving unsolicited marketing. Please note, however, that these services will not prevent you from receiving marketing communications that you have consented to receiving.
 
-**12.Can I Withhold Information? 
+### 12.Can I Withhold Information? 
 
-We are happy to try minimise the amount of data you need to provide and limit the use of data that we do require, to the degree that we can still take subscriptions and operate the makerspace safely.
+* We are happy to try minimise the amount of data you need to provide and limit the use of data that we do require, to the degree that we can still take subscriptions and operate the makerspace safely.
 
-**13.How Can I Access My Personal Data? 
+### 13.How Can I Access My Personal Data? 
 
-If you want to know what personal data we have about you, you can ask us for details of that personal data and for a copy of it (where any such personal data is held). This is known as a “subject access request”. All subject access requests should be made in writing and sent to the email or postal addresses shown in Part 15.
+* If you want to know what personal data we have about you, you can ask us for details of that personal data and for a copy of it (where any such personal data is held). This is known as a “subject access request”. All subject access requests should be made in writing and sent to the email or postal addresses shown in Part 15.
 
-There is not normally any charge for a subject access request. If your request is ‘manifestly unfounded or excessive’ (for example, if you make repetitive requests) a fee may be charged to cover our administrative costs in responding.
+* There is not normally any charge for a subject access request. If your request is ‘manifestly unfounded or excessive’ (for example, if you make repetitive requests) a fee may be charged to cover our administrative costs in responding.
 We will respond to your subject access request within 21 days and, in any case, not more than one month of receiving it. 
 
-**14.How Do You Use Cookies? 
+### 14.How Do You Use Cookies? 
 
 We do not place or access first-party Cookies on your computer or device. 
 
 Third-party Cookies are those placed by websites, services, and/or parties other than us. Third-party Cookies are used on our Site which uses analytics services provided by Google Analytics and Emarsys, which also use Cookies. Website analytics refers to a set of tools used to collect and analyse usage statistics, enabling us to better understand how people use our Site. For more details, please refer to our Cookie Policy
 
-**15.How Do I Contact You?
+### 15.How Do I Contact You?
  
 To contact us about anything to do with your personal data and data protection, including to make a subject access request, please use: 
 
-Email address: 
-Telephone number: 
-Postal Address:
+Email address: admin@basingstokemakerspace.org.uk
+Telephone number: +44 7469 770833
+Postal Address: 12 Packenham Road, Basingstoke, Hampshire, RG21 8XT.
 
-**16.Information on the Internet
+### 16.Makerspace Information on the Internet
 
 * No openly accessible personal information will be placed on the internet without specific permission of the person involved.
 * General pictures may be taken of the makerspace which may be posted on the internet You have a right to register a preference that any picture involving yourself not be posted on the internet.
 * Anybody involved in the makerspace should not tag pictures of other members without obtaining written information.
 
-**17.Video surveillance
+### 17.Video surveillance
 
-In order to provide secure and safe 24 hour access for members, video monitoring of the entrances and the body of the building may be employed. Password protected surveillance images may be accessible over the internet. This would allow the makerspace to provide some level of increased safety for members working alone in the building. This does not alter the fact that you are responsible for your own safety if you chose to work alone in the building. It not possible to opt out of video surveillance installed for safety or security purposes.
+* In order to provide secure and safe 24 hour access for members, video monitoring of the entrances and the main body of the building may be employed. Password protected surveillance images may be accessible over the internet. This would allow the makerspace to provide some level of increased safety for members working alone in the building. This does not alter the fact that you are responsible for your own safety if you chose to work alone in the building. It not possible to opt out of video surveillance installed for safety or security purposes.
 
-A second form of potential video surveillance could be members projects that involve cameras. An example would be developing a an artificial intelligence project to identify objects. Such projects should not attach/record any personal information and a sign must be displayed to warn other members that images are being captured.
+* A second form of potential video surveillance could be members projects that involve cameras. An example would be developing a an artificial intelligence project to identify objects. Such projects should not attach/record any personal information and a sign must be displayed to warn other members that images are being captured.
 
 **18.Changes to this Privacy Notice
  
-We may change this Privacy Notice from time to time. This may be necessary, for example, if the law changes, or if we change our business in a way that affects personal data protection. Any changes will be immediately posted on our Site and you will be deemed to have accepted the terms of the Privacy Policy on your first use of our Site following the alterations. We recommend that you check this page regularly to keep up-to-date.
+* We may change this Privacy Notice from time to time. This may be necessary, for example, if the law changes, or if we change our business in a way that affects personal data protection. Any changes will be immediately posted on our Site and you will be deemed to have accepted the terms of the Privacy Policy on your first use of our Site following the alterations. We recommend that you check this page regularly to keep up-to-date.
 
 
   
