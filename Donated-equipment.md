@@ -2,7 +2,7 @@ We are just generating this page if you have donated or loaned equipment and are
 
 We would like to thank the following **donors of equipment** 
 
-* **Landlord** - Lighting
+* **Landlord** - Lighting, Chairs, Tables.
 * **Andrews & Arnold Ltd** - Internet Connection
 * **Desk lodge**  - Desks, chairs, wood
 * **Axminster tools** - Wood turning tools
