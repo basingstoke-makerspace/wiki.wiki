@@ -12,6 +12,7 @@ Asset 44 19 inch rack
 * Last Updated :10/04/2018 18:20
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3247.JPG> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
+ 
 </td></tr></tbody></table> 
  
