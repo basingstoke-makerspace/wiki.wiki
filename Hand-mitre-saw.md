@@ -2,10 +2,10 @@
 Asset 9 Hand mitre saw 
 <table><tbody><tr><td> 
  
-* Owned by :Steve Davidson Donated By :Not Donated
+* Owned by :Mike Rodgers 
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
-* Responsible person :None
+* Responsible person :Mike Rodgers
 * Operational status: Fully operational
 * PAT testing status: Not Relevant 
 * Location: top left corner 
