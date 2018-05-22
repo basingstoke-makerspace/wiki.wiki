@@ -1,7 +1,7 @@
 Asset 22 UV light 
 <table><tbody><tr><td> 
  
-* Owned by :Kevin Donated By :Not Donated
+* Owned by :Kevin 
 * Yellow - Low level safety hazard - PPE + verbal instruction (eg.power tools)
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :Kevin
