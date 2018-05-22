@@ -2,7 +2,7 @@
 Asset 31 Cannon Printer 
 <table><tbody><tr><td> 
  
-* Owned by :Makerspace Donated By :Not Donated
+* Owned by :Makerspace 
 * Green - Can be used by any member without instruction (eg. kettle)
 * OK to modify/hack/dismantle for parts etc.
 * Responsible person :None
