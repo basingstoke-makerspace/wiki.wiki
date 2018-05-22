@@ -119,7 +119,7 @@ We will respond to your subject access request within 21 days and, in any case, 
 
 Third-party Cookies are those placed by websites, services, and/or parties other than us. Third-party Cookies are used on our Site which uses analytics services provided by Google Analytics and Emarsys, which also use Cookies. Website analytics refers to a set of tools used to collect and analyse usage statistics, enabling us to better understand how people use our Site. For more details, please refer to our Cookie Policy
 
-* ### 15.How Do I Contact You?
+### 15.How Do I Contact You?
  
 To contact us about anything to do with your personal data and data protection, including to make a subject access request, please use: 
 
