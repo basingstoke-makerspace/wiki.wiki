@@ -1,4 +1,7 @@
 Asset 3 Circular saw 
+
+<table><tbody><tr><td>
+
 * Owned by Makerspace Donated By R-Lab
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
