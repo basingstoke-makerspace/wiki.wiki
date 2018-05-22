@@ -1,7 +1,7 @@
 Asset 39 Yellow Torch 
 <table><tbody><tr><td> 
  
-* Owned by :Basingstoke makerspace Donated By :Not Donated
+* Owned by :Basingstoke makerspace 
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
