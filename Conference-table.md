@@ -1,1 +1,17 @@
-In progress
+<table><tbody><tr><td>
+
+Asset 5 Cupboard 
+* Owned by Makerspace Donated By Nigel Berrie
+* Green - Can be used by any member without instruction (eg. kettle)
+* NOT to be modified/hacked/dismantled for parts etc.
+* Nigel Berrie
+* Operational status: Fully operational
+* PAT testing status: Not Relevant 
+* Location: Near stage 
+* Purchase Price 0
+* Purchase Date 01-Dec-17
+* Last Updated 06/01/2018 04:09
+</td><td> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png>
+
+ </td></tr></tbody></table>  
