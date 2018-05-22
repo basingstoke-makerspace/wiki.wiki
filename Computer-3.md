@@ -9,7 +9,6 @@ Asset 19 Computer
 * Operational status: Fully operational
 * PAT testing status: Not Relevant 
 </td><td>
- 
 <img height="200" src=<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
 </td></tr></tbody></table> 
  
