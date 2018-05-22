@@ -10,7 +10,7 @@ Asset 51 Master keylock
 * Replacement cost :
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3247.JPG> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png>  
 </td></tr></tbody></table> 
  
  
