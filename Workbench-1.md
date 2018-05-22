@@ -2,7 +2,7 @@ Asset 83 Workbench 1
 <table><tbody><tr><td> 
  
 * Owned by :Eric Rowen  :Not Donated
-* Green - Can be used by any member without instruction (eg. kettle)
+* Green - Can be used by any member without instruction 
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
 * Operational status: Thought to be usable but not tested
