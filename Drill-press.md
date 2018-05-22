@@ -2,8 +2,8 @@
 Asset 64 Drill press 
 <table><tbody><tr><td> 
  
-* Owned by :Eric Rowen Donated By :Not Donated
-* Green - Can be used by any member without instruction (eg. kettle)
+* Owned by :Mark
+* Green - Can be used by any member without instruction 
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
 * Operational status: Thought to be usable but not tested
