@@ -14,6 +14,7 @@
 * [[First Aid equipment]]
 * [[Master Keylock]]
 
+
 </td><td>
 
 **Furniture**
@@ -26,6 +27,7 @@
 
 **Fittings**
 
+* [[Makerspace sign]]
 * [[Cube radio]] 
 * [[Clock]]
 * [[Air Conditioner]]
