@@ -4,6 +4,7 @@
 **Powered hand tools**
 
 * [[Circular saw]]
+* [[Heat gun]]
 
 **Hand tools**
 
