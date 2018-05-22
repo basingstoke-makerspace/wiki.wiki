@@ -12,7 +12,7 @@ Asset 10 Laser printer
 * Last Updated :20/03/2018 00:58
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_2197.JPG> 
+<img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3197.JPG"> 
 </td></tr></tbody></table> 
  
  
