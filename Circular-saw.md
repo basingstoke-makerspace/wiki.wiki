@@ -1,10 +1,8 @@
-Asset 3 Circular saw 
-
-<table><tbody><tr><td>
-
+<table><tbody><tr><td>Asset 3 Circular saw 
 * Owned by Makerspace Donated By R-Lab
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
+* None
 * Operational status: Thought to be usable but not tested
 * PAT testing status: Not tested 
 * Location: Stage area 
@@ -13,8 +11,8 @@ Asset 3 Circular saw
 * Purchase Date 01-Nov-17
 * Last Updated 06/01/2018 03:55
 </td><td> 
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/wiki/Circular saw/ missing_image.png> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> </td></tr></tbody></table>
 
-</td></tr></tbody></table>  
+
  
  
