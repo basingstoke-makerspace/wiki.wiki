@@ -1,8 +1,8 @@
 Asset 27 Two Wharfdale speakers 
 <table><tbody><tr><td> 
  
-* Owned by :Makerspace Donated By :Not Donated
-* Green - Can be used by any member without instruction (eg. kettle)
+* Owned by :Makerspace 
+* Green - Can be used by any member without instruction 
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
 * Operational status: Thought to be usable but not tested
