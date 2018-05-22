@@ -1,7 +1,7 @@
 Asset 103 Makerspace sign 
 <table><tbody><tr><td> 
  
- Donated By :Not Donated
+ Donated By :Jason Mayo
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
