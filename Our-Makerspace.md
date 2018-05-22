@@ -18,15 +18,11 @@ We would especially like to thank all that have [[Donated equipment]] to the Mak
    * [[Accessing the internet]].
    * [[Access for people with disabilities]]
    * [[Securing the building]]
-* Layout of the Makerspace
-    * Fire exits
-    * Heaters
-    * Fire extinguishers
-    * First aid kits
-    * [[Membership Storage]]
+
 * Membership policies
     * [[Become a Member]]
     * [[Makerspace user agreement]]
+    * [[Membership Storage]]
     * [[Privacy policy]]
     * [[Brochure for prospective members]]
     * [[Grievance policy]]
