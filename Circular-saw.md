@@ -13,7 +13,7 @@ Asset 3 Circular saw
 * Purchase Date 01-Nov-17
 * Last Updated 06/01/2018 03:55
 </td><td> 
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/wiki/Circular saw/missing_image.png> 
 
 </td></tr></tbody></table>  
  
