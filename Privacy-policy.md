@@ -139,7 +139,7 @@ To contact us about anything to do with your personal data and data protection, 
 
 * A second form of potential video surveillance could be members projects that involve cameras. An example would be developing a an artificial intelligence project to identify objects. Such projects should not attach/record any personal information and a sign must be displayed to warn other members that images are being captured.
 
-**18.Changes to this Privacy Notice
+### 18.Changes to this Privacy Notice
  
 * We may change this Privacy Notice from time to time. This may be necessary, for example, if the law changes, or if we change our business in a way that affects personal data protection. Any changes will be immediately posted on our Site and you will be deemed to have accepted the terms of the Privacy Policy on your first use of our Site following the alterations. We recommend that you check this page regularly to keep up-to-date.
 
