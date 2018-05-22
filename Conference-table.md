@@ -6,7 +6,6 @@ Asset 4 Conference table
 * Owned by Makerspace Donated By Landlord
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
-* None
 * Operational status: Fully operational
 * PAT testing status: Not Relevant 
 * Location: Carpet area 
