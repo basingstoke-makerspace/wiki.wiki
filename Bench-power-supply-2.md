@@ -2,7 +2,7 @@
 Asset 92 Bench power supply 2 
 <table><tbody><tr><td> 
  
-* Owned by :Makerspace Donated By :Not Donated
+* Owned by :Makerspace  :Not Donated
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
