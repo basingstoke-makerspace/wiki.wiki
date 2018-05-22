@@ -1,6 +1,7 @@
 
 Asset 5 Cupboard 
-<table><tbody><tr><td> 
+<table><tbody><tr><td>
+ 
 * Owned by :Makerspace Donated By :Nigel Berrie
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
