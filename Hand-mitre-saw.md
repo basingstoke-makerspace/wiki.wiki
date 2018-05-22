@@ -2,10 +2,10 @@
 Asset 9 Hand mitre saw 
 <table><tbody><tr><td> 
  
-* Owned by :Mike Rodgers 
+* Owned by :Steve Davidson 
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
-* Responsible person :Mike Rodgers
+* Responsible person :Steve Davidson
 * Operational status: Fully operational
 * PAT testing status: Not Relevant 
 * Location: top left corner 
@@ -13,7 +13,7 @@ Asset 9 Hand mitre saw
 * Last Updated :20/03/2018 00:55
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3197.JPG> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
 </td></tr></tbody></table> 
  
  
