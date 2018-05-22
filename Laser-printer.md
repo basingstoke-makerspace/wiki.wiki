@@ -12,6 +12,7 @@ Asset 10 Laser printer
 </td><td>
  
 <img height="200" src=<img height="200" src="https://github.com/basingstoke/makerspace/wiki/blob/master/images/IMG_3197.JPG"> 
+
 </td></tr></tbody></table> 
  
  
