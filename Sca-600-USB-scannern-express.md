@@ -2,7 +2,7 @@ Asset 37 Sca 600 USB scanner N express
  
 <table><tbody><tr><td> 
  
-* Owned by :Maker Space Donated By :Not Donated
+* Owned by :Maker Space 
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
