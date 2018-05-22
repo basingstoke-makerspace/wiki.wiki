@@ -1,17 +1,18 @@
-<table><tbody><tr><td>
 
-Asset 5 Cupboard 
-* Owned by Makerspace Donated By Nigel Berrie
+Asset 4 Conference table
+
+<table><tbody><tr><td>
+ 
+* Owned by Makerspace Donated By Landlord
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
-* Nigel Berrie
+* None
 * Operational status: Fully operational
 * PAT testing status: Not Relevant 
-* Location: Near stage 
-* Purchase Price 0
+* Location: Carpet area 
+* Purchase Price 600
+* Replacement cost 600
 * Purchase Date 01-Dec-17
-* Last Updated 06/01/2018 04:09
+* Last Updated 06/01/2018 04:06
 </td><td> 
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png>
-
- </td></tr></tbody></table>  
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png>  
