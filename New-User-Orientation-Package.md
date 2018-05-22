@@ -63,10 +63,12 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 
    * Membership gives you access to the space 24/7. You can bring up to two guests. Guests cannot use equipment.
    * We have an open night every Tuesday, most Thursdays there will be talks or demonstrations for members or by invitation. Most weekends will find members using the makerspace.
+   * In terms of social interactions we join up with Basingstoke Friends at the Maidenhead pub on Tuesday nights after the open evening. Coffee is available for drivers.
    * Safety is YOUR responsibility.  Visitors under your care are YOUR responsibility 
    * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and feel competent to assess the safety implications.
-   * Users must complete and sign the  MakerSpace User Agreement before using the MakerSpace. Upon completion of the MakerSpace User Agreement form, an access card will be issued to signify that the completed agreement form has been signed.
+   * Users must complete and sign the  MakerSpace User Agreement before using the MakerSpace. Upon completion of the MakerSpace User Agreement form, keys will be issued to allow access.
    * Basingstoke  MakerSpace membership is available for makers of ages 18 and up.  Under 18 visitors must have a parent or legal guardian sign the agreement form and minors must remain under the control of a designated responsible individual at all times.  
+   * We welcome disabled members and will do our best to minimise any access problems. 
    * Finally, if you wish to cancel your membership please ensure that the Directors understand your reason for leaving so that the workspaces can be made better for all. 
 
 ### Membership Rules
