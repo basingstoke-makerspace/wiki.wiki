@@ -1,7 +1,7 @@
 Asset 74 Eric's toolbox 
 <table><tbody><tr><td> 
  
- Donated By :Not Donated
+* Owned by Eric :Not Donated
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
