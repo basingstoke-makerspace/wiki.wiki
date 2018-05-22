@@ -141,6 +141,7 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 ### Building Access
 
 During induction you will be given a key to the outside door which remains the property of the Makerspace. The front door is usually kept locked even when the building is occupied. It is important that you keep the key on your person while in the building to ensure easy access from the front door. 
+
 ### At internal door
 
 * The inner door has a mechanical combination lock with a combination that you will be given at the end of the new user orientation. You will be notified when the combination is changed.
@@ -384,7 +385,6 @@ When using the Basingstoke Makerspace, I prefer the following:
 * I am/am not happy to be contacted by email by the makerspace for news letters or other updates.
 
 
-
 Signed by                :
 
 Full name                :
@@ -396,6 +396,8 @@ Orientation provided by  :
 Full name                :
 
 Date                     :
+
+Key number:
   
 
  ****
