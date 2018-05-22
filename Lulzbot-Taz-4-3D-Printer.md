@@ -3,7 +3,7 @@ Asset 14 3D Printer
  
 * Owned by :Makerspace Donated By :RLab
 * Green - Can be used by any member without instruction (eg. kettle)
-* OK to modify/hack/dismantle for parts etc.
+* Do not modify/hack/dismantle for parts etc.
 * Responsible person :Ben
 * Operational status: Fully operational
 * PAT testing status: Not tested 
