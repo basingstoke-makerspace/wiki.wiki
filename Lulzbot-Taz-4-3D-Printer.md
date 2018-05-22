@@ -1,3 +1,20 @@
+Asset 14 3D Printer 
+<table><tbody><tr><td> 
+ 
+* Owned by :Makerspace Donated By :RLab
+* Green - Can be used by any member without instruction (eg. kettle)
+* OK to modify/hack/dismantle for parts etc.
+* Responsible person :Ben
+* Operational status: Fully operational
+* PAT testing status: Not tested 
+* Last Updated :20/03/2018 01:16
+</td><td>
+ 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3289.JPG> 
+</td></tr></tbody></table> 
+ 
+
+
 ### :heavy_exclamation_mark: Requires an induction before use
 
 Before using the printers, please ensure you have been tutored in how to operate them. Instruction can be given by [[Ben]] or [[ Eric]] Please contact them directly to arrange training. The instructions here are designed for the reference of trained members to properly maintain the 3D printers.
