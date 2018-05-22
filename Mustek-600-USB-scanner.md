@@ -2,7 +2,7 @@
 Asset 38 Mustek 600 USB scanner 
 <table><tbody><tr><td> 
  
- Donated By :Not Donated
+ Donated By :?
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
