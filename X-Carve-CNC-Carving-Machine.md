@@ -1,6 +1,20 @@
-* Responsible person : Steve Davidson 
-* Category: RED - No use without training
-* Ownership: On loan to Makerspace by Steve Davidson
+Asset 21 X-Carve 
+<table><tbody><tr><td> 
+ 
+* Owned by :S.Davidson 
+* Red - Special safety risk - training with responsible person 
+* NOT to be modified/hacked/dismantled for parts etc.
+* Responsible person :S Davidson
+* Operational status: Fully operational
+* PAT testing status: Tested - expires Jan 2019 
+* Location: Level with stage 
+* Purchase Price : 1500
+* Purchase Date :27-Mar-18
+* Last Updated :27/03/2018 16:27
+</td><td>
+ 
+<img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3207.JPG"> 
+</td></tr></tbody></table> 
 
 ## Description
 
