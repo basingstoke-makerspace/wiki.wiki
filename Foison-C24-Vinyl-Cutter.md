@@ -1,19 +1,19 @@
-### :bulb: Inductions are available (ask [[Ben]])
-
-## Foison C24 Vinyl cutter with a 610mm/24Inch cutting width.
-
-* **Asset Name**:Vinyl Cutter 
-* **Asset Number**:00012 
-* **Category List**:Significant tool (CNC, laser , Lathe, welder, etc.) 
-* **Description:** A vinyl cutter allowing designs, words, logos etc. to be cut out of vinyl and attached to a surface 
-* **Operational status**:Seems to work correctly 
-* **Owner**:Basingstoke makerspace 
-* **Responsible person**:Ben 
-* **Access control**:Blue - Potential damage to equipment - operational instruction (oscilloscope) 
-* **Permission to modify**:NOT to be modified/hacked/dismantled for parts etc. 
-* **PAT testing status:** Not tested 
-* **Location:**  Main space near stage 
-* **Notes:**  Donated by r=Lab
+Asset 12 Folson Vinyl Cutter 
+<table><tbody><tr><td> 
+ 
+* Owned by :Basingstoke makerspace Donated By :R-Lab
+* Yellow - Low level safety hazard - PPE + verbal instruction (eg.power tools)
+* NOT to be modified/hacked/dismantled for parts etc.
+* Responsible person :Ben
+* Operational status: Fully operational
+* PAT testing status: Not tested 
+* Location: Main space near stage 
+* Purchase Date :23-Jan-18
+* Last Updated :20/03/2018 00:28
+</td><td>
+ 
+<img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3199.JPG"> 
+</td></tr></tbody></table> 
 
 ## Risks
 
