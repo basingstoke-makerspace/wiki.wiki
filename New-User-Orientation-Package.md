@@ -262,11 +262,9 @@ The manual can be found behind the bar. More information is available on the Wik
 * Category: RED - No use without training
 * Ownership: On loan to Makerspace by Steve Davidson
 
-*  X-Carve is an open source milling machine from [Inventables](https://www.inventables.com/technologies/x-carve) that powers a De-Walt 611 router with a ¼ inch collet in three orthogonal directions.  It can mill a volume of 700mm x 700mm x 65mm. It is rigid enough to [carve 3D profiles](http://www.makecnc.com/makemz3drelief.php) in plastic, wood and potentially aluminium. Stepper motors driving the router are powered by an Arduino micro-controller with a Grbl shield.
+*  X-Carve is an open source milling machine from [Inventables](https://www.inventables.com/technologies/x-carve) that powers a De-Walt 611 router with a ¼ inch collet in three orthogonal directions.  It can mill a volume of 700mm x 700mm x 65mm. 
 
-* The X-Carve manufactured by Inventables has a strong maker community that provide regular suggestions for upgrades. This machine has a laser upgrade consisting of a 2.8W laser with a constant current driver. This allows the X-carve to engrave wood, leather, acrylics, and many other materials.  It can cut thin and non-dense woods like Balsa, Basswood, thin plywood, foam and plastics. See here for [example projects.](https://www.inventables.com/projects)
-
-* There is an emergency stop button. We ask members not to use The X-Carve unless they have had a familiarisation session (ask Steve) and demonstrated their competence. In general, we can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine. 
+*  We ask members not to use The X-Carve unless they have had a familiarisation session (ask Steve) and demonstrated their competence. In general, we can provide training, but we cannot certify you as trained – the onus is still on you to satisfy yourself that you are fit to use the machine. 
  
 ### Left of stage area, (Wood lathe, tools and milling area)
 
@@ -302,15 +300,13 @@ The wood lathe requires skill to operate, involves rapidly turning objects and s
 
 * PPE equipment can be found in the right bookshelf
 
-###Cosplay
+### Cosplay
 
 * There is no specific area for cosplay activities. Contact Steve if you are interested in such activities. 
 
 ### Electronics area on long wall to right of stage.
 
 * The electronics area is set up to work on electronics , arduino and Raspberry Pi projects. Digital and analogue oscilloscopes , signal generators, bench power supplies, soldering irons etc. are available. The PC to the right is a windows machine,  The computer to the left is a Linux machine. Both are connected to the internet. Extra monitors are available for Raspberry Pi Displays. There is a wired network connection if required on the central desk
-
-*  If you need help ask for it or look on the wiki or follow the QR code with your phone. or contact Steve H, Nigel, or Steve D. 
 
 ### Carpet area (Sony TV, internet Linux machine, Chairs and Conference table)
 
@@ -324,9 +320,10 @@ The wood lathe requires skill to operate, involves rapidly turning objects and s
 
 * The glass table can be used for promotional material and demonstration pieces. Feel free to add examples of your own work.
 
+
 * [Demonstrate accessing the Wiki on the Sony TV] 
 
-Finally...
+### Finally...
 
    * Think about the person who has to clean up at the end of the night please wash up any cups or plates you use. Also make sure that any food or drink that will go off is returned to the fridge or thrown away. 
 
