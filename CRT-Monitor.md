@@ -1,13 +1,8 @@
  
- 
- 
-https://github.com/basingstoke-makerspace/wiki/wiki/CRT-Monitor/ 
- 
- 
 Asset 52 Sony cathode ray monitor 
 <table><tbody><tr><td> 
  
-* Owned by :Makerspace Donated By :Not Donated
+* Owned by :Makerspace 
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
