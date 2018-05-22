@@ -1,7 +1,7 @@
 Asset 72 Backdrop and paper roll 
 <table><tbody><tr><td> 
  
-* Owned by :Kevin Donated By :Not Donated
+* Owned by :Kevin :Not Donated
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
