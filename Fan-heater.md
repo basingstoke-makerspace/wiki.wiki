@@ -4,7 +4,7 @@ https://github.com/basingstoke-makerspace/wiki/wiki/Fan-heater
 Asset 53 BenRoss fan heater 
 <table><tbody><tr><td> 
  
-* Owned by :Makerspacee Donated By :Not Donated
+* Owned by :Makerspace
 * Green - Can be used by any member without instruction (eg. kettle)
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :None
@@ -13,7 +13,8 @@ Asset 53 BenRoss fan heater
 * Replacement cost :
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3247.JPG> 
+ 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
 </td></tr></tbody></table> 
  
  
