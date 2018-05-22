@@ -11,7 +11,7 @@ Asset 19 Computer
 
 </td><td>
 
-<img height="200" src=<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
+<img height="200"  src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
 
 </td></tr></tbody></table> 
  
