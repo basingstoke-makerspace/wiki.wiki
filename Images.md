@@ -50,9 +50,9 @@
  			
 * 00024	Metal milling machine	https://github.com/basingstoke-makerspace/wiki/wiki/Metal-working-CNC-mill	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png 3209  <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3209.JPG">3209 milling machine
 
-* 00025	Microwave	https://github.com/basingstoke-makerspace/wiki/wiki/Microwave/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3251.JPG	
+* 00025	Microwave	https://github.com/basingstoke-makerspace/wiki/wiki/Microwave/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3251.JPG	 <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3251.JPG">3251 Microwave
 		
-* 26	White kettle	https://github.com/basingstoke-makerspace/wiki/wiki/White kettle/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3250.JPG	
+* 26	White kettle	https://github.com/basingstoke-makerspace/wiki/wiki/White kettle/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3250.JPG	 <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3250.JPG">3250 White Kettle
 		
 * 00027	Two Wharfdale speakers	https://github.com/basingstoke-makerspace/wiki/wiki/Two-Wharfdale-speakers	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png
 			
@@ -116,7 +116,7 @@
  			
 * 00058	Netgear 5 port router	https://github.com/basingstoke-makerspace/wiki/wiki/Netgear 5 port router/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3265(2).JPG
 * 			
-* 59	First Aid kit	https://github.com/basingstoke-makerspace/wiki/wiki/First-Aid-equipment/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3283.JPG	
+* 59	First Aid kit	https://github.com/basingstoke-makerspace/wiki/wiki/First-Aid-equipment/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3283.JPG	<img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3283.JPG">3283 First Aid
 		
 * 60	Clock	https://github.com/basingstoke-makerspace/wiki/wiki/Clock/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png
 			
@@ -227,8 +227,8 @@
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3220.JPG">3220 electronic bench
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3221.JPG">3221 Raspberry Pi desk
 
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3250.JPG">3250
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3251.JPG">3251
+
+
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_33253 (2).JPG">3253(2)
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3254.JPG">3254
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3256.JPG">3256
@@ -260,7 +260,7 @@
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282 - Copy.JPG">3282 - Copy
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3283 (2).JPG">3283 (2)
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3283.JPG">3283
+
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3284 (2).JPG">3284 (2)
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3286.JPG">3286
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3287 - Copy.JPG">3287 - Copy
@@ -268,7 +268,7 @@
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3288 (2).JPG">3288 (2)
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3289 - Copy.JPG">3289 - Copy
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3289.JPG">3289
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3290.JPG">3290
+* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3290.JPG">3290 neutric
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3291 - Copy.JPG">3291- Copy
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3291.JPG">3291
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3292.JPG">3292
