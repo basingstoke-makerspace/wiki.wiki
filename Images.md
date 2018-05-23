@@ -60,7 +60,7 @@
 			
 * 00029	Maplin Wide Band Signal Generator	https://github.com/basingstoke-makerspace/wiki/wiki/Maplin Wide Band Signal Generator/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png
 			
-* 00030	Neutrik Audio test and serviice system	https://github.com/basingstoke-makerspace/wiki/wiki/Neutrik-Audio-test-and-service-system/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3254.JPG
+* 00030	Neutrik Audio test and serviice system	https://github.com/basingstoke-makerspace/wiki/wiki/Neutrik-Audio-test-and-service-system/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3254.JPG  <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3254.JPG">3254 neutric
 			
 * 00031	Cannon Printer	https://github.com/basingstoke-makerspace/wiki/wiki/Cannon Printer/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3257.JPG
  			
@@ -230,7 +230,6 @@
 
 
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_33253 (2).JPG">3253(2)
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3254.JPG">3254
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3256.JPG">3256
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3257.JPG">3257
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3258.JPG">3258
