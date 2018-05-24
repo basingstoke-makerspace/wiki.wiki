@@ -70,7 +70,7 @@
 			
 * 00034	UHF attenuator	https://github.com/basingstoke-makerspace/wiki/wiki/UHF attenuator	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3267.JPG
  			
-* 00035	TE430 RF Modulator for sound and video	https://github.com/basingstoke-makerspace/wiki/wiki/TE430 RF modulator/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3266.JPG
+* 00035	TE430 RF Modulator for sound and video	https://github.com/basingstoke-makerspace/wiki/wiki/TE430 RF modulator/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3266.JPG * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3266 (2).JPG">3266(2
  			
 * 00036	UHF attenuator	https://github.com/basingstoke-makerspace/wiki/wiki/UHF-attenuator/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png
  			
@@ -78,7 +78,7 @@
 			
 * 00038	Mustek 600 USB scanner	https://github.com/basingstoke-makerspace/wiki/wiki/Mustek-600-USB-scanner	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png
  			
-* 00039	Yellow Torch	https://github.com/basingstoke-makerspace/wiki/wiki/Yellow Torch/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3261.JPG
+* 00039	Yellow Torch	https://github.com/basingstoke-makerspace/wiki/wiki/Yellow Torch/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3261.JPG <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3261.JPG">3261
  			
 * 00040	ADva network management rack	https://github.com/basingstoke-makerspace/wiki/wiki/ADVA network management rack/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png
 			
@@ -106,7 +106,7 @@
 			
 * 00053	BenRoss fan heater	https://github.com/basingstoke-makerspace/wiki/wiki/Fan-heater	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3247.JPG
 			
-* 000054	Silver crest Sewing machine	https://github.com/basingstoke-makerspace/wiki/wiki/Sewing Machine/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3287.JPG
+* 000054	Silver crest Sewing machine	https://github.com/basingstoke-makerspace/wiki/wiki/Sewing Machine/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3287.JPG <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3287 - Copy.JPG">3287 - Copy
  			
 * 00055	Fire extinguisher 1 - C02	https://github.com/basingstoke-makerspace/wiki/wiki/CO2 fire extinguishers/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3284.JPG
  			
@@ -120,7 +120,7 @@
 		
 * 60	Clock	https://github.com/basingstoke-makerspace/wiki/wiki/Clock/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png
 			
-* 61	Air conditioner	https://github.com/basingstoke-makerspace/wiki/wiki/Makerspace-Equipment	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3247.JPG
+* 61	Air conditioner	https://github.com/basingstoke-makerspace/wiki/wiki/Makerspace-Equipment	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3247.JPG  <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282 Air con
 			
 * 62	Wood Lathe	https://github.com/basingstoke-makerspace/wiki/wiki/Wood-Lathe/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3208.JPG">3208 WOOD LATHE
 			
@@ -236,11 +236,10 @@
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3259.JPG">3259
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3259 (2).JPG">3259(2)
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3259.JPG">3259
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3261.JPG">3261
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3262 (2).JPG">3262(2)
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3264.JPG">3264
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3265 (2).JPG">3265(2)
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3266 (2).JPG">3266(2)
+
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3267 (2).JPG">3267(2)
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3268 (2).JPG">3268(2)
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3269 (2).JPG">3269(2)
@@ -262,7 +261,7 @@
 
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3284 (2).JPG">3284 (2)
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3286.JPG">3286
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3287 - Copy.JPG">3287 - Copy
+
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3287 (2).JPG">3288 (2)
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3288 (2).JPG">3288 (2)
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3289 - Copy.JPG">3289 - Copy
@@ -289,9 +288,3 @@
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3338 (2) - Copy.JPG">3338 (2)  - Copy
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3339.JPG">3399
 
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
