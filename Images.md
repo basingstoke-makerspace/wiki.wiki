@@ -178,7 +178,7 @@
  			
 * 90	Multimeter 2	https://github.com/basingstoke-makerspace/wiki/wiki/Multimeter-2	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png/
  			
-* 91	Bench power supply 1	https://github.com/basingstoke-makerspace/wiki/wiki/Bench-power-supply-1	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png/
+* 91	Bench power supply 1	https://github.com/basingstoke-makerspace/wiki/wiki/Bench-power-supply-1	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png/  <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3337 (2) - Copy.JPG">3337 (2)  - Copy
  			
 * 92	Bench power supply 2	https://github.com/basingstoke-makerspace/wiki/wiki/Bench-power-supply-2	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png/
 			
