@@ -1,5 +1,5 @@
 ### Asset Number	Asset Name	wiki http	wiki image			
-* 00001	Kettle	https://github.com/basingstoke-makerspace/wiki/wiki/Red-kettle/	https://github.com/basingstoke-makerspace/wiki/wiki/IMG_3281.JPG
+* 00001	Kettle	https://github.com/basingstoke-makerspace/wiki/wiki/Red-kettle/	https://github.com/basingstoke-makerspace/wiki/wiki/IMG_3281.JPG  <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3281.JPG">3281
 			
 * 00002	Cube radio	https://github.com/basingstoke-makerspace/wiki/wiki/Cube radio/	https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png
 			
@@ -254,7 +254,7 @@
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3278.JPG">3278
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3279.JPG">3279
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3280 - Copy.JPG">3280 - Copy
-* <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3281.JPG">3281
+
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282 - Copy.JPG">3282 - Copy
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3282.JPG">3282
 * <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3283 (2).JPG">3283 (2)
