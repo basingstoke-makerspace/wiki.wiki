@@ -1,0 +1,41 @@
+### Starting up
+
+* The X-Carve and vacuum cleaner are powered from the double power socket on the wall to the left of the machine.
+* The computer is switched on by pressing the blue circle on the front The password can be obtained from Steve.
+* The computer is connected to the wi-fi BadHack2.
+* Twist red stop button clockwise to put power on the stepper drivers you will hear the fan start.
+
+### Controls
+
+* The red stop button when pressed will disable the electronics and allow the cutting head to be moved by hand.
+* The red and blue buttons are for operation of the laser which must be switched on by a key inserted at the side.
+* The grey USB cable from the Computer fit in the side
+
+### Machine set-up 
+
+The machine can be set up using Easel or bCNC 
+
+
+<table><tbody><tr><td> 
+
+
+## Easel set-up
+
+* Use a browser to go to  [https://www.inventables.com/technologies/easel](https://www.inventables.com/technologies/easel) 
+* Click on  "Explore  Easel"
+* Login Inventables (you need to create a free account)
+* Create new project or open existing project.
+* Click on machine tab and setup machine
+
+
+
+
+
+</td><td>
+## bCNC setup 
+
+
+
+
+
+</td></tr></tbody></table>
