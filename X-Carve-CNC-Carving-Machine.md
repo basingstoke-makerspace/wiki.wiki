@@ -18,10 +18,7 @@ Asset 21 X-Carve
 * This machine can move without warning
 * The machine can generate toxic dust
 * This machine can produce laser radiation
-* Not to be used without training
-    * Individuals authorised to use X-carve:
-    * Steve Davidson
-    * Brian Catchpole
+
 </td><td>
  
 <img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3207.JPG"> 
@@ -32,6 +29,11 @@ Asset 21 X-Carve
  X-Carve is an open source milling machine from [Inventables](https://www.inventables.com/technologies/x-carve) that powers a De-Walt 611 router with a ¼ inch collet in three orthogonal directions.  It can mill a volume of 700mm x 700mm x 65mm. It is rigid enough to [carve 3D profiles](http://www.makecnc.com/makemz3drelief.php) in plastic, wood and potentially aluminium. Stepper motors driving the router are powered by an Arduino micro-controller with a Grbl shield.
  
 The X-Carve manufactured by Inventables has a strong maker community that provide regular suggestions for upgrades. This machine has a laser upgrade consisting of a 2.8W laser with a constant current driver. This allows the X-carve to engrave wood, leather, acrylics, and many other materials.  It can cut thin and non-dense woods like Balsa, Basswood, thin plywood, foam and plastics. See here for [example projects.](https://www.inventables.com/projects)
+
+* Not to be used without training
+    * Individuals authorised to use X-carve:
+    * Steve Davidson
+    * Brian Catchpole
 
 </td></tr></tbody></table> 
 
