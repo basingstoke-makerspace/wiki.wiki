@@ -1,6 +1,6 @@
- The makerspace occupies the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW.  The front of the building is occupied by [Julian House charity for the homeless.](https://www.julianhouse.org.uk/).
+ The makerspace occupies the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW.  The front of the building is occupied by [Julian House charity for the homeless.](https://www.julianhouse.org.uk/)
 
-Join us and see our [[Activities and Projects]] and new [[Project Suggestions...]] .
+Join us and see our [[Activities and Projects]] and new [[Project Suggestions...]] 
 
 We would especially like to thank all that have [[Donated equipment]] to the Makerspace.
 
