@@ -9,4 +9,4 @@ You can click on the makerspace logo in the navigation box at any time to return
 *   [[Contact details]]
 *   [[How to edit this wiki?]] 
 
- WARNING £100 MAKERSPACE PARKING FINE - The car pass must be **CLEARLY displayed in the front windscreen**. A picture of the windscreen from a vantage point one metre in front of your car must show the car pass. If it is not visible in the picture you have not displayed it CLEARLY.
+WARNING £100 MAKERSPACE PARKING FINE - The car pass must be **CLEARLY displayed in the front windscreen**. A picture of the windscreen from a vantage point one metre in front of your car must show the car pass. If it is not visible in the picture you have not displayed it CLEARLY.
