@@ -12,6 +12,7 @@ We would especially like to thank all that have [[Donated equipment]] to the Mak
    * [[Makerspace Rules (draft)]]
    * [[Logo and Stationery]] 
    * [[Makerspace equipment]]
+   * [[Useful software]]
 * Makerspace Building 
    * [[Accessing the Building]]
    * [[Car Parking]]
