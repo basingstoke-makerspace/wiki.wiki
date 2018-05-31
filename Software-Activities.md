@@ -76,7 +76,7 @@ The aim of this page is to provide links to software that is best (in terms of c
 
 </table>
 
-# Image processing
+# Image/Sound processing
 
 <table>
 
@@ -91,6 +91,7 @@ The aim of this page is to provide links to software that is best (in terms of c
 *   [Lightworks](https://www.lwks.com/)(Demo Free)
 *   [Ispring freecam](https://www.ispringsolutions.com/ispring-free-cam) (Free)
 *   [Handbreak](https://handbrake.fr/)(Free)
+*   [Audacity](https://www.audacityteam.org/)(Free)
 
 </td>
 
@@ -101,6 +102,7 @@ The aim of this page is to provide links to software that is best (in terms of c
 * Usable video editor 
 * Screen Video grab 
 * Video format converter
+* Audio editor / records from soundcard
 
 </td>
 
