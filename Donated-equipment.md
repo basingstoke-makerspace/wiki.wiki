@@ -3,7 +3,7 @@ We are just generating this page if you have donated or loaned equipment and are
 We would like to thank the following **donors of equipment** 
 
 * **Landlord** - Lighting, Chairs, Tables.
-* **Basingstoke and Deane County Council** - Grants and general support.
+* **Basingstoke and Deane Borough Council** - Grants and general support.
 * **Andrews & Arnold Ltd** - Internet Connection
 * **Desk lodge**  - Desks, chairs, wood
 * **Axminster tools** - Wood turning tools
