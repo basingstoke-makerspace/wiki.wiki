@@ -1,6 +1,6 @@
-This the first place to look if you need any information about our Makerspace or the wider [[Makerspace Community]] . The [[Home]] page can be reached by clicking on the Makerspace icon to the right of any page. Look at our [[Activities and Projects]] and new [[Project Suggestions...]] to see the sort of things we can do. You can help by adding to these pages (see [[How to edit this wiki?]] ). Social media links other than this wiki can be found on the [[Contact details]] page. Our makerspace occupies the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW.  The front of the building is occupied by [Julian House charity for the homeless.](https://www.julianhouse.org.uk/)
+Our makerspace occupies the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW.  The front of the building is occupied by [Julian House charity for the homeless.](https://www.julianhouse.org.uk/)
 
-Join us and see our [[Activities and Projects]] and new [[Project Suggestions...]] 
+This wiki is the first place to look if you need any information about our Makerspace or the wider [[Makerspace Community]] . The [[Home]] page can be reached by clicking on the Makerspace icon to the right of any page. Look at our [[Activities and Projects]] and new [[Project Suggestions...]] to see the sort of things we can do. Social media links other than this wiki can be found on the [[Contact details]] page. 
 
 We would especially like to thank all that have [[Donated equipment]] to the Makerspace.
 
@@ -13,6 +13,7 @@ We would especially like to thank all that have [[Donated equipment]] to the Mak
    * [[Logo and Stationery]] 
    * [[Makerspace equipment]]
    * [[Useful software]]
+
 * Makerspace Building 
    * [[Accessing the Building]]
    * [[Car Parking]]
@@ -46,10 +47,9 @@ We would especially like to thank all that have [[Donated equipment]] to the Mak
 
 The Maker community, particularly [RLab](http://rlab.org.uk/) and [NADHack](https://www.facebook.com/newburyhackspace/) as well as [Men's sheds](http://basingstokeshed.org.uk/), and other supportive groups such as [DeskLodge](http://desklodge.com/), [Cafe Scientifique Basingstoke](http://www.cafesci-basingstoke.org.uk/), [Basingstoke Tech Scene](https://www.facebook.com/basingstokegeeks/), and the [Hampshire skeptics](http://www.hampshireskeptics.org/?page_id=325) have been generous in their support for Basingstoke Makerspace. 
 
-Support has come in many forms from [[Donated equipment]], to advice on everything from grant application and finances, even to the loan of a Dalek. Indeed many of the pages of this wiki show remarkable similarity to those of nearby makerspaces. We hope in the near future as we become established to play our part and repay some of our debt to the wider community.
 
 
-
+You can help by adding to these pages (see [[How to edit this wiki?]] ). Support has come in many forms from [[Donated equipment]], to advice on everything from grant application and finances, even to the loan of a Dalek. Indeed many of the pages of this wiki show remarkable similarity to those of nearby makerspaces. We hope in the near future as we become established to play our part and repay some of our debt to the wider community.
 
  
 
