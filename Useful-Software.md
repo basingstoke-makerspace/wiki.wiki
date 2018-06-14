@@ -68,6 +68,9 @@ The aim of this page is to provide links to software that is best (in terms of c
 *   Online G-code commenter 
 *   Wooden gear design 
 *   Commercial touch plate
+Kicad
+freecad
+
 </td>
 
 </tr>
