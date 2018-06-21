@@ -48,6 +48,6 @@
 
 **Wishlist**
 
-Bench Saw, Projector, Dremel, Soldering, Hand tools, Drill press, Band saw, Angle grinder, Student Lathe,  Textiles, Industrial Sewing Machine, Embroiding Machine.
+Bench Saw, Projector, Dremel, Bench Sander, Planer Thicknesser, Hand tools, Drill press, Band Saw, Angle grinder, Student Lathe, Embossing machine, Vacuum forming machine, Industrial Sewing Machine, Embroiding Machine, Welding Equipment, Woodworking Bench.
 
   
