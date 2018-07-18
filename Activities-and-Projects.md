@@ -32,6 +32,8 @@
 **Member Projects**
 
 
+* [[Astrolabe]]                    - Steve Hawtin (Jul 2018)
+
 * [[OpenCV image for Raspberry Pi]]- Kevin Bishop (Apr 2018)
 
 * [[Artificial Intelligence]]      - Kevin Roche (Apr 2018)
@@ -39,6 +41,8 @@
 * [[3D Card]]                       - Steve D & Steve H (Apr 2018)
 
 * [[Lego battery box mod]]         - Chris Ward (Feb 2018)
+
+* [[Music in the Home]]            - Steve Hawtin (Feb 2018)
 
 * [[Illuminated Makerspace sign]]  - Jason Mayo (Jan 2018)
 
