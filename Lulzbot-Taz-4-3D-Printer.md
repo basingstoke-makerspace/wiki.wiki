@@ -7,7 +7,7 @@ Asset 14 3D Printer
 * Responsible person :Ben
 * Operational status: Fully operational
 * PAT testing status: Tested 
-* Last Updated :20/03/2018 01:16
+* Last Updated :27/07/2018
 </td><td>
  
 <img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3289.JPG> 
