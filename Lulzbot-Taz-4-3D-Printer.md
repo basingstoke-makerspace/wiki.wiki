@@ -25,7 +25,7 @@ At the moment there is no charge for using the 3D printers to cover machine main
 
 ## Recommended settings
 
-The following settings are appropriate for the Taz 4: (use the Taz 5 profile from Lulzbot website)
+The following settings are appropriate for the Taz 4: (use the Taz 5 profile from [Lulzbot website](https://www.lulzbot.com/taz-5-cura-profiles) )
 
 * Extruder diameter: 0.35mm (mandatory) - be SURE to set this otherwise extrusion will go badly wrong. This is not the default in most software.
 * Layer height: 0.14mm (High Detail) 0.21mm (Standard) 0.28 (High Speed)
@@ -35,8 +35,8 @@ The following settings are appropriate for the Taz 4: (use the Taz 5 profile fro
 * Temperature: PLA Extruder: 196C. Bed: 60C.
 
 ## Design Considerations
-* Has someone already made it? Check [http://www.thingiverse.com Thingiverse]
-* Does your design has overhangs of greater than 45&deg; ? If so you will need to ensure that Slic3r is told to print support material, or design your own into the print.
+* Has someone already made it? Check [Thingiverse](http://www.thingiverse.com)
+* Does your design has overhangs of greater than 45&deg; ? If so you will need to ensure that Cura is told to print support material, or design your own into the print (using [[Meshmixer]]).
 * Would other people benefit from whatever it is you've designed? If so, please consider Open Sourcing it :)
 
 ## Before Use
@@ -47,15 +47,15 @@ The following settings are appropriate for the Taz 4: (use the Taz 5 profile fro
 
 ## Preparing Your CAD Files
 
-Use the open source OpenSCAD, and Slic3r packages on the big PC in the main room, or your own laptop. It would be wise to have preprepared your drawing to load into the appropriate software so as to not prevent other people using the 3D printer while you would be preparing your drawings.
-Your end drawings should be in STL format ready to be fed to Slic3r.
+Use a program such as Fusion 360 or OpenSCAD to create an STL file
 
 ## Operation
-* Only use makerspace supplied PLA.  PLA generally sticks to the glass plates at around 60-65c. The print temperature can vary between filament colour and composition so adjust to suit.
+* If in doubt use PLA because it is easiest to get good results.  PLA generally sticks to the film on our bed at around 60c. The print temperature can vary between filament colour and composition so adjust to suit.
+* Other materials such as PETG, Polyflex, ABS can be used but get advice on changing cleaning and any extra considerations beforehand.  Please leave the printer setup for PLA after use.
 * Keep the printers and work area clean and clear of debris, put all waste in the bins provided. Human oils reduce the stiction of the build plate so avoid touch the glass if at all possible. Use long nose pliers to remove oozing plastic and a craft knife to remove built objects.
-* If the printer fails or is obviously broken switch off at the mains immediately, please do not attempt to repair it yourself, put a note on the machine that it is broken then describe the problem in the logbook and a bugzilla request (http://bugs.rlab.org.uk/)
-* Do not leave the hot end idle at working temperature for longer that 2-3 minutes. If you are not actively printing something reduce the bed to 50c (PLA objects will come off reasonably easily at this temperature) and reduce the Extruder to 100c.
-* The bed is usually covered with blue-tape. If you want to use something else on the bed (or nothing), use a different mirror and replace the original one when finished. Spare mirrors are in the drawers below.
+* If the printer fails or is obviously broken switch off at the mains immediately, please do not attempt to repair it yourself, put a note on the machine that it is broken then describe the problem in the logbook and let us know on the google group.
+* Do not leave the hot end idle at working temperature for longer that 2-3 minutes. If you are not actively printing something reduce the bed to 40c (PLA objects will come off reasonably easily at this temperature) and reduce the Extruder to 100c.
+* The bed is covered with a PET film which the common filaments will stick very well to. You do not need to add any sort of glue or tape on top.  Filament will stick to the damaged areas just fine, if you need the bottom of the print to look perfect you can move it away from that area of the bed in Cura.
 
 ## Unloading / Loading filaments
 
@@ -64,7 +64,6 @@ If you want to print in a different colour than is currently loaded, if the prev
 FIXME! someone who knows should write this.
 
 ## Warnings
-* Do not leave any 3d printer unattended with any heaters etc, turned on. We don't want to burn the lab down in the case of a fault.
-* If working elsewhere in the lab during a print run, periodically check that nothing bad is happening.
-* If it is necessary to leave the lab (e.g. for lunch), and nobody is available to "babysit" the printer, then temporarily pause the print and turn heaters off (this might ruin the workpiece, but won't ruin the lab).
+* The 3d printer can be left unattended while printing.  A fault should just make a mess and waste filament it has protection against thermal runaway.
+* Periodically check that nothing bad is happening.
 * Do not use fingers, etc, near the hot end
