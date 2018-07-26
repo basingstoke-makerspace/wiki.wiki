@@ -1,12 +1,12 @@
 Asset 14 3D Printer 
 <table><tbody><tr><td> 
  
-* Owned by :Makerspace Donated By :RLab
-* Green - Can be used by any member without instruction (eg. kettle)
+* Owned by :Makerspace Donated By :Lulzbot
+* Red - Special safety risk - training with responsible person (eg, CNC or laser)
 * Do not modify/hack/dismantle for parts etc.
 * Responsible person :Ben
 * Operational status: Fully operational
-* PAT testing status: Not tested 
+* PAT testing status: Tested 
 * Last Updated :20/03/2018 01:16
 </td><td>
  
@@ -17,22 +17,22 @@ Asset 14 3D Printer
 
 ### :heavy_exclamation_mark: Requires an induction before use
 
-Before using the printers, please ensure you have been tutored in how to operate them. Instruction can be given by [[Ben]] or [[ Eric]] Please contact them directly to arrange training. The instructions here are designed for the reference of trained members to properly maintain the 3D printers.
+Before using the printers, please ensure you have been tutored in how to operate them. Instruction can be given by [[Ben]]  Please contact them directly to arrange training. The instructions here are designed for the reference of trained members to properly maintain the 3D printers.
 
 
 ## Charges
-At the moment there is no charge for using the 3D printers to cover filament use and machine maintenance; Charges could be used to fund replacement parts that we can't make including electronics, heated bed, motors and hot end. The charges will be reviewed once we have seen what kind of usage the printers are put to and the level of wear and tear they experience.
+At the moment there is no charge for using the 3D printers to cover machine maintenance, you just need to pay towards filament or supply your own; Charges could be used to fund replacement parts that we can't make including electronics, heated bed, motors and hot end. The charges will be reviewed once we have seen what kind of usage the printers are put to and the level of wear and tear they experience.
 
 ## Recommended settings
 
-The following Slic3r settings are appropriate for the Reprap:
+The following settings are appropriate for the Taz 4: (use the Taz 5 profile from Lulzbot website)
 
-* Extruder diameter: 0.4mm (mandatory) - be SURE to set this otherwise extrusion will go badly wrong. This is not the default in most software.
-* Layer height: 0.3mm typical/max (for fastest prints). Layer heights of 0.1mm-0.25mm also work for higher quality slower prints.
-* Speed settings: TBC
+* Extruder diameter: 0.35mm (mandatory) - be SURE to set this otherwise extrusion will go badly wrong. This is not the default in most software.
+* Layer height: 0.14mm (High Detail) 0.21mm (Standard) 0.28 (High Speed)
+* Speed settings: 50mm/s
 * Filament settings: depends on the filament loaded. Measure with calipers and enter the diameter accurately. "Nominal 3mm" filament usually has a diameter around 2.85mm, but it varies depending on supplier and batch. Temperature is to be determined.
-* Retraction: the printer has a "bowden" tube-feed extruder and needs retraction. 2mm is recommended.
-* Temperature: Extruder: 190C. Bed: 60C.
+* Retraction: retraction enabled, 1.5mm is recommended.
+* Temperature: PLA Extruder: 196C. Bed: 60C.
 
 ## Design Considerations
 * Has someone already made it? Check [http://www.thingiverse.com Thingiverse]
