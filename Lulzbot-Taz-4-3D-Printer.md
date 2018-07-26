@@ -40,7 +40,7 @@ The following settings are appropriate for the Taz 4: (use the Taz 5 profile fro
 * Would other people benefit from whatever it is you've designed? If so, please consider Open Sourcing it :)
 
 ## Before Use
-
+* You do not need to level the bed (it should not need to be redone unless the printer has been knocked or fiddled with)
 * Ensure the printer is operational and not shutdown for maintenance! There will be a sign on the printer if it should not be use.
 * Before using the printer, ensure that the bed is clean and clear of any contaminates. Ensure that the area around the 3D printers is tidy (you may be about to make a mess, and it makes sense to be a little bit tidy while working with the filament). 
 * Ensure no-one else is currently using the printer you wish to use, the filament you wish to use, or the 3D printer PC
