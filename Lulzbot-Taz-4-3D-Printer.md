@@ -47,7 +47,16 @@ The following settings are appropriate for the Taz 4: (use the Taz 5 profile fro
 
 ## Preparing Your CAD Files
 
-Use a program such as Fusion 360 or OpenSCAD to create an STL file
+* Use a program such as [[Fusion 360]] or [[OpenSCAD]] to create an STL file or download one from the sites mentioned.
+  * OBJ files can be converted to STL using [[MeshLab]].
+  * Broken/unprintable 3D files can be repaired using [[Netfabb]]
+* Use the [Lulzbot version of Cura](https://www.lulzbot.com/cura) to slice the STL and create a gcode file for this specific printer.
+  * Position your objects on the plate
+  * Choose the speed/detail tradeoff by selecting one of the 3 profiles
+  * Set the correct temperatures for your material
+  * Choose level of infill (15% is a good default)
+  * Enable a brim/raft and support material to help bed adhesion for narrow objects and overhang
+
 
 ## Operation
 * If in doubt use PLA because it is easiest to get good results.  PLA generally sticks to the film on our bed at around 60c. The print temperature can vary between filament colour and composition so adjust to suit.
