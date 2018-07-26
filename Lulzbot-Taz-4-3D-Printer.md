@@ -35,7 +35,7 @@ The following settings are appropriate for the Taz 4: (use the Taz 5 profile fro
 * Temperature: PLA Extruder: 196C. Bed: 60C.
 
 ## Design Considerations
-* Has someone already made it? Check [Thingiverse](http://www.thingiverse.com)
+* Has someone already made it? Check [Thingiverse](http://www.thingiverse.com) or [YouMagine] (https://www.youmagine.com/)
 * Does your design has overhangs of greater than 45&deg; ? If so you will need to ensure that Cura is told to print support material, or design your own into the print (using [[Meshmixer]]).
 * Would other people benefit from whatever it is you've designed? If so, please consider Open Sourcing it :)
 
