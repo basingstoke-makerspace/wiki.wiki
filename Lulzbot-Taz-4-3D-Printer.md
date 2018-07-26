@@ -32,7 +32,8 @@ The following settings are appropriate for the Taz 4: (use the Taz 5 profile fro
 * Speed settings: 50mm/s
 * Filament settings: depends on the filament loaded. Measure with calipers and enter the diameter accurately. "Nominal 3mm" filament usually has a diameter around 2.85mm, but it varies depending on supplier and batch. Temperature is to be determined.
 * Retraction: retraction enabled, 1.5mm is recommended.
-* Temperature: PLA Extruder: 196C. Bed: 60C. :heavy_exclamation_mark: Do not run this extruder above 240C as PTFE liner will offgas.
+* Temperature: PLA Extruder: 196C. Bed: 60C.
+  * :heavy_exclamation_mark: Do not run this extruder above 240C as PTFE liner will offgas.
 * Build volume: X (width) 190mm, Y (Depth) 275mm, Z (Height) 250mm
 
 ## Design Considerations
