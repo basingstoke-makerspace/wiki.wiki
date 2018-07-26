@@ -51,7 +51,7 @@ Use a program such as Fusion 360 or OpenSCAD to create an STL file
 
 ## Operation
 * If in doubt use PLA because it is easiest to get good results.  PLA generally sticks to the film on our bed at around 60c. The print temperature can vary between filament colour and composition so adjust to suit.
-* Other materials such as PETG, Polyflex, ABS can be used but get advice on changing cleaning and any extra considerations beforehand.  Please leave the printer setup for PLA after use.
+* Other materials such as PETG, Polyflex, ABS can be used but get advice on changing cleanly and any extra considerations beforehand.  Please leave the printer setup for PLA after use.
 * Keep the printers and work area clean and clear of debris, put all waste in the bins provided. Human oils reduce the stiction of the build plate so avoid touch the glass if at all possible. Use long nose pliers to remove oozing plastic and a craft knife to remove built objects.
 * If the printer fails or is obviously broken switch off at the mains immediately, please do not attempt to repair it yourself, put a note on the machine that it is broken then describe the problem in the logbook and let us know on the google group.
 * Do not leave the hot end idle at working temperature for longer that 2-3 minutes. If you are not actively printing something reduce the bed to 40c (PLA objects will come off reasonably easily at this temperature) and reduce the Extruder to 100c.
