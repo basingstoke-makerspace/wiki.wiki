@@ -28,7 +28,7 @@ At the moment there is no charge for using the 3D printers to cover machine main
 The following settings are appropriate for the Taz 4: (use the Taz 5 profile from [Lulzbot website](https://www.lulzbot.com/taz-5-cura-profiles) )
 
 * Extruder diameter: 0.35mm (mandatory) - be SURE to set this otherwise extrusion will go badly wrong. This is not the default in most software.
-* Layer height: 0.14mm (High Detail) 0.21mm (Standard) 0.28 (High Speed)
+* Layer height: (High Detail) 0.14mm, (Standard) 0.21mm, (High Speed) 0.28mm
 * Speed settings: 50mm/s
 * Filament settings: depends on the filament loaded. Measure with calipers and enter the diameter accurately. "Nominal 3mm" filament usually has a diameter around 2.85mm, but it varies depending on supplier and batch. Temperature is to be determined.
 * Retraction: retraction enabled, 1.5mm is recommended.
