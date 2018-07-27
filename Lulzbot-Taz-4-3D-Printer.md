@@ -61,7 +61,7 @@ The following settings are appropriate for the Taz 4: (use the Taz 5 profile fro
 * The printer is managed by a RaspPi running [[OctoPrint]]
   * Login using a browser with the details on the wall and upload your gcode and then start your print
   * Temps can be monitored and adjusted on this webpage from a laptop or mobile device (and remotely using the VPN)
-  * Cura allows direct printing to OctoPrint however this is best used only as a convenience for short prints. The octoprint UI gives more control and allows switching to a smaller device for monitoring.
+  * Cura allows direct printing to OctoPrint however this is best used only as a convenience for short prints. Starting via the OctoPrint UI gives more control and allows switching to a smaller device for monitoring.
 
 ## Operation
 * If in doubt use PLA because it is easiest to get good results.  PLA generally sticks to the film on our bed at around 60c. The print temperature can vary between filament colour and composition so adjust to suit.
