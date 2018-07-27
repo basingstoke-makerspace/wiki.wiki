@@ -75,7 +75,28 @@ The following settings are appropriate for the Taz 4: (use the Taz 5 profile fro
 
 If you want to print in a different colour than is currently loaded, if the previous spool is running out and hasn't enough left for your job, or if the previous person took the filament out already, you need to do this.
 
-FIXME! someone who knows should write this.
+* To change to a new reel of the same colour...
+(If you are doing a print with little extrusion you can just feed in more as the old reel runs out, this takes practice)
+  * If during a print then pause and move the head away from your object (It will move back when you resume)
+  * Leave extruder at printing temperature
+  * Flip away the sprung loaded idler
+  * Pull out the existing filament with pliers (If it has gone too far in, just push it through a bit)
+  * Feed the filament in till it extrudes out of the bottom
+  * Flip the sprung loaded idler back and make sure it is not loose
+  * From OctoPrint extrude a couple of times to ensure smooth feed and then resume your print
+
+* To change colour or material...
+  * If during a print then pause and move the head away from your object (It will move back when you resume)
+  * If changing from cold bring the temperature up to near print temp first
+  * Lower your extruder temp to 80C for PLA (don't lower bed temp during a print)
+  * Flip away the sprung loaded idler
+  * Pull out the existing filament with pliers. It should pop out with a little plug at the end. This can also be done to clean out the hot end.
+  * Raise temperature back up to printing temperature
+  * Feed in your new filament and push it through till it extrudes
+  * Flip the sprung loaded idler back and make sure it is not loose
+  * From OctoPrint extrude until the new colour comes out cleanly
+  * Then resume your print
+
 
 ## Warnings
 * The 3d printer can be left unattended while printing.  A fault should just make a mess and waste filament it has protection against thermal runaway.
