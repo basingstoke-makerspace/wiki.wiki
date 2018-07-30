@@ -36,7 +36,17 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
     * Steve Davidson
     * Brian Catchpole
 
+
+
 </td></tr></tbody></table> 
+
+
+## Operation of X-carve
+
+* [[X-Carve Setup]]
+
+
+
 
 # CNC relevant software
 
