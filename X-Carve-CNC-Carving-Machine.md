@@ -16,6 +16,7 @@
 
 ## Risk assessment
 
+* Wear protective equipment
 * Do not leave machine running unattended.
 * This machine can move without warning
 * The machine can generate toxic dust
@@ -76,9 +77,23 @@ Programs such as [Fusion 360](http://stevedee.net/neat-software/fusion-360/) and
 
 **Stage 4 Send design to x-Carve**
 
-Use [Easel](https://www.inventables.com/technologies/easel) or [Fusion 360](http://stevedee.net/neat-software/fusion-360/) , G-code sender or [bCNC](https://github.com/vlachoudis/bCNC/wiki) to send your G-code file to the X-carve 
+Use G-code sender or [bCNC](https://github.com/vlachoudis/bCNC/wiki) to send your G-code file to the X-carve 
 
-The open source python program [bCNC](https://github.com/vlachoudis/bCNC/wiki) sends the G-code to the X-carve, but also allows the machine to be controlled by touch screen, automate tool changing, allow cameras to be integrated into display and provide real display of tool position and progress.
+* Starting bCNC
+
+The open source python program [bCNC](https://github.com/vlachoudis/bCNC/wiki) sends the G-code to the X-carve, but also allows the machine to be controlled by touch screen, automate tool changing, allow cameras to be integrated into display and provide real display of tool position and progress. Note BCNC is a python program that takes two minutes to compile and load.
+
+* Connect to Xcarve
+
+      * Make sure X-carve drivers are on. (you will hear the fan) If fan is not operating make sure red switch is up , wall socket is switched on and Channel 1 on remote is on.
+      * Under file tab in bCNC,  click on Open next to image of cable connector. connected sign should appear
+      * Under control tab in bCNC, Click on Home. Note gantry will immediately move. 
+
+
+
+
+
+  
 
 **Stage 5 Set up material, tools and start position** 
 
