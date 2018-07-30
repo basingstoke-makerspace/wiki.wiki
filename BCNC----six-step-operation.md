@@ -25,19 +25,21 @@ The open source python program [bCNC](https://github.com/vlachoudis/bCNC/wiki) s
 * Under file tab in bCNC,  click on Open next to image of cable connector. connected sign should appear
 * Under control tab in bCNC, Click on Home. Note gantry will immediately move. 
 
-
-
-
-
-
-  
-
 **Stage 5  Load design, Set up stock material, tools and start position** 
 
 
 * Use [bCNC](https://github.com/vlachoudis/bCNC/wiki) to send your G-code file to the X-carve 
 
 * Set up stock material
+
+* Set up tool
+
+* Set up start position (using Control menu)
+     * Remove dust boot- Bars 1cm above likely obstacle
+     * Home
+     * Move to start position on stock material
+     * Zero X,Y,Z
+     * Set WPos to relevant position on drawing
 
 * Set up dust boot
 A dust boot not only avoids working in a fog of potentially dangerous dust but also results in a much cleaner milled surface. The time taken to mill an object can be reduced by first making a roughing pass. The replacement tool needs to be positioned exactly in three directions. An auto centre tool and suitable software routines can cut milling time considerably. The device also includes a 3W laser cutter and a pen support.
