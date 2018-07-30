@@ -23,6 +23,10 @@
 * This machine can produce laser radiation
 * Red stop button does not switch off router
 * Switch router off before changing bits
+* Not to be used without training
+    * Individuals authorised to use X-carve:
+    * Steve Davidson
+    * Brian Catchpole
 
 </td><td>
  
@@ -35,14 +39,6 @@
  
 The X-Carve manufactured by Inventables has a strong maker community that provide regular suggestions for upgrades. This machine has a laser upgrade consisting of a 2.8W laser with a constant current driver. This allows the X-carve to engrave wood, leather, acrylics, and many other materials.  It can cut thin and non-dense woods like Balsa, Basswood, thin plywood, foam and plastics. See here for [example projects.](https://www.inventables.com/projects)
 
-* Not to be used without training
-    * Individuals authorised to use X-carve:
-    * Steve Davidson
-    * Brian Catchpole
-
-
-
-</td></tr></tbody></table> 
 
 
 ## Operation of X-carve
@@ -51,6 +47,11 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 * [[EASEL - six step operation]]
 * [[BCNC  - six step operation]]
 * [[CNC relevant software]]
+
+</td></tr></tbody></table> 
+
+
+
 
 
 
