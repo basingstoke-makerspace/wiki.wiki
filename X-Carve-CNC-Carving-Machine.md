@@ -53,14 +53,6 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 
 
 
-## Six steps to operate the X-Carve - Simple method
-
-1. Open [Easel](https://www.inventables.com/technologies/easel) to set up the X-Carve. (see  [[X-Carve Setup]])
-2. Create your design. 
-3. Convert image to STL form or convert your design to G-code commands to operate the X-Carve.
-4. Use Easel, G-code sender or bCNC to send your G-code file to the X-carve.
-5. Set up material, tools and start position. 
-6. Start machining, drawing or laser cut/etching.
 
  
 * [Easel](https://www.inventables.com/technologies/easel) is a web-based program by Inventables  (the makers of the X-Carve) that will lead you through the entire six stage process.
