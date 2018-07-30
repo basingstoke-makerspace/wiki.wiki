@@ -16,6 +16,7 @@
 
 ## Risk assessment
 
+* Do not leave machine running unattended.
 * This machine can move without warning
 * The machine can generate toxic dust
 * This machine can produce laser radiation
