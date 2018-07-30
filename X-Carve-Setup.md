@@ -39,7 +39,7 @@ The machine can be set up using Easel or bCNC
 
 * Click bCNC.bat on desktop.
 * File menu > Click on cable icon to connect (if it fails unconnect/connect usb and retry)
-*
+
 
  
 
