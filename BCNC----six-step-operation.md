@@ -13,19 +13,18 @@ Designs can be downloaded from the internet as STL designs or created using (Com
 
 Programs such as [Fusion 360](http://stevedee.net/neat-software/fusion-360/) and OpenScad will do the CAM stage (Computer Aided Manufacture) i.e. calculate tool paths and provide a simulation of the machining process. This is useful as it lets errors be detected without wasting material. They will also generate the Gcode to send to the X-Carve . The other programs above produce output in STL form that can be converted to G-code in [Easel](https://www.inventables.com/technologies/easel) or [Fusion 360](http://stevedee.net/neat-software/fusion-360/) 
 
-**Stage 4 Send design to x-Carve**
 
-Use G-code sender or [bCNC](https://github.com/vlachoudis/bCNC/wiki) to send your G-code file to the X-carve 
 
-* Starting bCNC
+** stage 4 Starting bCNC**
 
 The open source python program [bCNC](https://github.com/vlachoudis/bCNC/wiki) sends the G-code to the X-carve, but also allows the machine to be controlled by touch screen, automate tool changing, allow cameras to be integrated into display and provide real display of tool position and progress. Note BCNC is a python program that takes two minutes to compile and load.
 
-* Connect to Xcarve
+* **Connect to X-Carve**
 
-      * Make sure X-carve drivers are on. (you will hear the fan) If fan is not operating make sure red switch is up , wall socket is switched on and Channel 1 on remote is on.
-      * Under file tab in bCNC,  click on Open next to image of cable connector. connected sign should appear
-      * Under control tab in bCNC, Click on Home. Note gantry will immediately move. 
+* Make sure X-carve drivers are on. (you will hear the fan) If fan is not operating make sure red switch is up , wall socket is switched on and Channel 1 on remote is on.
+* Under file tab in bCNC,  click on Open next to image of cable connector. connected sign should appear
+* Under control tab in bCNC, Click on Home. Note gantry will immediately move. 
+
 
 
 
@@ -33,8 +32,14 @@ The open source python program [bCNC](https://github.com/vlachoudis/bCNC/wiki) s
 
   
 
-**Stage 5 Set up material, tools and start position** 
+**Stage 5  Load design, Set up stock material, tools and start position** 
 
+
+* Use [bCNC](https://github.com/vlachoudis/bCNC/wiki) to send your G-code file to the X-carve 
+
+* Set up stock material
+
+* Set up dust boot
 A dust boot not only avoids working in a fog of potentially dangerous dust but also results in a much cleaner milled surface. The time taken to mill an object can be reduced by first making a roughing pass. The replacement tool needs to be positioned exactly in three directions. An auto centre tool and suitable software routines can cut milling time considerably. The device also includes a 3W laser cutter and a pen support.
 
 **Stage 6 Start machining, drawing or laser cut/etching**
