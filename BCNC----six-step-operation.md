@@ -23,16 +23,28 @@ The open source python program [bCNC](https://github.com/vlachoudis/bCNC/wiki) s
 
 * Make sure X-carve drivers are on. (you will hear the fan) If fan is not operating make sure red switch is up , wall socket is switched on and Channel 1 on remote is on.
 * Under file tab in bCNC,  click on Open next to image of cable connector. connected sign should appear
+* Remove boot check bars are 1-2 cm above likely obstacle
 * Under control tab in bCNC, Click on Home. Note gantry will immediately move. 
 
 **Stage 5  Load design, Set up stock material, tools and start position** 
 
 
-* Use [bCNC](https://github.com/vlachoudis/bCNC/wiki) to send your G-code file to the X-carve 
+* Use [bCNC](https://github.com/vlachoudis/bCNC/wiki) to send your G-code file to the X-carve
 
+      * Under file menu - Open Gcode or stl or dxf file
+ 
 * Set up stock material
+       * Use a spoil sheet under the actual stock
+       * Position stock material so clamps do not obstruct path from home and tool paths
 
 * Set up tool
+       * **Switch off router using switch on router**
+       * Use tool relevant to G-code file
+       * Use correct collet for tool diameter ( Collet will not grip smaller tool by tightening)
+       * Press yellow button on side of router to lock chuck and tighten with metal spanner
+
+* Setting up for tool changes with touch plate
+       * Only if tool changes are needed do yo need to set tool z with touch plate
 
 * Set up start position (using Control menu)
      * Remove dust boot- Bars 1cm above likely obstacle
@@ -42,9 +54,19 @@ The open source python program [bCNC](https://github.com/vlachoudis/bCNC/wiki) s
      * Set WPos to relevant position on drawing
 
 * Set up dust boot
-A dust boot not only avoids working in a fog of potentially dangerous dust but also results in a much cleaner milled surface. The time taken to mill an object can be reduced by first making a roughing pass. The replacement tool needs to be positioned exactly in three directions. An auto centre tool and suitable software routines can cut milling time considerably. The device also includes a 3W laser cutter and a pen support.
+      *A dust boot not only avoids working in a fog of potentially dangerous dust but also results in a much cleaner milled surface. 
+
+     * Raise Z at least 2 cm
+     * Undo screws on dust boot support
+     * Fit boot seating magnets
+     * Make sure brush is on surface of material
+     * Return to start position  
 
 **Stage 6 Start machining, drawing or laser cut/etching**
 
-There is an optimum speed for the milling bit where each pass of the cutting edge removes the correct amount of material without heating the tool up too much or blunting the blade The De-Walt router has adjustable speed but even the slowest speed is well above this optimum. Thus, the steppers need to be operated at maximum speed, or external control of the De-Walt speed fitted.
+      * Check router is on speed 1
+      * Switch on mains switch on router. Press 3 on remote if router does not start
+      * Press Start control on control panel   
+
+There is an optimum speed for the milling bit where each pass of the cutting edge removes the correct amount of material without heating the tool up too much or blunting the blade The De-Walt router has adjustable speed but even the slowest speed is well above this optimum. Thus, the steppers need to be operated at maximum speed, or external control of the De-Walt speed fitted.   
 
