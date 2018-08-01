@@ -1,0 +1,1 @@
+There is a OpenVPN server available for members so they can remotely access the building's network.  Any member that wants to use this facility should ask for access, for example during a Tuesday open meeting.
