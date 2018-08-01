@@ -15,8 +15,9 @@ This wiki is the first place to look if you need any information about our Maker
 * Makerspace Building 
    * [[Accessing the Building]]
    * [[Car Parking]]
-   * [[Accessing the internet]].
    * [[Access for people with disabilities]]
+   * [[Accessing the internet]]
+   * [[Internal Netork]]
    * [[Securing the building]]
 
 * Membership policies
