@@ -34,11 +34,15 @@
 
 * [[Astrolabe]]                    - Steve Hawtin (Jul 2018)
 
+* [[Pentominoes]]                  - Steve Hawtin (May 2018)
+
 * [[OpenCV image for Raspberry Pi]]- Kevin Bishop (Apr 2018)
 
 * [[Artificial Intelligence]]      - Kevin Roche (Apr 2018)
 
-* [[3D Card]]                       - Steve D & Steve H (Apr 2018)
+* [[3D Card]]                       - Steve Davidson & Steve Hawtin (Apr 2018)
+
+* [[Tree of Life]]                 - Steve Davidson (Mar 2018)
 
 * [[Lego battery box mod]]         - Chris Ward (Feb 2018)
 
@@ -46,11 +50,11 @@
 
 * [[Illuminated Makerspace sign]]  - Jason Mayo (Jan 2018)
 
-* [Self Balancing Robot            - Steve Davidson (Jan 2018) ](https://stevedee.net/2017/08/11/self-balancing-robot/)  
-
+* [Self Balancing Robot            - Steve Davidson (Jan 2018) ](https://stevedee.net/2017/08/11/self-balancing-robot/)
 
 * [Cosplay Costume Creation        - Steve Davidson (Dec 2017)](https://stevedee.net/2017/08/18/cosplay/)
 
+* [
 **Further [[Project suggestions...]]**
 
 </td></tr></tbody></table> 
