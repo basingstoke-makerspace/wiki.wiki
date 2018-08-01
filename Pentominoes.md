@@ -2,4 +2,4 @@ There are lots of puzzles based on the twelve distinct ways to attach five squar
 
 On the Laser cutter control computer there is a folder in the "Projects" folder of the desktop that contains suitable DXF files for cutting your own set of Pentominoes.
 
-![Pentominoes](https://github.com/basingstoke-makerspace/wiki/blob/master/images/pentomino-set-03.jpg)
+<img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/pentomino-set-03.jpg" width="210" height="300" alt="Pentominoes">
