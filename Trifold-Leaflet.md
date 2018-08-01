@@ -5,4 +5,4 @@ This double sided single sheet was produced in July 2018 with input from many of
 
 *History*
 
-The original idea came from Steve Hawtin, this version has extensive input from the committee and all the members (and some ex-members)
+The original idea came from Steve Hawtin, this version incorporates extensive input from the committee and all the members (and some ex-members)
