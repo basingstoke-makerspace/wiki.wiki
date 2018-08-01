@@ -2,4 +2,4 @@ There is a OpenVPN server available for members so they can remotely access the 
 
 You will need to install some software on your machine (the one you want to access the space from) this can be obtained from OpenVPN.net (on the [Community Downloads](https://openvpn.net/index.php/download/community-downloads.html) page).
 
-You will also need a *.ovpn file with your access details (Steve can show you how to obtain it).
+You will also need a *.ovpn file with your access details (Steve can take you through the steps to obtain it).
