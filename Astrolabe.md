@@ -1,0 +1,1 @@
+Steve Hawtin has files for creating a number of different Astrolabes.  There is also a presentation explaining what an Atrolabe is, but unfortunately it is too large to upload to this Wiki.  If you wish to either see the presentation or get a copy ask Steve
