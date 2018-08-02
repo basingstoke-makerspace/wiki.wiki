@@ -11,23 +11,23 @@
 
 **Chairman**
 
-Responsible for organising committee meetings, defining the agenda and ensuring that meetings run smoothly.
-Responsible for ensuring any questions or challenges from members are raised appropriately.
-Responsible for holding and counting committee votes with the casting vote in committee deadlocks.
+* Responsible for organising committee meetings, defining the agenda and ensuring that meetings run smoothly.
+* Responsible for ensuring any questions or challenges from members are raised appropriately.
+* Responsible for holding and counting committee votes with the casting vote in committee deadlocks.
 
 **Treasurer**
 
-Responsible for all financial matters, signing cheques, balancing the books, reporting tax etc.
+* Responsible for all financial matters, signing cheques, balancing the books, reporting tax etc.
 
 **Membership Secretary**
 
-Responsible for maintaining the membership database, issuing & revoking access card etc.
+* Responsible for maintaining the membership database, issuing & revoking access card etc.
 
 **Equipment Officer**
-Responsible for maintaining asset register, maintenance records etc. 
-This role will be supported my many other members and may need breaking into several roles.
+* Responsible for maintaining asset register, maintenance records etc. 
+* This role will be supported my many other members and may need breaking into several roles.
 
 **Training Officer**
 
-Responsible for organising internal training for members, not necessarily conducting themselves but putting people in touch as appropriate.
-Responsible for organising training courses for non-members as part of any community engagement work we may undertake in future.
+* Responsible for organising internal training for members, not necessarily conducting themselves but putting people in touch as appropriate.
+* Responsible for organising training courses for non-members as part of any community engagement work we may undertake in future.
