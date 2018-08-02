@@ -1,13 +1,13 @@
 **Board of Directors**
 
-The leadership responsible for ensuring that the space is run safely and legally.
-Elected in accordance with the [[Articles of Association]].
-The directors vote over any committee decision and can delegate roles to other members (usually committee members).
+* The leadership responsible for ensuring that the space is run safely and legally.
+* Elected in accordance with the [[Articles of Association]].
+* The directors vote over any committee decision and can delegate roles to other members (usually committee members).
 
 **Committee**
-Responsible for the day to day running of the space.
-Acts in an advisory nature to directors.
-Any member who is interested in running the space can come to committee meetings by invitation.
+* Responsible for the day to day running of the space.
+* Acts in an advisory nature to directors.
+* Any member who is interested in running the space can come to committee meetings by invitation.
 
 **Chairman**
 
