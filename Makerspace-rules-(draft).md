@@ -14,6 +14,7 @@
 
    * Safety is YOUR responsibility.  Visitors under your care are YOUR responsibility 
    * Only use equipment where you fully understand all safety precautions, fully understand the safety mechanisms, have been appropriately trained and are competent to assess the safety implications.
+   * Do not work alone in the space with tools/activities that could incapacitate you.
 
 ### Be Nice to People
 
