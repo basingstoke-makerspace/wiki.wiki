@@ -1,18 +1,13 @@
-This page has been proposed but not ratified by directors.
-
-
 **Board of Directors**
 
-The most senior leadership responsible for ensuring that the space is run safely and legally. 
-Directors may or may not be committee members.
+The leadership responsible for ensuring that the space is run safely and legally.
+Elected in accordance with the [[Articles of Association]].
+The directors vote over any committee decision and can delegate roles to other members (usually committee members).
 
-The board has no direct right to make decisions for the committee but does have a veto over any committee decision it feels is not safe or legal. Any use of the veto must be explained to the membership at an EGM (Emergency General Meeting).
-Directors will be elected in line with the articles of association.
-
-**Management Committee**
-
+**Committee**
 Responsible for the day to day running of the space.
-Elected annually for a maximum of 2 consecutive terms
+Acts in an advisory nature to directors.
+Any member who is interested in running the space can come to committee meetings by invitation.
 
 **Chairman**
 
@@ -24,7 +19,7 @@ Responsible for holding and counting committee votes with the casting vote in co
 
 Responsible for all financial matters, signing cheques, balancing the books, reporting tax etc.
 
-**Membership Secretary **
+**Membership Secretary**
 
 Responsible for maintaining the membership database, issuing & revoking access card etc.
 
