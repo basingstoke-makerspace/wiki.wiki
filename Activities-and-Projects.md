@@ -18,9 +18,7 @@
 
 * [[3D printing]]
 
-* [[Milling]] 
 
-* [[Turning]]
 
 
 
