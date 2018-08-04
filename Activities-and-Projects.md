@@ -18,7 +18,7 @@
 
 * [[3D printing]]
 
-* [[Further Project suggestions...]]
+* Further [[Project suggestions...]]
 
 
 
