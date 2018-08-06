@@ -29,17 +29,12 @@ The machine can be set up using either Easel or bCNC
 * Login Inventables (you need to create a free account)
 * Create new project or open existing project.
 * Click on machine tab and setup machine
-
-
-
-
-
 </td><td>
 
 ## bCNC setup
 
 * Click bCNC.bat on desktop.
-* File menu > Click on cable icon to connect (if it fails unconnect/connect usb and retry)
+* File menu > Click on cable icon to connect (if it fails unconnect/connect USB and retry)
 
 
  
