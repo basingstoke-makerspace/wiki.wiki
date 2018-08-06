@@ -9,5 +9,5 @@ The login and password can be found behind the flap on the nearby whiteboard.
 *   Go to [https://www.inventables.com/technologies/easel](https://www.inventables.com/technologies/easel)
 *   Sign up with inventables and then "Explore Easel"
 
-1. To operate with BCNC software:
+2. To operate with BCNC software:
 * 
