@@ -29,8 +29,8 @@ The machine can be set up using either Easel or bCNC
 ## Easel set-up
 
 * Use a browser to go to  [https://www.inventables.com/technologies/easel](https://www.inventables.com/technologies/easel) 
-* Click on  "Explore  Easel"
 * Login Inventables (you need to create a free account)
+* Click on  "Explore  Easel"
 * Create new project or open existing project.
 * Click on machine tab and setup machine
 </td><td>
