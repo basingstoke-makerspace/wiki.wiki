@@ -16,7 +16,7 @@
 * Twist the red stop button clockwise to release red button to power on the stepper drivers you will hear the fan start.
 * NOTE... The red push button DOES NOT switch off the router.
 * The smaller red and blue buttons are for operation of the laser that must be switched on by a key inserted at the front left of the power supply.
-* The grey USB cable from the Computer fits in the side of the power supply box
+* The grey USB cable from the computer or laptop connects into the side of the power supply box
 
 ### Machine set-up 
 
