@@ -31,12 +31,11 @@ The machine can be set up using either Easel or bCNC
 * Use a browser to go to  [https://www.inventables.com/technologies/easel](https://www.inventables.com/technologies/easel) 
 * Login Inventables (you need to create a free account)
 * Click on  "Explore  Easel"
+* Click on machine tab and setup machine.
 * Create new project or open existing project.
 * or [Import Fusion-360  G-Code](https://inventables.desk.com/customer/portal/articles/2828092?)  into easel.
 
 </td><td>
-
-* Click on machine tab and setup machine.
 
 ## bCNC setup
 
