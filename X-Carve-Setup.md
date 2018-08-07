@@ -1,11 +1,8 @@
 ### Starting up
 
 * The X-Carve, router and vacuum cleaner are powered from the double power socket on the wall to the left of the machine.
-* The computer is switched on by pressing the blue circle on the front.
-* The password is on the wall adjacent to the X-Carve.
-* The computer is connected to the wi-fi BadHack2.
 
-### Controls
+### Hardware Controls
 
 * The white remote control individually switches:
      * 1 electronics (if red button is up) 
@@ -18,12 +15,20 @@
 * The smaller red and blue buttons are for operation of the laser that must be switched on by a key inserted at the front left of the power supply.
 * The grey USB cable from the computer or laptop connects into the side of the power supply box
 
+Computers and software
+
+* The computer is switched on by pressing the blue circle on the front.
+* The password is on the wall adjacent to the X-Carve.
+* The computer is connected to the wi-fi BadHack2.
+
+
 ### Machine set-up 
 
 The machine can be set up using either Easel or bCNC 
 
 
 <table><tbody><tr><td> 
+
 
 
 ## Easel set-up
