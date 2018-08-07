@@ -1,4 +1,4 @@
-## Six steps to operate the X-Carve - Method for more complex projects
+## Six steps to operate the X-Carve - Method for more complex projects using bCNC and Fusion-360
 
 **Stage 1   Set up the machine** (see [[X-Carve Setup]])
 
