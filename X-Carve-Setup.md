@@ -21,7 +21,7 @@ Note... there are advantages running software from a personal computer, see [[Ru
 
    * The computer is switched on by pressing the blue circle on the front.
    * The password is on the wall adjacent to the X-Carve.
-   * The computer is connected to the wi-fi BadHack2.
+   * The computer is currently connected to the wi-fi BadHack2.
 
 
 ### Machine set-up 
@@ -36,7 +36,7 @@ The machine can be set up using either Easel or bCNC software
 ## Easel set-up
 
 * Use a browser to go to  [https://www.inventables.com/technologies/easel](https://www.inventables.com/technologies/easel) 
-* Login Inventables (you need to create a free account)
+* Login to Inventables (you need to create a free account)
 * Click on  "Explore  Easel"
 * Click on machine tab and setup machine.
 * Create new project or open existing project.
