@@ -15,7 +15,7 @@
 * The smaller red and blue buttons are for operation of the laser that must be switched on by a key inserted at the front left of the power supply.
 * The grey USB cable from the computer or laptop connects into the side of the power supply box
 
-Computers and software
+### Computers and software
 
 * The computer is switched on by pressing the blue circle on the front.
 * The password is on the wall adjacent to the X-Carve.
