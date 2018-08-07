@@ -47,7 +47,6 @@ The X-Carve manufactured by Inventables has a strong maker community that provid
 * [[EASEL - six step operation]]
 * [[BCNC  - six step operation]]
 * [[CNC relevant software]]
-* [[Running X-Carve from a personal laptop]]
 * [[Frequently Asked Questions]]
 
 </td></tr></tbody></table> 
