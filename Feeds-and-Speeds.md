@@ -1,6 +1,6 @@
 **Understanding the tool and material relationship**
 
-When a tool is moving through material material is pushed inside a void in the tool and sliced away. The amount of material inside the tool to be cut away is called a chip. The chip is not only pushed into the flute after cutting and ejected, the chip also carries the heat of the tool out with it. The thicker the chip that is sliced away the more heat the chip can be carried away from the bit. If you are not letting enough of a chip be created inside of the tool flute you are not removing any heat and you will burn your material and your tooling. You should be making nice uniform “C” shaped chips. You should be able to touch your tool after a cut job and it should be warm but not burn you.
+When a tool is moving material is pushed inside a void in the tool and sliced away. The amount of material inside the tool to be cut away is called a chip. The chip is not only pushed into the flute after cutting and ejected, the chip also carries the heat of the tool out with it. The thicker the chip that is sliced away the more heat the chip can be carried away from the bit. If you are not letting enough of a chip be created inside of the tool flute you are not removing any heat and you will burn your material and your tooling. You should be making nice uniform “C” shaped chips. You should be able to touch your tool after a cut job and it should be warm but not burn you.
 
 **Chip load**
 
