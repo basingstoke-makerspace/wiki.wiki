@@ -51,6 +51,8 @@ The machine can be set up using either Easel or bCNC software
 
 ***
 
+* [Video on how to use bCNC](https://www.youtube.com/watch?v=9Qz3VK0M1Rg). 
+* [bCNC wiki manual](https://github.com/vlachoudis/bCNC/wiki)
 * Click bCNC.bat on desktop.
 * File menu > Click on cable icon to connect (if it fails unconnect/connect USB and retry)
 
