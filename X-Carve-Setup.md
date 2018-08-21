@@ -35,7 +35,7 @@ The machine can be set up using either Easel or bCNC software
 
 ## Easel set-up
 
-</td><td>
+</tr><tr>
 
 * Use a browser to go to  [https://www.inventables.com/technologies/easel](https://www.inventables.com/technologies/easel) 
 * Login to Inventables (you need to create a free account)
@@ -48,7 +48,7 @@ The machine can be set up using either Easel or bCNC software
 
 ## bCNC setup
 
-</td><td>
+</tr><tr>
 
 * Click bCNC.bat on desktop.
 * File menu > Click on cable icon to connect (if it fails unconnect/connect USB and retry)
