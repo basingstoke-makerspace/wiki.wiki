@@ -2,10 +2,21 @@
 
 * The X-Carve, router and vacuum cleaner are powered from the double power socket on the wall to the left of the machine.
 
+### Computers and software
+
+Note... there are advantages running software from a personal computer, see [[Running X-Carve from a personal laptop]].
+
+   * If you do not have a laptop, use the 'Makerspace' login on the PC next to the X-Carve.
+   * The computer is usually left switched on. Just switch on the monitors.
+   * If the computer has been switched off it can be switched on by pressing the blue circle on the front.
+   * The password is on the wall adjacent to the X-Carve.
+   * The computer is currently connected to the wi-fi BadHack2.
+   * When finished just switch off the monitors
+
 ### Hardware Controls
 
    * The white remote control individually switches:
-     * 1 electronics (if red button is up) 
+     * 1 electronics (if red button needs to be up) 
      * 2 Vacuum Cleaner
      * 3 Router (if switch on router is on)
 
@@ -15,15 +26,6 @@
    * The smaller red and blue buttons are for operation of the laser that must be switched on by a key inserted at the front left of the power supply.
    * The grey USB cable from the computer or laptop connects into the side of the power supply box
 
-### Computers and software
-
-Note... there are advantages running software from a personal computer, see [[Running X-Carve from a personal laptop]]
-
-   * The computer is switched on by pressing the blue circle on the front.
-   * The password is on the wall adjacent to the X-Carve.
-   * The computer is currently connected to the wi-fi BadHack2.
-
-
 ### Machine set-up 
 
 The machine can be set up using either Easel or bCNC software
@@ -31,9 +33,9 @@ The machine can be set up using either Easel or bCNC software
 
 <table><tbody><tr><td> 
 
-
-
 ## Easel set-up
+
+</td><td>
 
 * Use a browser to go to  [https://www.inventables.com/technologies/easel](https://www.inventables.com/technologies/easel) 
 * Login to Inventables (you need to create a free account)
@@ -45,6 +47,8 @@ The machine can be set up using either Easel or bCNC software
 </td><td>
 
 ## bCNC setup
+
+</td><td>
 
 * Click bCNC.bat on desktop.
 * File menu > Click on cable icon to connect (if it fails unconnect/connect USB and retry)
