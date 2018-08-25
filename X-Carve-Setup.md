@@ -58,3 +58,12 @@ The machine can be set up using either Easel or bCNC software
 
 
 </td></tr></tbody></table>
+
+
+SET PYTHONPATH="C:\Program Files (x86)\Cura_15.04.6\python" 
+cd C:\Program Files (x86)\Cura_15.04.6
+@python\python.exe -m Cura.cura %*
+
+C:\Users\Steve\Desktop>SET PYTHONPATH=""
+
+C:\Users\Steve\Desktop>"C:\Program Files\Blender Foundation\Blender\blender.exe
