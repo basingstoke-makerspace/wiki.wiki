@@ -10,11 +10,11 @@
 
  | Part | Who | Done | Infill | Time | Filament |
  |-----|----|----|-----|-----|----|
- | skull.stl | Ben | * | 2% | ? | ? |
- | jaw.stl | Ben | * | 2% | ? | ? |
+ | skull.stl | Ben | * | 2% | ~22hrs | 13.28m |
+ | jaw.stl | Ben | * | 2% | ^ | ^ |
  | arm_L.stl x2 | Brian | * | ? | ? | ? |
- | foot_L.stl | Ben | * | 2% | ? | ? |
- | foot_R.stl | Ben | * | 2% | ? | ? |
+ | foot_L.stl | Ben | * | 2% | ~16hrs | ~8.96m |
+ | foot_R.stl | Ben | * | 2% | ^ | ^ |
  | neck.stl | |  | ? | ? | ? |
  | hip_top.stl | Ben |  | 10% | ? | ? |
  | hip_bottom.stl | Ben |  | 10% | ? | ? |
