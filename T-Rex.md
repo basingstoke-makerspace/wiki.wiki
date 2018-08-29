@@ -16,8 +16,8 @@
  | foot_L.stl | Ben | * | ? | ? |
  | foot_R.stl | Ben | * | ? | ? |
  | neck.stl | |  | ? | ? |
- | hip_top.stl | |  | ? | ? |
- | hip_bottom.stl | |  | ? | ? |
+ | hip_top.stl | Ben |  | ? | ? |
+ | hip_bottom.stl | Ben |  | ? | ? |
  | dorsal_A.stl |  |  | ? | ? |
  | dorsal_B.stl |  |  | ? | ? |
  | scaptulas.stl | Brian | * | ? | ? |
