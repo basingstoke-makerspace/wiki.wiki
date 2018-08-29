@@ -21,7 +21,7 @@
  | dorsal_A.stl |  |  | ? | ? | ? |
  | dorsal_B.stl |  |  | ? | ? | ? |
  | scaptulas.stl | Brian | * | ? | ? | ? |
- | tail_A.stl |  |  | ? | ? | ? |
+ | tail_A.stl |Brian  | * | 2% | 04:30:00| 12.88m |
  | tail_B.stl |  |  | ? | ? | ? |
  | tail_C.stl | Ben | * | 2% | 05:09:03 | 2.36m |
  | tail_D.stl | Utimaker |  | ? | ? | ? |
