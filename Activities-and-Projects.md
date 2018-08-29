@@ -29,7 +29,7 @@
 
 **Member Projects**
 
-* [[T-Rex]]
+* [[T-Rex]]                        - Ben, Brian (Aug 2018)
 
 * [[Astrolabe]]                    - Steve Hawtin (Jul 2018)
 
