@@ -16,8 +16,8 @@
  | foot_L.stl | Ben | * | 2% | ~16hrs | ~8.96m |
  | foot_R.stl | Ben | * | 2% | ^ | ^ |
  | neck.stl | |  | ? | ? | ? |
- | hip_top.stl | Ben |  | 10% | ? | ? |
- | hip_bottom.stl | Ben |  | 10% | ? | ? |
+ | hip_top.stl | Ben |  | 10% | ~21hrs | ~32.66m |
+ | hip_bottom.stl | Ben |  | 10% | ^ | ^ |
  | dorsal_A.stl |  |  | ? | ? | ? |
  | dorsal_B.stl |  |  | ? | ? | ? |
  | scaptulas.stl | Brian | * | ? | ? | ? |
