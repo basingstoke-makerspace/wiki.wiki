@@ -30,4 +30,4 @@
  | tibia_R.stl | Brian | * | ? | ? | ? |
  | femur_L.stl | Brian | * | ? | ? | ? |
  | femur_R.stl | Brian | * | ? | ? | ? |
- | rib_cage.stl | |  | ? | ? | ? |
+ | rib_cage.stl | |  | ? | ~1day | ~23.09m |
