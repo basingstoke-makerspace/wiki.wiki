@@ -6,5 +6,28 @@
 * 20mm brim
 * no support
 
+# Parts
 
-
+ | Part | Who | Done | Time | Filament |
+ |-----|----|----|-----|-----|
+ | skull.stl | Ben | * | ? | ? |
+ | jaw.stl | Ben | * | ? | ? |
+ | arm_L.stl x2 | Brian | * | ? | ? |
+ | foot_L.stl | Ben | * | ? | ? |
+ | foot_R.stl | Ben | * | ? | ? |
+ | neck.stl | |  | ? | ? |
+ | hip_top.stl | |  | ? | ? |
+ | hip_bottom.stl | |  | ? | ? |
+ | dorsal_A.stl |  |  | ? | ? |
+ | dorsal_B.stl |  |  | ? | ? |
+ | scaptulas.stl | Brian | * | ? | ? |
+ | tail_A.stl |  |  | ? | ? |
+ | tail_B.stl |  |  | ? | ? |
+ | tail_C.stl | Ben | * | ? | ? |
+ | tail_D.stl | Utimaker |  | ? | ? |
+ | h-clips.stl | Brian | * | ? | ? |
+ | tibia_L.stl | Brian | * | ? | ? |
+ | tibia_R.stl | Brian | * | ? | ? |
+ | femur_L.stl | Brian | * | ? | ? |
+ | femur_R.stl | Brian | * | ? | ? |
+ | rib_cage.stl | |  | ? | ? |
