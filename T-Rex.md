@@ -23,7 +23,7 @@
  | scaptulas.stl | Brian | * | ? | ? | ? |
  | tail_A.stl |  |  | ? | ? | ? |
  | tail_B.stl |  |  | ? | ? | ? |
- | tail_C.stl | Ben | * | 2% | ? | ? |
+ | tail_C.stl | Ben | * | 2% | 05:09:03 | 2.36m |
  | tail_D.stl | Utimaker |  | ? | ? | ? |
  | h-clips.stl | Brian | * | ? | ? | ? |
  | tibia_L.stl | Brian | * | ? | ? | ? |
