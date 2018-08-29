@@ -29,6 +29,7 @@
 
 **Member Projects**
 
+* [[T-Rex]]
 
 * [[Astrolabe]]                    - Steve Hawtin (Jul 2018)
 
