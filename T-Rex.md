@@ -15,7 +15,7 @@
  | arm_L.stl x2 | Brian | * | ? | ? | ? |
  | foot_L.stl | Ben | * | 2% | ~16hrs | ~8.96m |
  | foot_R.stl | Ben | * | 2% | ^ | ^ |
- | neck.stl | |  | ? | ? | ? |
+ | neck.stl |Brian |  | ? | ? | ? |
  | hip_top.stl | Ben |  | 10% | ~21hrs | ~32.66m |
  | hip_bottom.stl | Ben |  | 10% | ^ | ^ |
  | dorsal_A.stl |  |  | ? | ? | ? |
