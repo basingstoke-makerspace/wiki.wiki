@@ -12,7 +12,7 @@
  |-----|----|----|-----|-----|----|
  | skull.stl | Ben | * | 2% | ~22hrs | 13.28m |
  | jaw.stl | Ben | * | 2% | ^ | ^ |
- | arm_L.stl x2 | Brian | * | ? | ? | ? |
+ | arm_L.stl x2 | Brian | * | 20%| 2:15 | 2.52m |
  | foot_L.stl | Ben | * | 2% | ~16hrs | ~8.96m |
  | foot_R.stl | Ben | * | 2% | ^ | ^ |
  | neck.stl |Brian | * | 2% | 5H 40| 14.2m|
