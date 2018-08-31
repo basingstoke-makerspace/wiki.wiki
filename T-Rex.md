@@ -20,7 +20,7 @@
  | hip_bottom.stl | Ben |  | 10% | ^ | ^ |
  | dorsal_A.stl |Brian  |  | ? | ? | ? |
  | dorsal_B.stl | Brian |  | ? | ? | ? |
- | scaptulas.stl | Brian | * | 20%| 06:43:32| 11.44|
+ | scaptulas.stl | Brian | * | 20%| 06:43:32| 11.44m|
  | tail_A.stl |Brian  | * | 2% | 04:30:00| 12.88m |
  | tail_B.stl | Brian | * | 2%| 04:15:00 | 11.08m|
  | tail_C.stl | Ben | * | 2% | 05:09:03 | 2.36m |
