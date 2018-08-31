@@ -18,8 +18,8 @@
  | neck.stl |Brian | * | 2% | 5H 40| 14.2m|
  | hip_top.stl | Ben |  | 10% | ~21hrs | ~32.66m |
  | hip_bottom.stl | Ben |  | 10% | ^ | ^ |
- | dorsal_A.stl |  |  | ? | ? | ? |
- | dorsal_B.stl |  |  | ? | ? | ? |
+ | dorsal_A.stl |Brian  |  | ? | ? | ? |
+ | dorsal_B.stl | Brian |  | ? | ? | ? |
  | scaptulas.stl | Brian | * | ? | ? | ? |
  | tail_A.stl |Brian  | * | 2% | 04:30:00| 12.88m |
  | tail_B.stl | Brian | * | 2%| 04:15:00 | 11.08m|
