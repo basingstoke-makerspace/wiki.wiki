@@ -25,7 +25,7 @@
  | tail_B.stl | Brian | * | 2%| 04:15:00 | 11.08m|
  | tail_C.stl | Ben | * | 2% | 05:09:03 | 2.36m |
  | tail_D.stl | Utimaker |  | ? | ? | ? |
- | h-clips.stl | Brian | * | ? | ? | ? |
+ | h-clips.stl | Brian | * | ? | 05:47:30 | 9.65|
  | tibia_L.stl | Brian | * | ? | ? | ? |
  | tibia_R.stl | Brian | * | ? | ? | ? |
  | femur_L.stl | Brian | * | ? | ? | ? |
