@@ -72,6 +72,7 @@ There is a roll of "transfer film" which is "sticky but not too sticky" somewher
 
 * Forget about Inkcut plugin, Inkscape will cut directly.
 * Install drivers from http://www.microcontrols.org/arduino-uno-clone-ch340-ch341-chipset-usb-drivers/ (These work in Win10)
+* Alt driver location https://github.com/HobbyComponents/CH340-Drivers
 * Turn the printer on, '''then''' plug usb in
 * Find Com# in device manager
 * In Inkscape
