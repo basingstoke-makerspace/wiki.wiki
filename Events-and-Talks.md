@@ -2,6 +2,7 @@
 * [[Open Evening Tuesdays 7-9PM]]
 * [[Photography Night]] - Water Drops 15th Oct
 * [[Pi Night]] - 18th Oct
+* [[Committee Meeting]] - 1st Nov
 
 # Previous
 * [[Let's Get Making]]
