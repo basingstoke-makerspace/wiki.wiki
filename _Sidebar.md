@@ -2,6 +2,8 @@
 
 * [[Our Makerspace]]
 
+* [[Information Sources]]
+
 * [[Makerspace Equipment]] 
 
 * [[Activities and Projects]]
@@ -9,8 +11,6 @@
 * [[Events and Talks]] 
 
 * [[Makerspace policies]]
-
-* [[Information Sources]]
 
 * [[Management Documents]]
 
