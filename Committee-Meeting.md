@@ -1,0 +1,1 @@
+The committe meets at 8pm on the first Thursday of each month.  Unless there is a specific issue this meeting is open to any member, not just the directors.  If any member wants to raise any issues about the running of the MakerSpace this is the forum to do so.
