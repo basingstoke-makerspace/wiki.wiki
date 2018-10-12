@@ -13,7 +13,7 @@
 
 Parking for Non-Members can be found in local public car parks within walking distance of the Makerspace. Parking cost on a Tuesday evening is £1 after 7pm. 
 
-Members recieve a 24/7 parking pass. A picture of the windscreen from a vantage point one metre in front of your car must show the car pass. If it is not visible in the picture you have not "displayed it clearly" 
+Members receive a 24/7 parking pass. A picture of the windscreen from a vantage point one metre in front of your car must show the car pass. If it is not visible in the picture you have not "displayed it clearly" 
 
 
 
