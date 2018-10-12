@@ -7,12 +7,12 @@ We would especially like to thank all that have supported or [[Donated equipment
 * Makerspace Information
    * [[Members]]
    * [[What is a Makerspace?]]
+   * [[Makerspace equipment]]
    * [[New User Orientation Package]]
    * [[What to do in an Emergency]]
    * [[Makerspace Rules (draft)]]
    * [[Logo and Stationery]] 
    * [[Publicity Material]]
-   * [[Makerspace equipment]]
    * [[Useful software]]
 
 
