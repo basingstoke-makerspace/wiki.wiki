@@ -6,7 +6,7 @@ We would especially like to thank all that have supported or [[Donated equipment
 
 * Makerspace Information
    * [[What is a Makerspace?]]
-   * [[Our Directors & Members]]
+   * [[Our Directors and Members]]
    * [[Makerspace equipment]]
    * [[New User Orientation Package]]
    * [[What to do in an Emergency]]
