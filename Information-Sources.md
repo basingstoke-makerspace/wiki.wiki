@@ -2,7 +2,7 @@ As a new member it can be challenging to keep track of all the different places 
 
 ## [Web Site](https://basingstokemakespace.org.uk/)
 * Location: https://basingstokemakerspace.org.uk/
-* Editors: Any members
+* Editors: James Lutener, Directors, Any member by request.
 * Audience: Public/ Prospective Members
 
 This is our store-front for the world.  It is a portal that provides access to the things we do.  As such its contents should be polished, professional and uncontroversial.  It needs to be up to date and hold enough content to interest members and potential members without becoming bloated.
@@ -49,26 +49,20 @@ This private workspace holds the documents required to run the Makerspace, such 
 
 This storage is available to members that are physically present in the Makerspace or have access via VPN.  It holds files that either should not be shared with the public, such as private or commercial design files, or that are too large to be placed on the Wiki.
 
-## Facebook Presence
-* Location: 
-* Editors: Members
+## [Facebook Presence]([https://www.facebook.com/BasingstokeMakerspace](https://www.facebook.com/BasingstokeMakerspace))
+* Location: [https://www.facebook.com/BasingstokeMakerspace](https://www.facebook.com/BasingstokeMakerspace)
+* Editors: Nigel B, Ben N, Steve D.
 * Audience: Members/ Public
 
-**Could Someone Fill This in Please**
-
-## Meetup Presence
-* Location: 
-* Editors: Members
+## [Meetup Presence](https://www.meetup.com/Basingstoke-Makerspace/)
+* Location: [https://www.meetup.com/Basingstoke-Makerspace/](https://www.meetup.com/Basingstoke-Makerspace/)
+* Editors: Bob C, Ben N, Nigel B, Kevin R.
 * Audience: Members/ Public
 
-**Could Someone Fill This in Please**
-
-## Twitter Presence
-* Location: 
-* Editors: Members
+## [Twitter Presence](https://twitter.com/BSK_Makerspace/)
+* Location: [https://twitter.com/BSK_Makerspace/](https://twitter.com/BSK_Makerspace/)
+* Editors: Nigel Berrie, Any Member by request.
 * Audience: Members/ Public
-
-**Could Someone Fill This in Please**
 
 ## Instagram Presence
 * Location: 
