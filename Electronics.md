@@ -1,0 +1,1 @@
+The Makerspace has a range of electronic equipment including signal generators and oscilloscopes.
