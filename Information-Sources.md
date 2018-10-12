@@ -14,7 +14,7 @@ This is our store-front for the world.  It is a portal that provides access to t
 * Editors: Any members
 * Audience: Members/ Public
 
-This wiki holds all the publicly accessible pages that members want to create.  It is available for members to document projects, to hold documents (draft and official), to explain the use of tools and so on.  In general if you don't know where to put something the first place to think of is to add a page to the Wiki.
+This wiki holds all the publicly accessible pages that members want to create.  It is available for members to document projects, to hold documents (draft and official), to explain the use of tools and so on.  In general if you don't know where to put something the first place to think of is to add a page to the Wiki.  All this material is available to the public, if there is a good reason to keep things private then use the Shared Drive instead.
 
 ## [Google Group](https://groups.google.com/forum/#!forum/bsk-makerspace)
 * Location: https://groups.google.com/forum/#!forum/bsk-makerspace
@@ -42,7 +42,7 @@ This private Google group is where any topics discussing internal Makerspace bus
 * Editors: Directors
 * Audience: Directors
 
-This private workspace holds the documents required to run the Makerspace, such as the accounts
+This private workspace holds the documents required to run the Makerspace, such as the accounts.  This material is only available to the directors.
 
 ## Shared Drive
 * Location: 192.168.186.5
