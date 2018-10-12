@@ -5,4 +5,4 @@
 |Jason [Member]  <br> <img height="100" src="../raw/master/images/Jason.jpg">|Kevin B [Member] <br> <img height="100" src="../raw/master/images/Kevin B.jpg" > |Lewis [Member]<br><img height="100" src="../raw/master/images/Lewis.jpg"> |Matt [Member]<br><img height="100" src="../raw/master/images/Matt.jpg" >|Michael [Member]<br><img height="100" src="../raw/master/images/Michael.jpg" > 
 |Philip [Member]  <br> <img height="100" src="../raw/master/images/Philip.jpg">|Sabine [Member] <br> <img height="100" src="../raw/master/images/Sabine.jpg" > |Tad [Member]<br><img height="100" src="../raw/master/images/Tad.jpg"> |Ursula [Member]<br><img height="100" src="../raw/master/images/Matt.jpg" >|Michael [Member]<br><img height="100" src="../raw/master/images/Ursula.jpg" > 
 
-Feel free to add your name above (some people may value their privacy)
+Feel free to add your image above (some people may value their privacy)
