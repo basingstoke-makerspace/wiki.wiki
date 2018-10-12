@@ -1,3 +1,3 @@
 If you want to experiment with the Camera module on the Raspberry Pi the easiest way to do so is usng the OpenCV library with Python and follow the tutorials at [the OpenCV site](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_tutorials.html).  Unfortunately building the library and linking to Python can be a long and involved process.
 
-In order to simplify everyones life Kevin B has done the hard work of preparing a Rasberrian image.  This is available on the [[Shared Drive|Information Sources]].
+In order to simplify everyones life Kevin B has done the hard work of preparing a Rasberrian image.  This is available on the [[Shared Drive|Information Sources#shared-drive]].
