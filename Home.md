@@ -1,6 +1,7 @@
 **You can click on the makerspace logo in the navigation box at any time to return to this page**
 
 *   [[Our Makerspace]] 
+*   [[Our Directors and Members]]
 *   [[Information Sources]]                               
 *   [[Makerspace Equipment]]
 *   [[Activities and Projects]] 
