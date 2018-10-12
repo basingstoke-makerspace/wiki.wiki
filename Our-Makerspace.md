@@ -5,8 +5,8 @@ This wiki holds the latest information about the Makerspace and the wider [[Make
 We would especially like to thank all that have supported or [[Donated equipment]] to the Makerspace.
 
 * Makerspace Information
-   * [[Members]]
    * [[What is a Makerspace?]]
+   * [[Members]]
    * [[Makerspace equipment]]
    * [[New User Orientation Package]]
    * [[What to do in an Emergency]]
