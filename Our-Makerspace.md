@@ -1,6 +1,6 @@
 Our makerspace occupies the rear half of Maritime House, 65, New Rd, Basingstoke RG21 7PW.  The front of the building is occupied by [Julian House charity for the homeless.](https://www.julianhouse.org.uk/). We would especially like to thank all that have supported or [[Donated equipment]] to the Makerspace.
 
-This wiki is the first place to look if you need any information about our Makerspace or the wider [[Makerspace Community]] . The [[Home]] page can be reached by clicking on the Makerspace icon to the right of any page. Look at our [[Activities and Projects]] and new [[Project Suggestions...]] to see the sort of things we can do. Social media links other than this wiki can be found on the [[Contact details]] page. 
+This wiki holds the latest information about the Makerspace and the wider [[Makerspace Community]].  In addition there are a number of other places that are used to communicate with our members and the wider world, these are listed on the [[Information Sources]] page (where you can also see what each of them is meant for).  On this site the [[Home]] page can be reached by clicking on the Makerspace icon to the right of any page. Look at our [[Activities and Projects]] and new [[Project Suggestions...]] to see the sort of things we can do.  Social media links other than this wiki can be found on the [[Contact details]] page. 
 
 * Makerspace Information
    * [[What is a Makerspace?]]
