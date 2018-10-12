@@ -64,12 +64,10 @@ This storage is available to members that are physically present in the Makerspa
 * Editors: Nigel Berrie, Any Member by request.
 * Audience: Members/ Public
 
-## Instagram Presence
-* Location: 
-* Editors: Members
+## [Instagram Presence](https://www.instagram.com/basingstokemakerspace/)
+* Location: [https://www.instagram.com/basingstokemakerspace/](https://www.instagram.com/basingstokemakerspace/)
+* Editors: Nigel B, Members by request
 * Audience: Members/ Public
-
-**Could Someone Fill This in Please**
 
 ## [Hackspace Wiki](https://www.hackspace.org.uk/)
 * Location: https://www.hackspace.org.uk/
