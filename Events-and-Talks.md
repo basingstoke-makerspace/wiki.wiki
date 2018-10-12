@@ -1,6 +1,6 @@
 # Upcoming
 * [[Open Evening Tuesdays 7-9PM]]
-* Photography Night - Water Drops 15th Oct
+* [[Photography Night]] - Water Drops 15th Oct
 * [[Pi Night]] - 18th Oct
 
 # Previous
