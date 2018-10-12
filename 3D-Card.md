@@ -1,1 +1,1 @@
-The files for cutting the 3D castle card can be founf on the laser cutter controller computer under the "Projects" folder
+The files for cutting the 3D castle card can be found on the laser cutter controller computer under the "Projects" folder and on the [Shared Drive|Information Sources#shared-drive] in the projects folder.
