@@ -49,7 +49,7 @@ This private workspace holds the documents required to run the Makerspace, such 
 
 This storage is available to members that are physically present in the Makerspace or have access via VPN.  It holds files that either should not be shared with the public, such as private or commercial design files, or that are too large to be placed on the Wiki.
 
-## [Facebook Presence]([https://www.facebook.com/BasingstokeMakerspace](https://www.facebook.com/BasingstokeMakerspace/)
+## [Facebook Presence](https://www.facebook.com/BasingstokeMakerspace/)
 * Location: [https://www.facebook.com/BasingstokeMakerspace](https://www.facebook.com/BasingstokeMakerspace)
 * Editors: Nigel B, Ben N, Steve D.
 * Audience: Members/ Public
