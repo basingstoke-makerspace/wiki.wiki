@@ -10,6 +10,8 @@
 
 * [[Makerspace policies]]
 
+* [[Information Sources]]
+
 * [[Management Documents]]
 
 * [[Contact details]]
