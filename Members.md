@@ -2,8 +2,8 @@
 |:--:|:--:|:--:|:--:|:--:|
 ||||||
 Steve D [Director] <br> ![member](https://www.gravatar.com/avatar/6f82cf020d9a77c2409a8c6b4defbbb8?s=100 "Steve D")|Alex [Director] <br> <img height="100" src="../raw/master/images/Alex.jpg" > |James [Director]<br><img height="100" src="../raw/master/images/JamesL.jpg"> |Nigel [Member]<br><img height="100" src="../raw/master/images/Andrew.jpg" >|Beth [Member]<br><img height="100" src="../raw/master/images/Beth.jpg" >  
-|:--:|:--:|:--:|:--:|:--:|
-||||||
+
+
 Bob [Member]  <br> <img height="100" src="../raw/master/images/Bob.jpg"|Brian [Member] <br> <img height="100" src="../raw/master/images/Brian.jpg" > |Chris [Member]<br><img height="100" src="../raw/master/images/Chris.jpg"> |David [Member]<br><img height="100" src="../raw/master/images/David.jpg" >|James B [Member]<br><img height="100" src="../raw/master/images/JamesB.jpg" > 
 
 |:--:|:--:|:--:|:--:|:--:|
