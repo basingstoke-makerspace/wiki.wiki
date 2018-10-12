@@ -1,0 +1,1 @@
+Having made an arrow that points in the opposite direction in a mirror Steve H attempted to construct a 3d printed object that showed as the string "Near" when viewed directly and "Far" when seen in a mirror.  The resulting object was only partially successful.
