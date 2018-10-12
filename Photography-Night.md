@@ -1,0 +1,1 @@
+On the third Monday of each month there is normally a "Photography Night" starting at 7:30pm.  This usually focuses on a particular topic (for example using Photoshop to levitate people, or photographing water droplets).
