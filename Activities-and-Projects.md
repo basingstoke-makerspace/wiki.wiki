@@ -39,6 +39,8 @@
 
 * [[Pentominoes]]                  - Steve Hawtin (May 2018)
 
+* [[Eiffel Tower]]                 - Steve Hawtin (May 2018)
+
 * [[OpenCV image for Raspberry Pi]]- Kevin Bishop (Apr 2018)
 
 * [[Artificial Intelligence]]      - Kevin Roche (Apr 2018)
