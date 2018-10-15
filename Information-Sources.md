@@ -83,6 +83,13 @@ This is an organisation of hack spaces in the UK.  We have a listing on their si
 
 This website holds sensitive pages that, for reasons of privacy or commercial concerns, should not be shared with the public.
 
+## [Discord channel|https://discord.gg/vmXYJDw]]
+* Location: https://discord.gg/vmXYJDw
+* Editors: ???
+* Audience: ???
+
+Set up to allow members to text and chat.  Presumably it is now defunct.  **Can someone please confirm?**
+
 ## [Member Google Group](https://groups.google.com/forum/#!forum/basingstoke-makerspace-members)
 * Location: https://groups.google.com/forum/#!forum/basingstoke-makerspace-members
 * Editors: No one
