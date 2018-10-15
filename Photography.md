@@ -1,0 +1,1 @@
+The MakerSpace has a very active group of photographers and part of the space is used as a photographic studio.  In addition once a month a "Photography Night" is arranged for members to try various new techniques and share experiences.
