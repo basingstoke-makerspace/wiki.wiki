@@ -31,6 +31,8 @@
 
 * [[Halloween]]                    - Steve Davidson & Steve Hawtin (Oct 2018)
 
+* [[Koch Snoflakes]]               - Steve Hawtin (Sep 2018)
+
 * [[Objects in Mirror]]            - Steve Hawtin (Aug 2018)
 
 * [[T-Rex]]                        - Ben, Brian (Aug 2018)
