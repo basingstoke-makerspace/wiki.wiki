@@ -1,6 +1,6 @@
 As a new member it can be challenging to keep track of all the different places where information about the Basingstoke Makerspace is to be found.  This page is intended to hold a comprehensive list of all those locations, and to describe what role each is intended to play.  The order here is intended to reflect the importance of each of these data sources.
 
-## [Web Site](https://basingstokemakespace.org.uk/)
+## [Web Site](https://basingstokemakerspace.org.uk/)
 * Location: https://basingstokemakerspace.org.uk/
 * Editors: James Lutener, Directors, Any member by request.
 * Audience: Public/ Prospective Members
