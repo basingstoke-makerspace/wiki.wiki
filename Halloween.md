@@ -7,3 +7,9 @@ There are a range of laser cutter patterns related to Halloween on the [[Shared 
 * **Bat**: a bat (black card)
 * **Cute Witch**: an outline of a witch (black card, but beware of losing the left eye which is not attached and needs glue)
 * **Skeleton**: a leaning skeleton (white card needs glueing onto dark background)
+
+<img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/h-skeleton.png" width="300" alt="Halloween - Skeleton">
+<img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/h-window.png" width="300" alt="Halloween - Window">
+<img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/h-spider-1.png" width="300" alt="Halloween - Spider">
+<img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/pumpkin.png" width="300" alt="Halloween - Pumpkin">
+<img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/h-bat.png" width="300" alt="Halloween - Bat">
