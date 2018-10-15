@@ -1,2 +1,4 @@
-The Eiffel tower model was constructed from a single A4 sheet of card.  The stiff card is cut using the pattern available on the shared drive, folded and glued.
+The Eiffel tower model was constructed from a single A4 sheet of card.  The folds are scored using one DXF file (with the laser cutter set very low) and then the shapes cut out using the other.  The folding and gluing requires a high degree of patience, it is quite hard to get the result to be straight.
+
+All the required files are on the [[Shared Drive|Information Sources#shared-drive]].
 
