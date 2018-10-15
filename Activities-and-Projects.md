@@ -49,6 +49,8 @@
 
 * [[3D Card]]                       - Steve Davidson & Steve Hawtin (Apr 2018)
 
+* [[Esher Jigsaw]]                 - Steve Hawtin (Apr 2018)
+
 * [[Tree of Life]]                 - Steve Davidson (Mar 2018)
 
 * [[Lego battery box mod]]         - Chris Ward (Feb 2018)
