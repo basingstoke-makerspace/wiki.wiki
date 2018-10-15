@@ -33,6 +33,8 @@
 
 * [[Koch Snoflakes]]               - Steve Hawtin (Sep 2018)
 
+* [[Penrose Tiles]]                - Steve Hawtin (Sep 2018)
+
 * [[Objects in Mirror]]            - Steve Hawtin (Aug 2018)
 
 * [[T-Rex]]                        - Ben, Brian (Aug 2018)
