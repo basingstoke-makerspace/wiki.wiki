@@ -83,7 +83,7 @@ This is an organisation of hack spaces in the UK.  We have a listing on their si
 
 This website holds sensitive pages that, for reasons of privacy or commercial concerns, should not be shared with the public.
 
-## [Discord channel|https://discord.gg/vmXYJDw]]
+## [Discord channel](https://discord.gg/vmXYJDw)
 * Location: https://discord.gg/vmXYJDw
 * Editors: ???
 * Audience: ???
