@@ -10,6 +10,6 @@ There are a range of laser cutter patterns related to Halloween on the [[Shared 
 
 <img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/h-skeleton.png" width="300" alt="Halloween - Skeleton"/>
 <img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/h-window.png" width="200" alt="Halloween - Window">
-<img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/h-spider-1.png" width="300" alt="Halloween - Spider">
+<img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/h-spider-1.png" width="150" alt="Halloween - Spider">
 <img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/h-pumpkin.png" width="400" alt="Halloween - Pumpkin">
 <img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/h-bat.png" width="200" alt="Halloween - Bat">
