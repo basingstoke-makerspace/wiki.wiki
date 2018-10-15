@@ -4,7 +4,7 @@ Asset 62 Wood lathe
 * Owned by :Makerspace Donated By :Eric/ NADHack
 * Green - Can be used by any member without instruction 
 * NOT to be modified/hacked/dismantled for parts etc.
-* Responsible person :Eric Rowen
+* Responsible person :Mark
 * Operational status: Fully operational
 * PAT testing status: Not tested 
 * Replacement cost :
