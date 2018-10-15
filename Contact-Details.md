@@ -7,6 +7,8 @@
 * It’s completely free of charge;
 * Don’t be shy – none of us bite.
 
+There are a range of ways of keeping informed about the MakerSpace, the [[Information Sources]] page describes them all.
+
 ### Primary contact is our [[Google group|https://groups.google.com/forum/#!forum/bsk-makerspace]], free for anyone to join.
 
 * Website: [[http://www.basingstokemakerspace.org.uk]] 
