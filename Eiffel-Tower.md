@@ -5,6 +5,6 @@ The Eiffel tower model was constructed from a single A4 sheet of card.  The fold
 All the required files are on the [[Shared Drive|Information Sources#shared-drive]].
 
  <video width="320" height="240" controls>
-  <source src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/eiffel-assembly.mp4" type="video/mp4">
+  <source src="../blob/master/images/eiffel-assembly.mp4" type="video/mp4"/>
   Your browser does not support the video tag.
 </video>
