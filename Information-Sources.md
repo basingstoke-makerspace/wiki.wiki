@@ -85,10 +85,10 @@ This website holds sensitive pages that, for reasons of privacy or commercial co
 
 ## [Discord channel](https://discord.gg/vmXYJDw)
 * Location: https://discord.gg/vmXYJDw
-* Editors: ???
-* Audience: ???
+* Editors: No one
+* Audience: No one
 
-Set up to allow members to text and chat.  Presumably it is now defunct.  **Can someone please confirm?**
+Set up to allow members to text and chat.  This is now defunct.
 
 ## [Member Google Group](https://groups.google.com/forum/#!forum/basingstoke-makerspace-members)
 * Location: https://groups.google.com/forum/#!forum/basingstoke-makerspace-members
