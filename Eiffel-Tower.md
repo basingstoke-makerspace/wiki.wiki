@@ -4,7 +4,8 @@ This Eiffel tower model was constructed from a single A4 sheet of card.  The fol
 
 All the required files are on the [[Shared Drive|Information Sources#shared-drive]].
 
-<video width="320" height="180" controls muted
-  src="../../blob/master/images/eiffel-assembly.mp4" type="video/mp4">
+<video width="640" height="360" controls 
+  autoplay loop muted
+  src="eiffel-assembly.mp4" type="video/mp4">
   This browser does not support video
 </video>
