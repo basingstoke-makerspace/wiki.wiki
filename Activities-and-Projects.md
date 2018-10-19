@@ -65,7 +65,7 @@
 
 * [Cosplay Costume Creation        - Steve Davidson (Dec 2017)](https://stevedee.net/2017/08/18/cosplay/)
 
-* [An Arduino to drive 8 LED Matrix  - Brian Catchpoole October 2018)](https://github.com/basingstoke-makerspace/wiki/wiki/Using-an-Arduino-to-drive-8-LED-Matrix)
+* [Using an Arduino to drive 8 LED Matrix  - Brian Catchpoole (October 2018)](https://github.com/basingstoke-makerspace/wiki/wiki/Using-an-Arduino-to-drive-8-LED-Matrix)
 
 
 </td></tr></tbody></table> 
