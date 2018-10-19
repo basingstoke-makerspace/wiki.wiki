@@ -9,18 +9,22 @@ There are thousands of example sketches online, so to get started you don’t ne
 This scrolling message display is a fun way to get started
 
 For this project I used:
-* •	Arduino UNO (In fact most variants will suffice, I used a Chinese clone)
-* •	Display (Can be purchased as 4 Modules with driver, so two required)
-MAX7219 LED Display Driver
-Dot Matrix 8x8 LED Module
-Power Supply 5V DC Approx. 5 amps (I used one from an old printer, but have also used a modified ATX PSU from an old PC).
-Hardware
-The two LED modules are connected in series and supplied with 5v on pin GND and VCC. Also ensure that the PSU negative is additionally connected to GND on the Arduino.
+* Arduino UNO (In fact most variants will suffice, I used a Chinese clone)
+* Display (Can be purchased as 4 Modules with a driver, so two required)
+     MAX7219 LED Display Driver
+     Dot Matrix 8x8 LED Module
+* Power Supply 5V DC Approx. 5 amp
+  (I used one from an old printer, but have also used a modified ATX PSU from an old PC).
+
+## Hardware
+The two LED modules are connected in series and supplied with 5v on pin GND and VCC. Please ensure that the PSU negative is additionally connected to GND on the Arduino.
 •	PIN CS is connected to Arduino pin 10
 •	Pin DIN is connected to Arduino pin 11
 •	Pin CLK is connected to Arduino pin 13
-Software
-Download and install the Arduino IDE https://www.arduino.cc/en/Main/Software
+
+## Software
+
+Download and install the Arduino IDE [ ](https://www.arduino.cc/en/Main/Software)
 Download the sketch to the IDE and load onto the Arduino (here but needs downloading)
 That’s it, if it all goes to plan you should have text running from right to left.
 There is a wealth of information online, but in particular check out Ralph S Bacon’s portal on YouTube. 
