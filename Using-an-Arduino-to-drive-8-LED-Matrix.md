@@ -28,9 +28,10 @@ Download and install the Arduino IDE https://www.arduino.cc/en/Main/Software.
 
 Download the sketch to the IDE and load onto the Arduino _(to be downloaded)_
  
-That’s it, if it all goes to plan you should have text running from right to left.
-
-There is a wealth of information online, but in particular check out Ralph S Bacon’s portal on YouTube. 
 <img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/BPC Arduino1.JPG">
+
+And that’s it, if it all goes to plan you should have text running from right to left.
+
+There is a wealth of information online, but in particular check out Ralph S Bacon’s portal on YouTube.
 
 Brian Catchpoole
