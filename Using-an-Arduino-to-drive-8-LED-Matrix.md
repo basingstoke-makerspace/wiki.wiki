@@ -26,7 +26,7 @@ The two LED modules are connected in series and supplied with 5v on pin GND and 
 
 Download and install the Arduino IDE https://www.arduino.cc/en/Main/Software.
 
-Download the sketch to the IDE and load onto the Arduino (to be downloaded)
+Download the sketch to the IDE and load onto the Arduino _(to be downloaded)_
  
 That’s it, if it all goes to plan you should have text running from right to left.
 
