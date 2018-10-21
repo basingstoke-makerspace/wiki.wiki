@@ -1,8 +1,8 @@
 <img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/eiffel.png" width="200" alt="Eiffel Tower Model">
 
-<video width="320" height="240" controls>
-  <source src="http://www.basingstokemakerspace.org.uk/wp-content/uploads/eiffel-assembly.mp4"> type="movie.mp4"
-</video>
+<video width="320" height="240" controls/>
+  <source src="http://www.basingstokemakerspace.org.uk/wp-content/uploads/eiffel-assembly.mp4"/> type="movie.mp4"
+</video/>
 
 <a href="https://github.com/basingstoke-makerspace/wiki/blob/master/images/eiffel-assembly.mp4"/>  
 
