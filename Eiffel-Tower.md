@@ -1,8 +1,10 @@
 <img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/eiffel.png" width="200" alt="Eiffel Tower Model">
 
+<a href="https://github.com/basingstoke-makerspace/wiki/blob/master/images/eiffel-assembly.mp4"/>  
+
 <embed src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/eiffel-assembly.mp4" autostart="false" height="30" width="144" />
 
-  <img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/eiffel-assembly.mp4" type="video/mp4">
+  <img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/eiffel-assembly.mp4" type="video/mp4"/>
 
 
 eiffel-assembly.mp4
