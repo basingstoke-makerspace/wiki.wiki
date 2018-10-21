@@ -1,1 +1,1 @@
-  <img src="http://www.basingstokemakerspace.org.uk/wp-content/uploads/eiffel-assembly.mp4" type="video/mp4"/>
+<embed src="http://www.basingstokemakerspace.org.uk/wp-content/uploads/eiffel-assembly.mp4" autostart="false" height="30" width="144" />
