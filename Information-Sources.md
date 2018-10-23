@@ -1,7 +1,7 @@
 As a new member it can be challenging to keep track of all the different places where information about the Basingstoke Makerspace is to be found.  This page is intended to hold a comprehensive list of all those locations, and to describe what role each is intended to play.  The order here is intended to reflect the importance of each of these data sources.
 
 ## Emergency Contact / Information Number 07469 770833
-Please use this in an emergency / lockout situation, or if you urgently need information about the Makerspace. On at all times, it is in possession of Nigel B
+Please use this in an emergency / lockout situation, or if you urgently need information about the Makerspace. On at all times, it is Nigel B who should answer.
 
 ## [Web Site](https://basingstokemakerspace.org.uk/)
 * Location: https://basingstokemakerspace.org.uk/
@@ -64,13 +64,18 @@ This storage is available to members that are physically present in the Makerspa
 
 ## [Twitter Presence](https://twitter.com/BSK_Makerspace/)
 * Location: [https://twitter.com/BSK_Makerspace/](https://twitter.com/BSK_Makerspace/)
-* Editors: Nigel Berrie, Any Member by request.
+* Editors: Nigel B, Any Member by request.
 * Audience: Members/ Public
 
 ## [Instagram Presence](https://www.instagram.com/basingstokemakerspace/)
 * Location: [https://www.instagram.com/basingstokemakerspace/](https://www.instagram.com/basingstokemakerspace/)
 * Editors: Nigel B, Members by request
 * Audience: Members/ Public
+
+## [Pinterest](https://pin.it/f7nhocql644nhl)
+* Location: https://pin.it/f7nhocql644nhl
+* Editors: Nigel B, Any Member by request.
+* Audience: Members/Public
 
 ## [Hackspace Wiki](https://www.hackspace.org.uk/)
 * Location: https://www.hackspace.org.uk/
@@ -85,11 +90,6 @@ This is an organisation of hack spaces in the UK.  We have a listing on their si
 * Audience: Members
 
 This website holds sensitive pages that, for reasons of privacy or commercial concerns, should not be shared with the public.
-
-## Pinterest
-* Location: https://pin.it/f7nhocql644nhl
-* Editors: Nigel B, Any Member by request.
-* Audience: Members/Public
 
 ## [Discord channel](https://discord.gg/vmXYJDw)
 * Location: https://discord.gg/vmXYJDw
