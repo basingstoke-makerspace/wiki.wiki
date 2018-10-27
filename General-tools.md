@@ -19,8 +19,8 @@
 **Bench tools**
 * [[Drill press]]
 * [[Drill sharpener 1]]
-* [[Drill sharpener 2]]
-* [[Benchtop Grindstone]]
+* [[Wood Lathe + various gouges and attachments]]
+
 
 </td><td>
 
@@ -39,12 +39,12 @@
 * [[Eric's tool box]]
 * [[Kevin's tool box]]
 * [[Marks tool box]]
-* [[Mark's Power tool]]
+* [[Mark's small grinder]]
 * [[Marks Power drill]]
 * [[X-Carve Box mill pieces]]
 * [[Bench vice]]
-
-
+* [[Benchtop Waterstone sharpener]]
+* [[Red Drill sharpener]]
 
 </td></tr></tbody></table>
 
