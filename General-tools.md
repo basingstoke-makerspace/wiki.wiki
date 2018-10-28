@@ -19,7 +19,6 @@
 **Bench tools**
 * [[Drill press]]
 * [[Drill sharpener 1]]
-* [[Wood Lathe + various gouges and attachments]]
 
 
 </td><td>
