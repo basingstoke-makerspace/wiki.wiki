@@ -45,6 +45,6 @@
 
 **Wishlist**
 
-Bench Saw, Projector, Dremel, Bench Sander, Planer Thicknesser, Hand tools, Drill press, Band Saw, Angle grinder, Student Lathe, Embossing machine, Vacuum forming machine, Industrial Sewing Machine, Embroiding Machine, Welding Equipment, Woodworking Bench, Ultrasonic bath, PCB maker.
+Bench Saw, Projector, Dremel, Bench Sander, Planer Thicknesser, Hand tools, Drill press, Band Saw, Angle grinder, Student Lathe, Embossing machine, Vacuum forming machine, Industrial Sewing Machine, Embroiding Machine, Welding Equipment, Woodworking Bench, Ultrasonic bath, PCB maker, Binocular microscope suitable for PCB.
 
   
