@@ -29,6 +29,8 @@
 
 **Member Projects**
 
+*[[Scout Memorial to Tadley soldiers who died.]]     - Steve & Sam Davidson  (Oct 2018)
+
 * [[Halloween]]                    - Steve Davidson & Steve Hawtin (Oct 2018)
 
 * [[Koch Snoflakes]]               - Steve Hawtin (Sep 2018)
