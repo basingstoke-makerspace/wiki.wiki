@@ -33,6 +33,7 @@
 * [[Heavy duty Grindstone]]
 * [[Variable speed Scroll Saw]]
 * [[Sewing Machine]]
+* [[Drill press]]
 
 **Makerspace**
 
@@ -45,6 +46,6 @@
 
 **Wishlist**
 
-Bench Saw, Projector, Dremel, Bench Sander, Planer Thicknesser, Hand tools, Drill press, Band Saw, Angle grinder, Student Lathe, Embossing machine, Vacuum forming machine, Industrial Sewing Machine, Embroiding Machine, Welding Equipment, Woodworking Bench, Ultrasonic bath, PCB maker, Binocular microscope suitable for PCB.
+Bench Saw, Projector, Dremel, Bench Sander, Planer Thicknesser, Hand tools,  Band Saw, Angle grinder, Student Lathe, Embossing machine, Vacuum forming machine, Industrial Sewing Machine, Embroiding Machine, Welding Equipment, Woodworking Bench, Ultrasonic bath, PCB maker, Binocular microscope suitable for PCB.
 
   
