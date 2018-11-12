@@ -41,26 +41,25 @@
 
 </td></tr></tbody></table> 
 
+**Wishlist**
 
 <table><tbody><tr><td>
 
-**Wishlist**
-
-		○ Not feasible in space
+**Not feasible in current space**
 			§ Welding Equipment
 			§ Casting equipment
-		○ Small tools
+**Small tools**
 			§ Dremel
 			§ Hand tools
 			§ Wire brushes
 			§ Bike fixing tools
 			§ Rulers
 </td><td>
-		○ Large items
+**Large items**
 			§ Bench Saw
 			§ Bench Sander
-			§  Planer
-			§  Thicknesser
+			§ Planer
+			§ Thicknesser
 			§ Ultrasonic bath
 			§ Band Saw
 			§ Angle grinder
@@ -73,9 +72,9 @@
 			§ Bigger laser cutter
 			§ Tube bender
 </td><td>
-		○ Infrastructure
+**Infrastructure**
 			§ Projector
-			§  Storage
+			§ Member Storage
 			§ Paint booth
 			§ Woodworking Bench
 			§ PCB maker
