@@ -2,6 +2,8 @@ Basingstoke Makerspace recently helped Tadley Scouts to produce a memorial for s
 
 In early 2018, as part of a scouting explorer belt challenge, a group of Tadley scouts walked the length of Belgium,  visiting sites of interest relevant to the first world war. A chance encounter involved them creating a clay model commemorating a specific soldier in world war one. 
 
+[20181110remebrance memorial-18 web](https://github.com/basingstoke-makerspace/wiki/raw/master/images/20181110remebrance memorial-18 web.jpg)
+
 
 
 This was part of an installation by artist Koen Vanmechelen consisting of 600,000 clay figures representing the victims of the First World War.
