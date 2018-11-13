@@ -6,10 +6,14 @@ The background to this project started in early 2018, when a group of Tadley sco
 
 ![Koen Vanmechelen in front of his art installation](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial_belgium3.JPG) 
 
+Koen Vanmechelen in front of his art installation
+
 The 600,000 clay sculptures represent the Belgian town of Ypres, where more than half a million people were killed during the First World War.The clay models backs are bent and they have an asociated metal stamps bearing the name of a specific dead soldier. 
 
 
 ![600,000 sculptures in no-mans land](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Memorial%20belgium2.JPG)
+
+600,000 sculptures in no-mans land
 
 The scouts found that knowing the name of a single soldier associated with the clay model made the person real in a way that sheer numbers could not. They visited his grave and found out more about his life. As a result of this experience they decided it would be good to do the same thing on a much smaller scale for the fallen of Tadley. 
 
@@ -17,7 +21,9 @@ The  sculpture to commemorate the dead of Tadley was designed with one hexagonal
 
 ![Original design in openscad](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Memorial_scad.JPG)
 
-The memorial was created in Basingstoke makerspace over a period of two and a half weeks.
+Original design in openscad
+
+The memorial was created in Basingstoke makerspace over a period of two and a half weeks. The circular base was cut out with the X-carve, the hexagon columns cut out with the bench saw and the soldiers names etched and cut out with the laser cutter.  
 
 ![Making Hexagonal columns](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial2.jpg)
 
