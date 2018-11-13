@@ -33,7 +33,8 @@
 * [[Heavy duty Grindstone]]
 * [[Variable speed Scroll Saw]]
 * [[Sewing Machine]]
-* [[Drill press]]
+* [[Drill Press]]
+* [[Pillar Drill]]
 
 **Makerspace**
 
@@ -41,11 +42,55 @@
 
 </td></tr></tbody></table> 
 
+**Wishlist - Equipment we do not have but would like !**
 
+<table><tbody><tr><td>
 
+**Not currently feasible**
 
-**Wishlist**
+* Welding Equipment
+* Casting equipment
 
-Bench Saw, Projector, Dremel, Bench Sander, Planer Thicknesser, Hand tools, Vacuum former Band Saw, Angle grinder, Student Lathe, Embossing machine, Vacuum forming machine, Industrial Sewing Machine, Embroiding Machine, Welding Equipment, Woodworking Bench, Ultrasonic bath, PCB maker, Binocular microscope suitable for PCB.
+**Small tools**
 
+* Dremel
+* Hand tools
+* Wire brushes
+* Bike fixing tools
+* Rulers
+</td><td>
+
+**Large items**
+
+* Bench Saw
+* Bench Sander
+* Planer
+* Thicknesser
+* Ultrasonic bath
+* Band Saw
+* Angle grinder
+* Bench grinder
+* Student Lathe
+* Embossing machine
+* Vacuum forming machine
+* Industrial Sewing Machine
+* Embroidering Machine
+* Bigger laser cutter
+* Tube bender
+
+</td><td>
+
+**Infrastructure**
+
+* Projector
+* Member Storage
+* Paint booth
+* Woodworking Bench
+* PCB maker
+* Binocular microscope suitable for PCB.
+* Latex working
+* Photographic wet work
+* Multi colour 3D printing
+
+</td></tr></tbody></table> 
   
