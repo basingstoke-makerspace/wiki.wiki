@@ -17,7 +17,7 @@ The initial sculpture was designed  with one hexagonal column for each soldier w
 
 ![Original design in openscad](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Memorial_scad.JPG)
 
-The memorial was created in Basingstoke makersopace over a period of two and a half weeks.
+The memorial was created in Basingstoke makerspace over a period of two and a half weeks.
 
 ![Making hexagonal columns](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial2.jpg)
 
@@ -25,9 +25,13 @@ The memorial was created in Basingstoke makersopace over a period of two and a h
 
 ![completed hex stack](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%205.jpg)
 
+The memorial was used to support a talk by the scouts at the remembrance service at St Pauls church. Relatives of the lost soldiers were present at the service. A brief description of each person brought home what an impact the loss of so many meant to a population of about 1500
+
 ![During the service](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial6.JPG)
 
-Tadley town council is commissioning a case for the memorial to permanently displayed.
+After the service it was decided that the memorial should be permanently displayed Tadley town council is commissioning a case for the memorial. 
 
 ![Tadley Scout War Memorial](https://github.com/basingstoke-makerspace/wiki/blob/master/images/20181110remebrance%20memorial-18%20web.jpg)
+
+The final completed memorial.
 
