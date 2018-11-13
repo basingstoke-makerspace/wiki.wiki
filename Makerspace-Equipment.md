@@ -46,16 +46,21 @@
 <table><tbody><tr><td>
 
 **Not feasible in current space**
+
 * Welding Equipment
 *Casting equipment
+
 **Small tools**
+
 * Dremel
 * Hand tools
 * Wire brushes
 * Bike fixing tools
 * Rulers
 </td><td>
+
 **Large items**
+
 * Bench Saw
 * Bench Sander
 * Planer
@@ -71,8 +76,11 @@
 * Embroidering Machine
 * Bigger laser cutter
 * Tube bender
+
 </td><td>
+
 **Infrastructure**
+
 * Projector
 * Member Storage
 * Paint booth
@@ -82,5 +90,6 @@
 * Latex working
 * Photographic wet work
 * Multi colour 3D printing
+
 </td></tr></tbody></table> 
   
