@@ -11,7 +11,7 @@ The 600,000 clay sculptures represent the Belgian town of Ypres, where more than
 
 ![600,000 sculptures in no-mans land](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Memorial%20belgium2.JPG)
 
-The scouts found that knowing the name of a single soldier associated with the clay model made the person real in a way that sheer numbers could not. As a result they decided that they would do the same thing on a much smaller scale for the dead of Tadley. 
+The scouts found that knowing the name of a single soldier associated with the clay model made the person real in a way that sheer numbers could not. They visited his grave and found out more about his life. As a result of this experience they decided it would be good to do the same thing on a much smaller scale for the fallen of Tadley. 
 
 The  sculpture to commemorate the dead of Tadley was designed with one hexagonal column for each soldier who died, 31 from WW1 and six from WW2. The information about the soldiers lives is now the subject of a [book]([Tadley and District Hisory Society](http://tadshistory.com/books-2018.html)) by Tadley and District History Society.
 
@@ -19,11 +19,17 @@ The  sculpture to commemorate the dead of Tadley was designed with one hexagonal
 
 The memorial was created in Basingstoke makerspace over a period of two and a half weeks.
 
-![Making hexagonal columns](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial2.jpg)
+![Making Hexagonal columns](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial2.jpg)
+
+Making Hexagonal columns
 
 ![first trial pieces](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%201.jpg)
 
+First trial pieces
+
 ![completed hex stack](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%205.jpg)
+
+Completed hexagonal stack
 
 The memorial was used to support a talk by the scouts at the remembrance service at [St Pauls church in Tadley](http://www.stpaulstadley.org.uk/). Relatives of the lost soldiers were present at the service. A brief description of each person brought home what an impact the loss of so many meant to a population of only about 1500 in 1918.
 
