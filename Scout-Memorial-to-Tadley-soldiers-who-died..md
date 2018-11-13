@@ -8,7 +8,7 @@ The background to this project started in early 2018, when a group of Tadley sco
 
 The 600,000 clay sculptures represent the Belgian town of Ypres, where more than half a million people were killed during the First World War.The clay models backs are bent and they have an asociated metal stamps bearing the name of a specific dead soldier. 
 
-![600,000 sculptures in no-mans land near Ypres](https://github.com/basingstokemakerspace/wiki/blob/master/images/memorial.belgium2.jpg)
+![600,000 sculptures in no-mans land near Ypres](https://github.com/basingstokemakerspace/wiki/blob/master/images/Memorial%20belgium2.JPG)
 
 The scouts found that knowing the name of a single soldier associated with the clay model made the person real in a way that sheer numbers could not. As a result they decided that they would do the same thing on a much smaller scale for the dead of Tadley. 
 
