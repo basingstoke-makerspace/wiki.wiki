@@ -17,7 +17,7 @@ The 600,000 clay sculptures represent the Belgian town of Ypres, where more than
 
 The scouts found that knowing the name of a single soldier associated with the clay model made the person real in a way that sheer numbers could not. They visited his grave and found out more about his life. As a result of this experience they decided it would be good to do the same thing on a much smaller scale for the fallen of Tadley. 
 
-The  sculpture to commemorate the dead of Tadley was designed with one hexagonal column for each soldier who died, 31 from WW1 and six from WW2. The information about the soldiers lives is now the subject of a [book](http://tadshistory.com/books-2018.html)) by Tadley and District History Society.
+The  sculpture to commemorate the dead of Tadley was designed with one hexagonal column for each soldier who died, 31 from WW1 and six from WW2. The information about the soldiers lives is now the subject of a [book](http://tadshistory.com/books-2018.html) by Tadley and District History Society.
 
 ![Original design in openscad](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Memorial_scad.JPG)
 
