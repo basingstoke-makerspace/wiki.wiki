@@ -24,7 +24,7 @@ The memorial was created in Basingstoke makersopace over a period of two and a h
 
 ![completed hex stack](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%205.jpg)
 
-![In the church](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%204.jpg)
+![In the church](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial4.jpg)
 
 ![During the service](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%206.jpg)
 
