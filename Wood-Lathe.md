@@ -2,7 +2,7 @@ Asset 62 Wood lathe
 <table><tbody><tr><td> 
  
 * Owned by :Makerspace Donated By :Eric/ NADHack
-* Green - Can be used by any member without instruction 
+* Red - Special safety risk - training with responsible person 
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :Mark
 * Operational status: Fully operational
