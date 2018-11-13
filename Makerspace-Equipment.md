@@ -45,10 +45,10 @@
 
 <table><tbody><tr><td>
 
-**Not feasible in current space**
+**Not currently feasible**
 
 * Welding Equipment
-*Casting equipment
+* Casting equipment
 
 **Small tools**
 
