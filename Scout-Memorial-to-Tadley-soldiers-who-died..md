@@ -1,4 +1,4 @@
-Basingstoke Makerspace recently helped Tadley Scouts and Tadley history society, to produce a memorial for soldiers of Tadley that died in the two wars. 
+Basingstoke Makerspace recently helped Tadley Scouts and [Tadley and District Hisory Society](http://tadshistory.com/books-2018.html), to produce a memorial for soldiers of Tadley that died in the two wars. 
 
 ![Tadley Scout War Memorial](https://github.com/basingstoke-makerspace/wiki/blob/master/Memorial4.JPG)
 
@@ -13,7 +13,7 @@ The 600,000 clay sculptures represent the Belgian town of Ypres, where more than
 
 The scouts found that knowing the name of a single soldier associated with the clay model made the person real in a way that sheer numbers could not. As a result they decided that they would do the same thing on a much smaller scale for the dead of Tadley. 
 
-The initial sculpture was designed  with one hexagonal column for each soldier who died, 31 from WW1 and 6 from WW2, from a local population of about 1500 in 1918 . The information about the soldiers lives is now the subject of a book by Tadley History society.
+The initial sculpture was designed  with one hexagonal column for each soldier who died, 31 from WW1 and 6 from WW2, from a local population of about 1500 in 1918 . The information about the soldiers lives is now the subject of a [book]([Tadley and District Hisory Society](http://tadshistory.com/books-2018.html)) by Tadley and District History Society.
 
 ![Original design in openscad](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Memorial_scad.JPG)
 
