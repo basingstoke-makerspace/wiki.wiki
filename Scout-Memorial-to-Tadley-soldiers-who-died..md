@@ -17,17 +17,15 @@ The initial sculpture was designed  with one hexagonal column for each soldier w
 
 ![Original design in openscad](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Memorial_scad.JPG)
 
-The memorial was created in Basingstoke makersopace over a period of two and a half weeks
+The memorial was created in Basingstoke makersopace over a period of two and a half weeks.
 
-![Making the hexagonal columns](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial2.jpg)
+![Making hexagonal columns](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial2.jpg)
 
 ![first trial pieces](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%201.jpg)
 
 ![completed hex stack](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%205.jpg)
 
-![In the church](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial4.jpg)
-
-![During the service](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%206.jpg)
+![During the service](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial6.jpg)
 
 Tadley town council is commissioning a case for the memorial to permanently displayed.
 
