@@ -33,7 +33,8 @@
 * [[Heavy duty Grindstone]]
 * [[Variable speed Scroll Saw]]
 * [[Sewing Machine]]
-* [[Drill press]]
+* [[Drill Press]]
+* [[Pillar Drill]]
 
 **Makerspace**
 
