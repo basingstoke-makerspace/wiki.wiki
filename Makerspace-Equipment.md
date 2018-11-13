@@ -42,7 +42,7 @@
 
 </td></tr></tbody></table> 
 
-**Wishlist - Equipment we do not have but would like !**
+**Wishlist - Equipment we do not have but would like to have !**
 
 <table><tbody><tr><td>
 
