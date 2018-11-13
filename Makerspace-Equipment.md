@@ -46,41 +46,41 @@
 <table><tbody><tr><td>
 
 **Not feasible in current space**
-			§ Welding Equipment
-			§ Casting equipment
+* Welding Equipment
+*Casting equipment
 **Small tools**
-			§ Dremel
-			§ Hand tools
-			§ Wire brushes
-			§ Bike fixing tools
-			§ Rulers
+* Dremel
+* Hand tools
+* Wire brushes
+* Bike fixing tools
+* Rulers
 </td><td>
 **Large items**
-			§ Bench Saw
-			§ Bench Sander
-			§ Planer
-			§ Thicknesser
-			§ Ultrasonic bath
-			§ Band Saw
-			§ Angle grinder
-			§ Bench grinder
-			§ Student Lathe
-			§ Embossing machine
-			§ Vacuum forming machine
-			§ Industrial Sewing Machine
-			§ Embroidering Machine
-			§ Bigger laser cutter
-			§ Tube bender
+* Bench Saw
+* Bench Sander
+* Planer
+* Thicknesser
+* Ultrasonic bath
+* Band Saw
+* Angle grinder
+* Bench grinder
+* Student Lathe
+* Embossing machine
+* Vacuum forming machine
+* Industrial Sewing Machine
+* Embroidering Machine
+* Bigger laser cutter
+* Tube bender
 </td><td>
 **Infrastructure**
-			§ Projector
-			§ Member Storage
-			§ Paint booth
-			§ Woodworking Bench
-			§ PCB maker
-			§ Binocular microscope suitable for PCB.
-			§ Latex working
-			§ Photographic wet work
-                        § Multi colour 3D printing
+* Projector
+* Member Storage
+* Paint booth
+* Woodworking Bench
+* PCB maker
+* Binocular microscope suitable for PCB.
+* Latex working
+* Photographic wet work
+* Multi colour 3D printing
 </td></tr></tbody></table> 
   
