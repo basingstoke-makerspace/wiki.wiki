@@ -2,7 +2,7 @@ Basingstoke Makerspace recently helped Tadley Scouts and [Tadley and District Hi
 
 ![Tadley Scout War Memorial](https://github.com/basingstoke-makerspace/wiki/blob/master/Memorial4.JPG)
 
-The background to this project started in early 2018, when a group of Tadley scouts, as part of a scouting explorer belt challenge walked the length of Belgium visiting sites of interest relevant to the first world war . A chance encounter involved them modelling a clay model for an installation, "[Coming World Remember Me](http://www.comingworldrememberme.be/en)" by artist Koen Vanmechelen. 
+The background to this project started in early 2018, when a group of Tadley scouts, as part of a scouting explorer belt challenge walked the length of Belgium visiting sites of interest relevant to the first world war . A chance encounter involved them modelling a clay model for an art installation, "[Coming World Remember Me](http://www.comingworldrememberme.be/en)" by artist Koen Vanmechelen. 
 
 ![Koen Vanmechelen in front of his art installation](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial_belgium3.JPG) 
 
