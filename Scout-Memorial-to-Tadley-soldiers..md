@@ -25,7 +25,7 @@ The memorial was created in Basingstoke makerspace over a period of two and a ha
 
 ![completed hex stack](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%205.jpg)
 
-The memorial was used to support a talk by the scouts at the remembrance service at St Pauls church. Relatives of the lost soldiers were present at the service. A brief description of each person brought home what an impact the loss of so many meant to a population of only about 1500 in 1918.
+The memorial was used to support a talk by the scouts at the remembrance service at [St Pauls church in Tadley](http://www.stpaulstadley.org.uk/). Relatives of the lost soldiers were present at the service. A brief description of each person brought home what an impact the loss of so many meant to a population of only about 1500 in 1918.
 
 ![During the service](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial6.JPG)
 
