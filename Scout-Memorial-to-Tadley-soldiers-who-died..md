@@ -21,7 +21,7 @@ The initial sculpture was designed  with one hexagonal column for each soldier w
 
 The memorial was created in Basingstoke makersopace over a period of two and a half weeks
 
-![Making hexagonal columns](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%202.jpg)
+![Making hexagonal columns](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial2.jpg)
 
 ![first trial pieces](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%201.jpg)
 
