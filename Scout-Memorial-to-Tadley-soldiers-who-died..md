@@ -4,8 +4,6 @@ Basingstoke Makerspace recently helped Tadley Scouts and Tadley history society,
 
 The background to this project started in early 2018, when a group of Tadley scouts, as part of a scouting explorer belt challenge walked the length of Belgium visiting sites of interest relevant to the first world war . A chance encounter involved them modelling a clay model for an installatio, "[Coming World Remember Me](http://www.comingworldrememberme.be/en)" by artist Koen Vanmechelen. 
 
-
-
 ![![Koen Vanmechelen in front of his art installation](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial_belgium3.JPG)] 
 
 The 600,000 clay sculptures represent the Belgian town of Ypres, where more than half a million people were killed during the First World War.The clay models backs are bent and they have an asociated metal stamps bearing the name of a specific dead soldier. 
@@ -21,7 +19,7 @@ The initial sculpture was designed  with one hexagonal column for each soldier w
 
 The memorial was created in Basingstoke makersopace over a period of two and a half weeks
 
-![Making hexagonal columns](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial2.jpg)
+![Making the hexagonal columns](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial2.jpg)
 
 ![first trial pieces](https://github.com/basingstoke-makerspace/wiki/blob/master/images/memorial%201.jpg)
 
