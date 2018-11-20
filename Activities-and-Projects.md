@@ -33,9 +33,9 @@
 
 * [[Halloween]]                    - Steve Davidson & Steve Hawtin (Oct 2018)
 
-*[[Digital Sundial]]               - Steve Davidson (Sept 2018)
+* [[Digital Sundial]]               - Steve Davidson (Sept 2018)
 
-* [[Koch Snoflakes]]               - Steve Hawtin (Sep 2018)
+* [[Koch Snowflakes]]               - Steve Hawtin (Sep 2018)
 
 * [[Penrose Tiles]]                - Steve Hawtin (Sep 2018)
 
