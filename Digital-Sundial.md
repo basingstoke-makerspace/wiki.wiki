@@ -1,5 +1,7 @@
 The very idea of a digital sundial was one of the most original things that I have seen on the internet in quite some time. For more details, see the original designer's blog: http://www.mojoptix.com/2015/10/25/mo... and gift shop: http://www.etsy.com/listing/248715228...
 
+![Digital Sundial](http://github.com/basingstoke-makerspace/wiki/blob/master/Memorial4.JPG)
+
 The design by  ["Mojoptix"](http://www.mojoptix.com/2015/10/25/mojoptix-001-digital-sundial/) where the moving shadow of the sundial produces a digital dot matrix representation of the time was calculated using open source programs :[ "Blender"](https://www.blender.org/) for the sun positions and the parametric CAD program [Open-SCAD](http://www.openscad.org/) to create the detailed maze for the sundial knomon. 
 
 The sundial seems almost perfectly well-suited for an Open Source Hardware business model. You can only craft it with hobby/prototyping tools, and only very slowly (one every 1.5 days): basically it’s ideal for ” High-Tech Artisans “.
