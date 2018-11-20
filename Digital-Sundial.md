@@ -4,7 +4,7 @@ The idea of a digital sundial is one of the most original things that I have eve
 
 
 
- <a href="http://www.basingstokemakerspace.org.uk/wp-content/uploads/eiffel-assembly.mp4"> ![Digital Sundial](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Sundialvid.png)</a> 
+ <a href="https://youtu.be/wrsje5It_UU"> ![Digital Sundial](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Sundialvid.png)</a> 
 
 
 The design by  ["Mojoptix"](http://www.mojoptix.com/2015/10/25/mojoptix-001-digital-sundial/) has a moving shadow of the sundial that produces a digital dot matrix representation of the time. The shadow positions and details of the gnomon were calculated using open source programs :[ "Blender"](https://www.blender.org/) for the sun positions and the parametric CAD program [Open-SCAD](http://www.openscad.org/) to create the detailed maze for the sundial knomon. 
