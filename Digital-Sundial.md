@@ -2,7 +2,7 @@ The idea of a digital sundial is one of the most original things that I have eve
 * Blog     : http://www.mojoptix.com/2015/10/25/mo... 
 * Gift shop: http://www.etsy.com/listing/248715228...
 
-
+<iframe width="656" height="369" src="https://www.youtube.com/embed/EoGVb82uCnA?ecver=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
  <a href="https://youtu.be/wrsje5It_UU"> ![Digital Sundial](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Sundialvid.png)</a> 
 
