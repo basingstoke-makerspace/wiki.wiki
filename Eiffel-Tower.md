@@ -4,4 +4,6 @@ This Eiffel tower model was constructed from a single A4 sheet of card.  The fol
 
 All the required files are on the [[Shared Drive|Information Sources#shared-drive]].
 
- <center><img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/eiffel.png" width="200" alt="Eiffel Tower Model"></center>
+ <center>
+<img src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/eiffel.png" width="200" alt="Eiffel Tower Model">
+</center>
