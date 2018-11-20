@@ -1,6 +1,6 @@
 The very idea of a digital sundial was one of the most original things that I have seen on the internet in quite some time. For more details, see the original designer's blog: http://www.mojoptix.com/2015/10/25/mo... and gift shop: http://www.etsy.com/listing/248715228...
 
-![Digital Sundial](https://github.com/basingstoke-makerspace/wiki/blob/master/Sundial.PNG)
+![Digital Sundial](http://github.com/basingstoke-makerspace/wiki/blob/master/Sundial.PNG)
 
 The design by  ["Mojoptix"](http://www.mojoptix.com/2015/10/25/mojoptix-001-digital-sundial/) where the moving shadow of the sundial produces a digital dot matrix representation of the time was calculated using open source programs :[ "Blender"](https://www.blender.org/) for the sun positions and the parametric CAD program [Open-SCAD](http://www.openscad.org/) to create the detailed maze for the sundial knomon. 
 
