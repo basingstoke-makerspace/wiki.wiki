@@ -2,7 +2,7 @@ The very idea of a digital sundial is one of the most original things that I hav
 * Blog     : http://www.mojoptix.com/2015/10/25/mo... 
 * Gift shop: http://www.etsy.com/listing/248715228...
 
-![Digital Sundial](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Sundial.PNG)
+![Digital Sundial](https://github.com/basingstoke-makerspace/wiki/blob/master/images/Sundialvid.png)
 
  <a href="http://www.basingstokemakerspace.org.uk/wp-content/uploads/eiffel-assembly.mp4"> Click here for video</a> 
 
