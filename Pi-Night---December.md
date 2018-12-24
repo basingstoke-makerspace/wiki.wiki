@@ -1,4 +1,4 @@
-Just three of us at this month's Pi Night.  A combination of lack of publicity and up-comming christmas.  But still two points worth noting.
+Just three of us at this month's Pi Night.  A combination of lack of publicity and the rapidly approaching christmas.  But still two points worth noting.
 
 ## Setting up VPN
 
