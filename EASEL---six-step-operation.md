@@ -21,9 +21,8 @@
   * DO NOT USE Materials  WITH GREEN AND YELLOW STICKERS!
   * A green and yellow sticker indicates that the wood is owned by somebody else 
 
-4. **Set up tool start position and dust boot**
-  * Follow instructions
+4.  **Start machining** by pressing "Carve" button.     * Follow instructions
 
-5. 
+5.  **Set up tool start position and dust boot**
 
-6.  **Start machining** by pressing "Carve" button.
+6.  Watch that vacuum hose remains unobstructed. Switch off when finished.
