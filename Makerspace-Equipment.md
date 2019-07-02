@@ -35,6 +35,7 @@
 * [[Sewing Machine]]
 * [[Drill Press]]
 * [[Pillar Drill]]
+* [[Bandsaw]]
 
 **Makerspace**
 
