@@ -4,7 +4,6 @@
 * Operational status: Operational - can be used
 * PAT testing status: Not tested 
 * Location: Bench at end of room, left hand side
-* Replacement cost :£300
 * Purchase Date :2014
 * Last Updated :03-Jul-19
 
