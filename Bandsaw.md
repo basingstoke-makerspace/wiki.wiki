@@ -140,6 +140,11 @@ Here is a general guide to blade selection :
 |Non ferrous metal ( thin )    |10/14 tpi, 18 tpi / Low    |
 |Non ferrous metal ( thicker ) |6/10 tpi, 10/14 tpi / Low  |
 
+Wood 'ripping' means cutting along the grain, rather than across it. Plywood cutting falls 
+under the heading of 'Wood ( general )', although the use of many plys means a lot of 
+epoxy is being cut, and burning may occur - if this happens, treat the material as per
+'Plastic' and reduce the blade speed.
+
 Plastic or metal swarf is problematic for different reasons. 
 
 Plastic swarf will melt if it gets hot, and tends to get static charged, which means it will
