@@ -1,12 +1,17 @@
 # Bandsaw operating notes
 
-## 1. These notes are divided into three areas :
+These notes pertain to a BAS 315 bandsaw. No claims are made regarding their general 
+applicability. 
 
-A. Parts of the machine.
-B. Adjustment and setup of the machine.
-C. Safe use of the machine
+## 1. These notes are divided into three areas
 
-## 2. Parts 
+ A. Parts.
+
+ B. Adjustment and setup.
+
+ C. Safe use.
+
+## 2. Parts
 
 ### A. The wheels and tyres
 
@@ -38,8 +43,10 @@ won't start.
 
 The motor drives the wheels via a ribbed drive belt. There is a lever on the lower front 
 of the machine which tensions the drive belt. This is used when changing the blade speed.
+There's a tensioning bearing which presses on the belt but is not itself ribbed.
 
-The ribbed belt runs on two 'gears', which each have two sets of ribbed moldings.   
+The ribbed belt runs on two 'gears', one on the motor and one on the lower wheel, which 
+each have two sets of ribbed drive surface.   
 
 ### C. The Table and fences
 
@@ -59,13 +66,14 @@ The actual 'fence' is the aluminium extrusion part - the other part is the clamp
 adjustments of the fence are possible.
 
 The table can be tilted to make an angled cut. The relevant nut is under the table. In this
-case, the rip fence *must* be positioned on the lower side of the table.
+case, the rip fence should be positioned on the lower side of the table.
 
 ### D. The blade guides
 
 The blade guides are the bearings that are present below the table ( currently broken :( ),
 and above the table. There are two types, the thrust bearings behind the blade, and the 
-side bearings on either side of the blade. 
+side bearings on either side of the blade. The position of these bearings in relation to
+the blade is adjustable via grub screws or clamps.
 
 The lower blade guide should have carbon brushes fitted in place of side bearings, but they 
 haven't arrived yet. 
@@ -87,6 +95,12 @@ the insert.
 The stand is the green metal part below the machine itself. This one has been attached to 
 a base with wheels. The wheels have individual brakes - please let the brakes off before
 attempting to move the machine. 
+
+### G. The pusher stick
+
+A bright yellow pusher stick is provided. The idea is that, if you use it, the pusher stick
+will be damaged in the event of mishap rather than your body. The converse is also true. 
+The makerspace recommends the former approach. 
 
 ## 3. Adjustment and setup
 
@@ -118,14 +132,13 @@ afterwards if necessary.
 
 Here is a general guide to blade selection :
 
-                                Blade/speed
-Material
-
-Wood ( ripping )                4 tpi / High
-Wood ( general )                6/10 tpi / High           
-Plastic                         6/10 tpi / Low
-Non ferrous metal ( thin )      10/14 tpi, 18 tpi / Low
-Non ferrous metal ( thicker )   6/10 tpi, 10/14 tpi / Low
+|Material                      |Blade/speed                |
+|------------------------------|---------------------------|
+|Wood ( ripping )              |4 tpi / High               |
+|Wood ( general )              |6/10 tpi / High            |
+|Plastic                       |6/10 tpi / Low             |
+|Non ferrous metal ( thin )    |10/14 tpi, 18 tpi / Low    |
+|Non ferrous metal ( thicker ) |6/10 tpi, 10/14 tpi / Low  |
 
 Plastic or metal swarf is problematic for different reasons. 
 
@@ -162,10 +175,14 @@ the machine. The tricky bit is usually getting it free of the upper blade guide 
    panels*, make sure that the blade guides are *not* in contact with the blade, and run the 
    machine for a few seconds. The blade should stay on the wheels and not wander backwards or 
    forwards. If it does wander, and does not find a stable position with the blade fully on the 
-   tyre, reinstall the blade but apply slightly greater tension before running the machine. 
-   
+   tyre, reinstall the blade but apply slightly greater tension before running the machine.
+ 
+7. Set the guide bearings
+ 
    When the blade is running stable, adjust the guide bearings. The rear thrust bearings should be 
-   approx. 3mm from the rear of the blade, and the side bearings should be 1-2mm from the blade. 
+   approx. 3mm from the rear of the blade, and the side bearings should be 1-2mm from the blade.
+ 
+8. Reattach the fence rail
 
 ### C. How to change the blade speed
 
@@ -208,8 +225,20 @@ fence to act as a limit on the other side of the blade.
 
 ### E. Tilting the table
 
-<TBD>
+The table can be tilted up to 45 degrees. There is an angle indicator underneath the table, but
+the important angle is the angle the table is actually making with the blade, which you should
+check with a suitable measuring device. The greater the angle, then for a given workpiece height
+the more blade you will need to expose. 
 
+Exposing more blade means a less rigid blade. So the main problem with angle cutting is avoiding
+putting too much force on the blade. If possible, support the workpiece by using the rip fence 
+on the lower side of the table. The geometry of the fence and table puts limits on the use of the
+fence on the upper part of the table. Alternatively, use the angle fence in the T slot with the 
+workpiece clamped to it. 
+
+Manual support of workpieces ( such as when using the rip fence on the upper part of the table )
+is **not** recommended for safety reasons, since the tilted table makes slipping or twisting of
+the workpiece more likely. 
 
 ## 4. Safe use 
 
@@ -222,29 +251,36 @@ The main risks of bandsaw use can be mitigated by correct setup before attemptin
 2. Set the upper blade guide to minimise blade exposure. 
 3. Ensure that the fences are correctly aligned.
 4. If the table is tilted, ensure the rip fence is located on the lower side of the blade. 
+5. Ensure that you can reach the 'Off' button during all stages of the cutting process.
 
 ### B. Forces and their directions - avoiding pushing body parts into the blade.
 
-Ask yourself the question 'if the workpiece were suddenly to disappear, would any part of my 
-body be heading towards the blade ?'. If the answer is 'yes', consider using a pusher device 
-and/or repositioning your hold on the workpiece. 
+Ask yourself the question 'if the workpiece were suddenly to disappear, would any part of 
+my body be heading towards the blade ?'. 
+
+If the answer is 'yes', consider using a pusher device and/or repositioning your hold on 
+the workpiece. 
 
 ### C. How to tell you're doing something wrong ( while you still have all your fingers ) 
 
 If any of the following conditions arise, you may need to adjust the machine or reconsider the 
 job you are attempting.
 
-1. Burning or melting. 
+#### 1. Burning or melting. 
 
 Stop at the first sign of burning or melting. These effects indicate that a different blade 
 and/or speed is required for the cut, and/or that there is an alignment problem of some sort, 
 possibly with the fence. Clean the machine before restarting.
 
-2. Large force required to move the workpiece.
+#### 2. Large force required to move the workpiece.
 
 This means that the blade is not suitable for this cut. Try using a blade with fewer teeth.
+In general, do not rely on the thrust bearing to allow you to push the workpiece harder. The
+thrust bearing is there to limit the blade travel to an amount that will not push it off the
+tyres. Once the blade makes contact with the thrust bearing, do not push any harder. Applying
+too large a force can also cause the blade to twist, which will be a Bad Thing. 
 
-3. Splintering/fracturing of the workpiece 
+#### 3. Splintering/fracturing of the workpiece 
 
 This is only ever a problem for thin ( 4/5mm or less ) pieces of wood or brittle plastic. It 
 may indicate that rule 1 ( only ever use a blade that guarantees one tooth will be in contact
@@ -262,8 +298,13 @@ indicate a stall ( the red indicator should not show ).
    blade not moving under power ! ) use a wire brush to clean the blade.
 3. Use the vacuum to clean underneath the table around the lower blade guide.
 4. Check the tyres. If there is significant accumulation of crap on the tyres, use a stiff,
-   non-metal brush to loosen the crap. 
-   
+   non-metal brush or scraper to remove the crap. 
+
+### F. Personal Protective Equipment
+
+1. Wearing goggles or a face shield is recommended. 
+2. Wearing gloves of any sort whilst operating the machine is **not** recommended, in case 
+they cause a finger to be drawn in to the blade. 
    
    
 
