@@ -13,9 +13,9 @@ applicability.
 
 ## 2. Parts
 
-### A. The wheels and tyres
+### A. Access panels, wheels, and tyres
 
-The wheels are accessed via the top and bottom access panels. Both are opened with a coin,
+The wheels are accessed via the top and bottom access panels. The panels are opened with a coin,
 washer or large flat blade screwdriver. 
 
 The wheels are the circular aluminium things :). The tyres are the big rubber bands that 
@@ -54,16 +54,25 @@ The table is the big lump of cast iron. Cast iron is good because it's hard and 
 grooves are so that workpieces will move across it with relatively little friction.
 It's strong but also also brittle - don't bash it with spanners etc if you can't move it. 
 
-A 'fence' is something that you use to guide a workpiece. There are two fences. The main one 
-is the rip fence - this is the long one that extends from the clamp on the edge of the table
-parallel to the blade. The fence rail is the aluminium extrusion that the rip fence clamp
-is clamped to. It is removable for blade changing purposes. 
+The fence rail is the aluminium extrusion that is clamped to the table in front of the blade. 
+It is marked in millimetres. It's removable for blade changing purposes, via a set of four 
+knobs on the underside of the table. If millimetre accuracy is critical for you, do not trust 
+the offset on the fence rail - measure the distance from the blade itself with a measuring 
+device.
 
-The other fence is the angle fence. You can use both fences together, just be wary of sawing 
-the angle fence. 
+A 'fence' is something that you use to guide a workpiece. There are three fences. The main one 
+is the rip fence - this is the long one that extends from a clamp ( which secures it to the 
+fence rail ) parallel to the blade. There are knobs on the clamp for alignment purposes.
 
-The actual 'fence' is the aluminium extrusion part - the other part is the clamp. Various 
-adjustments of the fence are possible.
+The second one is the angle fence. This is attached to a guide rod which runs in one of T slots
+in the table. The angle of the angle fence can be adjusted via a small lever attached to the
+fence. 
+
+You can use both the rip fence and angle fence together, just be wary of sawing the angle 
+fence. 
+
+The third 'fence' is the circle cutting attachment. This is a bent pointy thing with a holder
+that bolts to the guide assembly.
 
 The table can be tilted to make an angled cut. The relevant nut is under the table. In this
 case, the rip fence should be positioned on the lower side of the table.
@@ -210,13 +219,15 @@ the machine. The tricky bit is usually getting it free of the upper blade guide 
 ### D. Use of fences
 
 The rip fence is intended to help make long straight cuts. But it will go horribly wrong if 
-fence is misaligned, because then the workpiece will be forced to move *across* the blade, in 
-effect twisting it, and this is always a problem. 
+fence is misaligned and you try to make your workpiece follow the fence, because then the 
+workpiece will be forced to move *across* the blade, in effect twisting it, and this is 
+always a problem. 
 
 So do pay attention to aligning the fence if you are making long cuts. The fence is aligned by
-adjustment of the knobs which are attached to the fence clamp. Note that the fence is not
-perfectly rigid - you need it to be aligned when you are exerting force on it, so bear this in
-mind when setting up. 
+adjustment of the knobs which are attached to the fence clamp. In effect, the central knob
+acts as a pivot point, and the fence can be 'rocked' about that point to correct a few degrees
+of error. Note that the fence is not perfectly rigid - you need it to be aligned when you are 
+exerting force on it, so bear this in mind when setting up. 
 
 Cuts with the angle fence suffer from one particular risk, which is that part of the angle 
 fence may intersect with the upper guide assembly or even the blade. Therefore do a 'dry run'
@@ -224,7 +235,7 @@ without the workpiece present before doing the actual cut.
 
 The angle fence has another particular problem, which is that pushing a workpiece when set at 
 an angle will also tend to cause the workpiece to move across the blade. This can be avoided by
-clamping the workpiece to the fence, and starting the cut very slowly under a channel is 
+clamping the workpiece to the fence, and starting the cut very slowly until a channel is 
 established. This is highly recommended. If clamping is not possible, consider using the rip 
 fence to act as a limit on the other side of the blade. 
 
@@ -290,6 +301,20 @@ too large a force can also cause the blade to twist, which will be a Bad Thing.
 This is only ever a problem for thin ( 4/5mm or less ) pieces of wood or brittle plastic. It 
 may indicate that rule 1 ( only ever use a blade that guarantees one tooth will be in contact
 with the work ) is not satisfied. Consider using a blade with a higher tpi count. 
+
+#### 4. The cut is not straight
+
+Assuming that you are cutting to a mark, then if the cut wanders away from this mark there 
+are a few things to consider. Firstly, you should stop cutting immediately ! The situation is 
+very unlikely to correct itself naturally. Unfortunately, a cut that has wandered off line is 
+often not correctable, and often means using a new workpiece. However, if you can cut away one
+side of the incorrect cut, so that the blade is not being held in an incorrect orientation
+by the workpiece itself, you may be able to start again. 
+
+You may need to adjust the alignment of your guide. Also check the blade tension - if it is 
+too low, the blade will be more inclined to wander. Wandering is more likely to occur under 
+high loads, and a high load may indicate that you have not selected an approprate blade or 
+speed. 
 
 ### D. Dust extraction
 
