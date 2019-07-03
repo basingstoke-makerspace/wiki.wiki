@@ -118,7 +118,8 @@ Basingstoke Makerspace Ltd was set up solely to provide us with sufficient legal
 * You can find further information on all makerspace equipment on the wiki or by using the QR code on your phone.
 * Do not borrow tools/equipment or otherwise remove them from the premises.
 * Do not abuse tools/equipment for purposes which they were not designed for. 
-* If you do not know how to use a piece of equipment safely: Ask for assistance. 
+* If you do not know how to use a piece of equipment safely: Ask for assistance. Note that equipment marked with 
+  red tape requires specific training/induction - the wiki notes for that tool identify the person responsible.  
 * Best advice is to stay mindful when you are using power tools. If you are at all uncertain, stop
 * Be aware of the impact that your work may be having on other members
 * If you feel endangered by someone else’s work, ask them to stop, be civil and find a compromise.
