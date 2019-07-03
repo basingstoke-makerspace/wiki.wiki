@@ -6,7 +6,6 @@
 * Operational status: 90% operational - can be used
 * PAT testing status: Not tested 
 * Location: End of bench, centre of room
-* Replacement cost :£400
 * Purchase Date :27-May-19
 * Last Updated :03-Jul-19
 
