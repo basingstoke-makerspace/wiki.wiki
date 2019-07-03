@@ -12,3 +12,4 @@
 
 ### :heavy_exclamation_mark: Requires an [[induction]] before use.
 
+* [Operating Notes](https://github.com/basingstoke-makerspace/wiki/wiki/Bandsaw-operating-notes)
