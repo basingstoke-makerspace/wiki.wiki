@@ -30,7 +30,7 @@
 * [[X-Carve CNC Carving Machine]]
 * [[Foison C24 Vinyl Cutter]]
 * [[Wood Lathe]]
-* [[Heavy duty Grindstone]]
+* [[Waterstone sharpener and honer]]
 * [[Variable speed Scroll Saw]]
 * [[Sewing Machine]]
 * [[Drill Press]]
