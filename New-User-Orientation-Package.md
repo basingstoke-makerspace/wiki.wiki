@@ -277,7 +277,15 @@ The manual can be found behind the bar. More information is available on the Wik
 * Category: RED - No use without training, use sensible PPE.
 * Ownership: On loan to Makerspace by Eric Rowen
 
-The wood lathe requires skill to operate, involves rapidly turning objects and sharp tools. Do not operate if you are unsure what to do. Contact Eric for training. 
+The wood lathe requires skill to operate, involves rapidly turning objects and sharp tools. Do not operate if you are unsure what to do. Contact Mark for training. 
+
+### Bandsaw
+
+* Responsible person : Mark 
+* Category: RED - No use without training, use sensible PPE.
+* Ownership: On loan to Makerspace by Mark de Roussier
+
+The wood lathe requires skill to operate, involves rapidly turning objects and sharp tools. Do not operate if you are unsure what to do. Contact Mark for training. 
 
 ### Tools
 
