@@ -175,7 +175,9 @@ The blade is changed by :
 2. Ease off the blade tension knob until the blade is loose.
 3. Remove the fence rail from the table.  
 4. Carefully ( because the blade has pointy bits... ) jiggle the blade around until it is free of 
-the machine. The tricky bit is usually getting it free of the upper blade guide support. 
+the machine. The tricky bit is usually getting it free of the upper blade guide support. Handling
+of a blade during blade changes is the only time when using a bandsaw that the use of gloves may 
+be safer than not using them.
 5. Reverse this procedure to position a different blade on the tyres.
 6. Tension the blade. 
 
