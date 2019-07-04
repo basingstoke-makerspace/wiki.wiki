@@ -3,7 +3,9 @@
 These notes pertain to a BAS 315 bandsaw. No claims are made regarding their general 
 applicability. 
 
-## 1. These notes are divided into three areas
+## 1. Document structure.
+
+ These notes are divided into three areas -
 
  A. Parts.
 
@@ -103,13 +105,13 @@ the insert.
 
 The stand is the green metal part below the machine itself. This one has been attached to 
 a base with wheels. The wheels have individual brakes - please let the brakes off before
-attempting to move the machine. 
+attempting to move the machine, and ensure they are applied before using it.
 
 ### G. The pusher stick
 
 A bright yellow pusher stick is provided. The idea is that, if you use it, the pusher stick
 will be damaged in the event of mishap rather than your body. The converse is also true. 
-The makerspace recommends the former approach. 
+The Makerspace recommends the former approach. 
 
 ## 3. Adjustment and setup
 
@@ -197,6 +199,10 @@ be safer than not using them.
  
    When the blade is running stable, adjust the guide bearings. The rear thrust bearings should be 
    approx. 3mm from the rear of the blade, and the side bearings should be 1-2mm from the blade.
+
+   NB - do not use the guide bearings to try forcing the blade to stay correctly located on the 
+   tyre. This plan, although cunning, will not work. Instead, it is highly likely that at some 
+   point the blade will work it's way off the tyre at high speed. This is a Bad Thing. 
  
 8. Reattach the fence rail
 
@@ -270,6 +276,7 @@ The main risks of bandsaw use can be mitigated by correct setup before attemptin
 3. Ensure that the fences are correctly aligned.
 4. If the table is tilted, ensure the rip fence is located on the lower side of the blade. 
 5. Ensure that you can reach the 'Off' button during all stages of the cutting process.
+6. Ensure that the brake is applied on each wheel of the stand before cutting. 
 
 ### B. Forces and their directions - avoiding pushing body parts into the blade.
 
@@ -308,10 +315,14 @@ with the work ) is not satisfied. Consider using a blade with a higher tpi count
 
 Assuming that you are cutting to a mark, then if the cut wanders away from this mark there 
 are a few things to consider. Firstly, you should stop cutting immediately ! The situation is 
-very unlikely to correct itself naturally. Unfortunately, a cut that has wandered off line is 
-often not correctable, and often means using a new workpiece. However, if you can cut away one
-side of the incorrect cut, so that the blade is not being held in an incorrect orientation
-by the workpiece itself, you may be able to start again. 
+very unlikely to correct itself naturally. 
+
+Unfortunately, a cut that has wandered off line is often not correctable, and often means 
+using a new workpiece. However, if you can cut away one side of the incorrect cut, so that the 
+blade is not being held in an incorrect orientation by the workpiece itself, you may be able to 
+start again. Another approach to achieve the same effect is to use a blade with a much greater 
+kerf to widen the original cut, before reverting to the original blade ( having fixed the root 
+cause of the problem, see below ). 
 
 You may need to adjust the alignment of your guide. Also check the blade tension - if it is 
 too low, the blade will be more inclined to wander. Wandering is more likely to occur under 
@@ -337,6 +348,9 @@ indicate a stall ( the red indicator should not show ).
 1. Wearing goggles or a face shield is recommended. 
 2. Wearing gloves of any sort whilst operating the machine is **not** recommended, in case 
 they cause a finger to be drawn in to the blade. 
+3. Wearing ear defenders is optional. The machine is not especially loud, nor is the 
+vacuum, so this is a matter of personal preference.
+
    
    
 
