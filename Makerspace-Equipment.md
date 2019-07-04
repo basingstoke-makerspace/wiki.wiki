@@ -66,9 +66,7 @@
 * Bench Saw
 * Bench Sander
 * Planer
-* Thicknesser
 * Ultrasonic bath
-* Band Saw
 * Angle grinder
 * Bench grinder
 * Student Lathe
