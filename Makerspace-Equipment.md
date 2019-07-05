@@ -11,6 +11,7 @@
 
 **Usage guides**
 
+General usage guides - see also specific items.
 * [[Personal Protective Equipment Guide]]
 * [[Hand Tools Usage Guide]]
 * [[Powered Hand Tools Usage Guide]]
@@ -54,9 +55,14 @@
 
 **Small tools**
 
-* Dremel
 * Hand tools
-* Wire brushes
+1.   Taps and Dies ( metric )
+1.   Scribers
+1.   Reamers
+1.   Sanding blocks
+1.   Wire brushes
+1.   Sheet metal snips(s)
+1.   Spanners
 * Bike fixing tools
 * Rulers
 </td><td>
@@ -64,7 +70,6 @@
 **Large items**
 
 * Bench Saw
-* Bench Sander
 * Planer
 * Ultrasonic bath
 * Angle grinder
@@ -76,6 +81,7 @@
 * Embroidering Machine
 * Bigger laser cutter
 * Tube bender
+* Bench press
 
 </td><td>
 
@@ -90,6 +96,7 @@
 * Latex working
 * Photographic wet work
 * Multi colour 3D printing
+* 3D scanner
 
 </td></tr></tbody></table> 
   
