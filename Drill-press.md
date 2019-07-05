@@ -12,6 +12,6 @@ Asset 64 Drill press
 * Last Updated :24/04/2018 12:40
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png/> 
+![Drill press](https://github.com/basingstoke-makerspace/wiki/blob/master/images/DrillPress.jpg)
 </td></tr></tbody></table> 
  
