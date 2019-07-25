@@ -8,7 +8,9 @@ Once the printer has been used with a nozzle installed into the Olsson block, th
 
 * Using the wheel: Go to “Maintenance” > “Advanced” > “Heat-up Nozzle” and set it to the printing temperature of the last used filament (e.g. 210 for PLA, 250 for ABS). As an alternative you can use the “Move material” option to heat up the nozzle.
 
-* Once the temperature has been reached use the socket to screw out the nozzle. Handle the hot nozzle with care.
+* Once the temperature has been reached use a socket to screw out the nozzle. Handle the hot nozzle with care.
+
+_Note: there is a suitable torque wrench in the tool kit._
 
 
 **Tip:** If necessary Perform the Atomic Method before removing the currently installed nozzle. This minimizes the amount of leftover plastic that is locking down the nozzle and makes removal easier. It also cleans out that nozzle prior to storage, guaranteeing that no filament residue remains in the nozzle that may affect future prints.
