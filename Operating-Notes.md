@@ -32,4 +32,24 @@ _Note: there is a suitable torque wrench in the tool kit._
 * Enter the “Advanced” tab in Cura.
 
 * Enter the size of your installed nozzle, in millimetres, in the “Nozzle size” field.
+
+***
+## If the printer already has filament installed then follow the instructions on page 17 of the manual.
+
+## However, if the machine is empty follow this procedure:
+### To Load:
+* MAINTENANCE
+* ADVANCED
+* INSERT MATERIAL
+* Ready
+* PLA (or other material)
+* Extruder motor will now start. Insert material until it is picked up.
+
+**Once you can see approximately 10cm in the Bowden tube.**
+
+* Press Ready
+* Material will now progress quite quickly to the Hot End.
+* Once you observe material being extruded from the nozzle the job is completed.
+
+
  
