@@ -28,6 +28,7 @@ General usage guides - see also specific items.
 
 * [[Laser Cutter]]
 * [[Lulzbot Taz 4 3D Printer]]
+* Ultimaker 2 3D Printer
 * [[X-Carve CNC Carving Machine]]
 * [[Foison C24 Vinyl Cutter]]
 * [[Wood Lathe]]
