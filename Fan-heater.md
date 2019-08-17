@@ -14,7 +14,7 @@ Asset 53 BenRoss fan heater
 </td><td>
  
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/BenRoss%20fan%20heater.JPG> 
 </td></tr></tbody></table> 
  
  
