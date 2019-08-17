@@ -14,4 +14,4 @@ Asset 4 Conference table
 * Purchase Date 01-Dec-17
 * Last Updated 06/01/2018 04:06
 </td><td> 
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png>  
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/conference_table.JPG>  
