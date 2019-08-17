@@ -12,7 +12,7 @@ Asset 78 Heat stripper
 * Last Updated :24/04/2018 12:59
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png/> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Heat%20Gun.JPG> 
 </td></tr></tbody></table> 
  
  
