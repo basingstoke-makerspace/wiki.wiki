@@ -35,7 +35,7 @@
 * [[Drake earth station receiver]]
 * [[NTSC test signal generator]]
 * [[19 inch rack]]
-* [[Bench power supply 1]]
+* [[Bremi 5v power supply]]
 * [[Bench power supply 2]]
 * [[Soldering iron station 1]]
 * [[Soldering iron station 2]]
