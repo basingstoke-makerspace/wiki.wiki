@@ -11,5 +11,5 @@ Asset 117 Micro Metal lathe
 * Last Updated :24/04/2018 12:35
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Small%20Metal%20Lathe.JPG> 
 </td></tr></tbody></table> 
