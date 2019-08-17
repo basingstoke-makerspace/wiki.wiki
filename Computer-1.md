@@ -10,7 +10,7 @@ Asset 17 Computer
 * Last Updated :20/03/2018 01:32
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3296.JPG> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Computer%2017.jpg> 
 </td></tr></tbody></table> 
  
  
