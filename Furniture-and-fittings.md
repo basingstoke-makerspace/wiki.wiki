@@ -14,6 +14,10 @@
 * [[First Aid equipment]]
 * [[Master Keylock]]
 
+**Extension leads**
+
+* [[Blue extension lead]]
+
 
 </td><td>
 
@@ -36,9 +40,7 @@
 * [[Fan heater 2]]
 * [[White heater]]
 
-**Extension leads**
 
-* [[Blue extension lead]]
 
 </td></tr></tbody></table>
 
