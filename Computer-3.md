@@ -1,5 +1,5 @@
  
-Asset 19 Computer 
+Asset 19 ASRock thin client Computer 
 <table><tbody><tr><td> 
  
 * Owned by :Makerspace Donated By :Unknown
@@ -11,7 +11,7 @@ Asset 19 Computer
 
 </td><td>
 
-<img height="200"  src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
+<img height="200"  src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Thin%20client%20computer.jpg> 
 
 </td></tr></tbody></table> 
  
