@@ -32,6 +32,7 @@ General usage guides - see also specific items.
 * [[X-Carve CNC Carving Machine]]
 * [[Foison C24 Vinyl Cutter]]
 * [[Wood Lathe]]
+* [[Micro Metal Lathe]]
 * [[Waterstone sharpener and honer]]
 * [[Variable speed Scroll Saw]]
 * [[Sewing Machine]]
