@@ -15,4 +15,5 @@ Asset 5 Cupboard
 </td><td>
  
 <img height="200" src=<https://github.com/basingstoke-makerspace/wiki/blob/master/images/cupbboard.jpg> 
+</td></tr></tbody></table>
 </td></tr></tbody></table> 
