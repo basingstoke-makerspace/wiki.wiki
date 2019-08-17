@@ -12,6 +12,6 @@ Asset 2 Cube radio
 * Purchase Date 06-Jan-18
 * Last Updated 31/03/2018 23:32
 </td><td> 
-<img height="200" src=https://https://github.com/basingstoke-makerspace/wiki/blob/master/Cube%20radio.PNG> 
+<img height="200" src=https://https://github.com/basingstoke-makerspace/wiki/blob/master/Cube-radio.PNG> 
 </td></tr></tbody></table>  
  
