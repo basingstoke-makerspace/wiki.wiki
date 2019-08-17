@@ -13,5 +13,5 @@ Asset 6 14 chairs
 * Last Updated :06/01/2018 04:12
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/conference_table.JPG> 
 </td></tr></tbody></table> 
