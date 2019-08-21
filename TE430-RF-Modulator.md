@@ -12,7 +12,7 @@ Asset 35 TE430 RF Modulator for sound and video
 * Last Updated :07/04/2018 18:38
 </td><td>
  
-<img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3266.JPG"> 
+<img height="200" src="https://github.com/basingstoke-makerspace/wiki/blob/master/images/Teak%20Monitor.JPG"> 
 </td></tr></tbody></table> 
  
  
