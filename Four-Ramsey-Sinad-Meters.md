@@ -10,7 +10,7 @@ Asset 32 Four Ramsey SM! Sinad Meters
 * Replacement cost :
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3253(2).JPG> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Sinad%20Equipment.JPG> 
 </td></tr></tbody></table> 
  
  
