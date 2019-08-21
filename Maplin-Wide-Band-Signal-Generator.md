@@ -12,5 +12,5 @@ Asset 29 Maplin Wide Band Signal Generator
 * Last Updated :07/04/2018 18:24
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Maplin%20Wide%20Band%20Signal%20Generator.JPG> 
 </td></tr></tbody></table> 
