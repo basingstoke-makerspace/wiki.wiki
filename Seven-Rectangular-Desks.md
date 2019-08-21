@@ -14,5 +14,5 @@ Asset 8 Seven Rectanglar desks
 * Last Updated :06/01/2018 04:23
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Rectangular%20desks%20with%20sockests.JPG> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Table.JPG> 
 </td></tr></tbody></table> 
