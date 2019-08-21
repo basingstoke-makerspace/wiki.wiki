@@ -10,5 +10,5 @@
 * Replacement cost :
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3247.JPG>
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Goldstore%20praxton%20oscilloscope.JPG>
 </td></tr></tbody></table> 
