@@ -13,5 +13,5 @@ Asset 7 three corner desks
 * Last Updated :20/03/2018 01:29
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Corner%20Desk.JPG> 
 </td></tr></tbody></table>
