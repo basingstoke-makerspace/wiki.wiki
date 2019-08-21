@@ -12,6 +12,6 @@ Asset 41 Drake earth station receiver
 * Replacement cost :
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3269.JPG> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Drake%20reciever.JPG> 
 </td></tr></tbody></table> 
  
