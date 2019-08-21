@@ -13,7 +13,7 @@ Asset 9 Hand mitre saw
 * Last Updated :20/03/2018 00:55
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Hand%20Mitre%20Saw.JPG> 
 </td></tr></tbody></table> 
  
  
