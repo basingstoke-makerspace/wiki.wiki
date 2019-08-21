@@ -12,6 +12,6 @@ Asset 23 Sony TV
 * Last Updated :28/03/2018 15:25
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Sony%20TV.JPG> 
 </td></tr></tbody></table> 
  
