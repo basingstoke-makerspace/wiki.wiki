@@ -12,7 +12,7 @@ Asset 40 ADva network management rack
 * Last Updated :09/04/2018 17:35
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/ADVA%20network%20rack.JPG> 
 </td></tr></tbody></table> 
  
  
