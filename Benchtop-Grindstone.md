@@ -11,7 +11,7 @@ Asset 69 Benchtop Grindstone
 * Replacement cost :
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png/> 
+<img height="200" src='https://github.com/basingstoke-makerspace/wiki/blob/master/images/JET%20Benchtop%20waterstone%20grinder.JPG'> 
 </td></tr></tbody></table> 
  
  
