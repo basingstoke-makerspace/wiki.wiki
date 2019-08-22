@@ -12,7 +12,7 @@ Asset 59 First aid Kit
 * Purchase Date :24-Apr-18
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/IMG_3283.JPG> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/Fist%20Aid%20Kit.JPG> 
 </td></tr></tbody></table> 
  
  
