@@ -1,4 +1,4 @@
-Asset 77 Mark's Drill Bosch 12V ( 10.8V ) mini grinder
+Asset 77 Mark's Benchtop Waterstone Grinder
 <table><tbody><tr><td> 
  
  Donated By :Not Donated
@@ -11,6 +11,6 @@ Asset 77 Mark's Drill Bosch 12V ( 10.8V ) mini grinder
 * Last Updated :24/04/2018 12:58
 </td><td>
  
-<img height="200" src= ' '> 
+<img height="200" src= 'https://github.com/basingstoke-makerspace/wiki/blob/master/images/Benchtop%20grinder.jpg'> 
 </td></tr></tbody></table> 
  
