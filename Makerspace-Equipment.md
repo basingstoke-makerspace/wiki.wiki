@@ -6,6 +6,7 @@
 * [[Computer equipment]]
 * [[General tools]]
 * [[Project equipment]]
+* [[Photographic equipment]]
 * [[Furniture and fittings]]
 
 
