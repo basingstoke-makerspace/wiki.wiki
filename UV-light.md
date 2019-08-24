@@ -11,6 +11,6 @@ Asset 22 UV light
 * Last Updated :27/03/2018 16:59
 </td><td>
  
-<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/missing_image.png> 
+<img height="200" src=https://github.com/basingstoke-makerspace/wiki/blob/master/images/UV%20light.jpg> 
 </td></tr></tbody></table> 
  
