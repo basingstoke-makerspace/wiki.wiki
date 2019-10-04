@@ -6,6 +6,7 @@
 * [[White kettle]]
 * [[Microwave]]
 * [[Fridge]]
+* [[Delonghi Magnifica Coffee Maker]]
 
 **Safety equipment**
 
