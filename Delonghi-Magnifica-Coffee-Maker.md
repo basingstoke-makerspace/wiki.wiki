@@ -5,3 +5,4 @@ We have a coffee maker :) To get a coffee -
 
 The instructions for the machine are in available in the wiki repo. 
 
+https://github.com/basingstoke-makerspace/wiki/blob/master/MagnificaMakerspaceCoffeeMakerInstructions.pdf
