@@ -40,6 +40,7 @@ General usage guides - see also specific items.
 * [[Drill Press]]
 * [[Pillar Drill]]
 * [[Bandsaw]]
+* [[Bench Saw]]
 
 **Makerspace**
 
@@ -72,7 +73,6 @@ General usage guides - see also specific items.
 
 **Large items**
 
-* Bench Saw
 * Planer
 * Ultrasonic bath
 * Angle grinder
