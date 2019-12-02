@@ -40,7 +40,7 @@ General usage guides - see also specific items.
 * [[Drill Press]]
 * [[Pillar Drill]]
 * [[Bandsaw]]
-* [[Bench Saw]]
+* [[Table Saw]]
 
 **Makerspace**
 
