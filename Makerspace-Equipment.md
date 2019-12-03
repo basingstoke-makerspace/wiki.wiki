@@ -60,13 +60,9 @@ General usage guides - see also specific items.
 **Small tools**
 
 * Hand tools
-1.   Taps and Dies ( metric )
 1.   Scribers
 1.   Reamers
 1.   Sanding blocks
-1.   Wire brushes
-1.   Sheet metal snips(s)
-1.   Spanners
 * Bike fixing tools
 * Rulers
 </td><td>
