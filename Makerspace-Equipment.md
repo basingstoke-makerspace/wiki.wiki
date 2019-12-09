@@ -81,6 +81,8 @@ General usage guides - see also specific items.
 * Bigger laser cutter
 * Tube bender
 * Bench press
+* Airbrush equipment
+* Liquid 3D printer
 
 </td><td>
 
