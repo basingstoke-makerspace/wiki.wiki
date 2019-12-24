@@ -1,4 +1,4 @@
-Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431) 
+Basingstoke Makerspace is a [limited non-profit company](https://beta.companieshouse.gov.uk/company/10742431), constituted as a [mutual association](https://www.gov.uk/hmrc-internal-manuals/business-income-manual/bim24015).
 
 <table><tbody><tr><td>
 
@@ -29,10 +29,10 @@ Basingstoke Makerspace is a [limited non-profit company](https://beta.companiesh
 
 **Roles**
 
-* **Financial accounts:** [[Kevin]]
+* **Financial accounts:** [[Nigel]]
 * **Management system:** [[Kevin]]
 * **Fire Safety:** Steve Davidson
-* **Training:** [[Ben]], Steve Davidson, Steve Hawtin
+* **Training:** [[Ben]], Steve Davidson, Steve Hawtin, Mark de Roussier
 * **Membership Secretary:** [[Ben]]
 * **Equipment officer:** Steve Davidson
 * **Talk/Workshop Scheduling:** Mark
