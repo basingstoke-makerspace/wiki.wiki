@@ -44,8 +44,9 @@ starter capacitor, which sometimes needs replacing ( I have a spare ) if the mac
 won't start. 
 
 The motor drives the wheels via a ribbed drive belt. There is a lever on the lower front 
-of the machine which tensions the drive belt. This is used when changing the blade speed.
-There's a tensioning bearing which presses on the belt but is not itself ribbed.
+of the machine which is connected to a screw thread which tensions the drive belt. This 
+is used when changing the blade speed. There's a tensioning bearing which presses on the 
+belt but is not itself ribbed.
 
 The ribbed belt runs on two 'gears', one on the motor and one on the lower wheel, which 
 each have two sets of ribbed drive surface.   
@@ -109,9 +110,10 @@ attempting to move the machine, and ensure they are applied before using it.
 
 ### G. The pusher stick
 
-A bright yellow pusher stick is provided. The idea is that, if you use it, the pusher stick
-will be damaged in the event of mishap rather than your body. The converse is also true. 
-The Makerspace recommends the former approach. 
+A bright yellow pusher stick was provided - if you know where the original one went, please
+reunite it with the machine. There's now a white pusher stick. The idea is that, if you use it, 
+the pusher stick will be damaged in the event of mishap rather than your body. The converse 
+is also true. The Makerspace recommends the former approach. 
 
 ## 3. Adjustment and setup
 
@@ -168,6 +170,14 @@ workpieces.
 Resinous wood is also problematic, because the resin eventually clogs up the blade.
 
 For all of these reasons, cleaning the machine up afterwards is very important. 
+
+In the case of metal cutting in particular, the machine needs throughly decontaminating, 
+including cleaning the tyres ( because they are just rubber, and metal swarf will degrade them
+quickly as well as giving rise to traction problems ) . Just vacuuming around the outside of the
+machine is not sufficient. All metal swarf should be removed from the inner compartments and 
+around the upper and lower blade bearings. Clean the tyres by rotating the wheels by hand and 
+gently scraping off the swarf with the edge of a ruler or similar, taking care not to cut the 
+rubber.
 
 ### B. How to change a blade
 
