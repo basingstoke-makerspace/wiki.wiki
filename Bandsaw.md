@@ -5,7 +5,7 @@
 * Red - Special safety risk - training with responsible person required before use
 * NOT to be modified/hacked/dismantled for parts etc.
 * Responsible person :Mark de Roussier
-* Operational status: 90% operational - can be used
+* Operational status: 100% operational
 * PAT testing status: Not tested 
 * Location: End of bench, centre of room
 * Purchase Date :27-May-19
