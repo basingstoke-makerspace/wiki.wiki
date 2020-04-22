@@ -21,7 +21,7 @@ Before using the printers, please ensure you have been tutored in how to operate
 
 
 ## Charges
-At the moment there is no charge for using the 3D printers to cover machine maintenance, you just need to pay towards filament or supply your own;
+There is no charge for using the 3D printers to cover machine maintenance, you just need to pay towards filament or supply your own;
 
 ## Recommended settings
 
