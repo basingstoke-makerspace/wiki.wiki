@@ -44,7 +44,8 @@ The following settings are appropriate for the Taz 4: (use the Taz 5 profile fro
 ## Before Use
 * You do not need to level the bed (it should not need to be redone unless the printer has been knocked or fiddled with)
 * Ensure the printer is operational and not shutdown for maintenance! There will be a sign on the printer if it should not be use.
-* Before using the printer, ensure that the bed is clean and clear of any contaminates. Ensure that the area around the 3D printers is tidy (you may be about to make a mess, and it makes sense to be a little bit tidy while working with the filament). 
+* Before using the printer, ensure that the bed is clean and clear of any contaminates. Ensure that the area around the 3D printers is tidy. Use a damp cloth to wipe any dust off the bed.
+ * :heavy_exclamation_mark: Isopropyl alcohol can be used to clean the bed more thoroughly but should not be done more often than once a month.
 * Ensure no-one else is currently using the printer you wish to use, the filament you wish to use, or the 3D printer PC
 
 ## Preparing Your CAD Files
