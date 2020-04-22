@@ -21,7 +21,7 @@ Before using the printers, please ensure you have been tutored in how to operate
 
 
 ## Charges
-At the moment there is no charge for using the 3D printers to cover machine maintenance, you just need to pay towards filament or supply your own; Charges could be used to fund replacement parts that we can't make including electronics, heated bed, motors and hot end. The charges will be reviewed once we have seen what kind of usage the printers are put to and the level of wear and tear they experience.
+At the moment there is no charge for using the 3D printers to cover machine maintenance, you just need to pay towards filament or supply your own;
 
 ## Recommended settings
 
@@ -32,7 +32,7 @@ The following settings are appropriate for the Taz 4: (use the Taz 5 profile fro
 * Speed settings: 50mm/s
 * Filament settings: depends on the filament loaded. Measure with calipers and enter the diameter accurately. "Nominal 3mm" filament usually has a diameter around 2.85mm, but it varies depending on supplier and batch. Temperature is to be determined.
 * Retraction: retraction enabled, 1.5mm is recommended.
-* Temperature: PLA Extruder: 196C. Bed: 60C.
+* Temperature: PLA Extruder: 205C. Bed: 60C.
   * :heavy_exclamation_mark: Do not run this extruder above 240C as PTFE liner will offgas.
 * Build volume: X (width) 190mm, Y (Depth) 275mm, Z (Height) 250mm
 
