@@ -1,4 +1,3 @@
-# Donations Policy
 
 This policy is intended to apply when persons are considering donating tools or material ( i.e. physical things, not money ! ) to the Makerspace. 
 
