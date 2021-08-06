@@ -16,6 +16,7 @@
     * [[Membership storage]]
     * [[Brochure for prospective members]]
     * [[Grievance policy]]
+    * [[Donations policy]]
 
 * Equipment use policies
     * Charging for usage
